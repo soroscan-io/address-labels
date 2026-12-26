@@ -1,0 +1,605 @@
+{
+  "names": [
+    {
+      "address": "GA5XIGA5C7QTPTWXQHY6MCJRMTRZDOSHR6EFIBNDQTCQHG262N4GGKTM",
+      "name": "Kraken",
+      "kind": "exchange",
+      "source": "https://support.kraken.com/articles/360000184543-memo-for-stellar-lumens-xlm-deposits"
+    },
+    {
+      "address": "GAWPTHY6233GRWZZ7JXDMVXDUDCVQVVQ2SXCSTG3R3CNP5LQPDAHNBKL",
+      "name": "Bitfinex hot wallet",
+      "kind": "exchange",
+      "source": "https://raw.githubusercontent.com/bitfinexcom/pub/main/wallets.txt"
+    },
+    {
+      "address": "GD2TRYZSEGDYSBD65KWLTDWAZEJBT5OBJWBHMBSZAERMOCOJWP7DKJWH",
+      "name": "Bitfinex cold wallet",
+      "kind": "exchange",
+      "source": "https://raw.githubusercontent.com/bitfinexcom/pub/main/wallets.txt"
+    },
+    {
+      "address": "GB6NVEN5HSUBKMYCE5ZOWSK5K23TBWRUQLZY3KNMXUZ3AQ2ESC4MY4AQ",
+      "name": "SDF Direct Development",
+      "kind": "foundation",
+      "source": "https://stellar.org/foundation/mandate"
+    },
+    {
+      "address": "GATL3ETTZ3XDGFXX2ELPIKCZL7S5D2HY3VK4T7LRPD6DW5JOLAEZSZBA",
+      "name": "SDF Direct Development Hot 1",
+      "kind": "foundation",
+      "source": "https://stellar.org/foundation/mandate"
+    },
+    {
+      "address": "GAKGC35HMNB7A3Q2V5SQU6VJC2JFTZB6I7ZW77SJSMRCOX2ZFBGJOCHH",
+      "name": "SDF Direct Development Hot 2",
+      "kind": "foundation",
+      "source": "https://stellar.org/foundation/mandate"
+    },
+    {
+      "address": "GAPV2C4BTHXPL2IVYDXJ5PUU7Q3LAXU7OAQDP7KVYHLCNM2JTAJNOQQI",
+      "name": "SDF Direct Development Hot 3",
+      "kind": "foundation",
+      "source": "https://stellar.org/foundation/mandate"
+    },
+    {
+      "address": "GDUY7J7A33TQWOSOQGDO776GGLM3UQERL4J3SPT56F6YS4ID7MLDERI4",
+      "name": "SDF Growth 1",
+      "kind": "foundation",
+      "source": "https://stellar.org/foundation/mandate"
+    },
+    {
+      "address": "GC3ITNZSVVPOWZ5BU7S64XKNI5VPTRSBEXXLS67V4K6LEUETWBMTE7IH",
+      "name": "SDF Growth Hot 1",
+      "kind": "foundation",
+      "source": "https://stellar.org/foundation/mandate"
+    },
+    {
+      "address": "GBEVKAYIPWC5AQT6D4N7FC3XGKRRBMPCAMTO3QZWMHHACLHTMAHAM2TP",
+      "name": "SDF Growth 2",
+      "kind": "foundation",
+      "source": "https://stellar.org/foundation/mandate"
+    },
+    {
+      "address": "GCPWKVQNLDPD4RNP5CAXME4BEDTKSSYRR4MMEL4KG65NEGCOGNJW7QI2",
+      "name": "SDF Product and Innovation 1",
+      "kind": "foundation",
+      "source": "https://stellar.org/foundation/mandate"
+    },
+    {
+      "address": "GDKIJJIKXLOM2NRMPNQZUUYK24ZPVFC6426GZAEP3KUK6KEJLACCWNMX",
+      "name": "SDF Product and Innovation 2",
+      "kind": "foundation",
+      "source": "https://stellar.org/foundation/mandate"
+    },
+    {
+      "address": "GDWXQOTIIDO2EUK4DIGIBLEHLME2IAJRNU6JDFS5B2ZTND65P7J36WQZ",
+      "name": "SDF Product and Innovation Hot 2",
+      "kind": "foundation",
+      "source": "https://stellar.org/foundation/mandate"
+    },
+    {
+      "address": "GAMGGUQKKJ637ILVDOSCT5X7HYSZDUPGXSUW67B2UKMG2HEN5TPWN3LQ",
+      "name": "SDF Assets and Liquidity",
+      "kind": "foundation",
+      "source": "https://stellar.org/foundation/mandate"
+    },
+    {
+      "address": "GANII5Y2LABEBK74NWNKS4NREX2T52YTBGQDRDKVBFRIIF5VE4ORYOVY",
+      "name": "SDF Assets and Liquidity Hot",
+      "kind": "foundation",
+      "source": "https://stellar.org/foundation/mandate"
+    },
+    {
+      "address": "CBQDHNBFBZYE4MKPWBSJOPIYLW4SFSXAXUTSXJN76GNKYVYPCKWC6QUK",
+      "name": "Aquarius AMM router",
+      "kind": "protocol",
+      "source": "https://docs.aqua.network/developers/reference/addresses-and-networks"
+    },
+    {
+      "address": "CA4Q2T6FRAFYJYSMDJV7F6B7RL5PS6QS2UOZHBMCT2KSMGQRAAKP2MKO",
+      "name": "Aquarius fee collector factory",
+      "kind": "protocol",
+      "source": "https://docs.aqua.network/developers/reference/addresses-and-networks"
+    },
+    {
+      "address": "CCAYXH442P45YB2SEJ4Y52HUTNOHNWN3JSGIG7RQ4K5ZB4TUT3KGGUPT",
+      "name": "Aquarius limit orders",
+      "kind": "protocol",
+      "source": "https://docs.aqua.network/developers/reference/addresses-and-networks"
+    },
+    {
+      "address": "CBZX5A64HWVYXGGXSSWGYZZTUYFNGVKLAESK3XOZDJXYKLOY7MTCFAEV",
+      "name": "Aquarius batcher",
+      "kind": "protocol",
+      "source": "https://docs.aqua.network/developers/reference/addresses-and-networks"
+    },
+    {
+      "address": "CAKF7RUCUB2UMES3NVIJ5IPCXBBIY3JEDKXZ4WIOZRPBSHIO6AKDETO6",
+      "name": "Aquarius guard",
+      "kind": "protocol",
+      "source": "https://docs.aqua.network/developers/reference/addresses-and-networks"
+    },
+    {
+      "address": "GDJEHTBE6ZHUXSWFI642DCGLUOECLHPF3KSXHPXTSTJ7E3JF6MQ5EZYY",
+      "name": "Blend",
+      "kind": "issuer",
+      "source": "https://docs.blend.capital/mainnet-deployments"
+    },
+    {
+      "address": "CCOQM6S7ICIUWA225O5PSJWUBEMXGFSSW2PQFO6FP4DQEKMS5DASRGRR",
+      "name": "Blend emitter",
+      "kind": "protocol",
+      "source": "https://docs.blend.capital/mainnet-deployments"
+    },
+    {
+      "address": "CCS4AZ5ORM6VLLPJTJUFRNXWBMHOO3L5WHHRPL2ZMILE35ZDMQFHOQMJ",
+      "name": "Blend v2.1 backstop",
+      "kind": "protocol",
+      "source": "https://docs.blend.capital/mainnet-deployments"
+    },
+    {
+      "address": "CACUXRNBUFV7BFPKUDLVJFQI6H7EHHNSJPOFJSCWJCYUUYMORM6C63AL",
+      "name": "Blend v2.1 pool factory",
+      "kind": "protocol",
+      "source": "https://docs.blend.capital/mainnet-deployments"
+    },
+    {
+      "address": "CASYAKK3SHDN6S2E6IUOBVRXT3KKPVQCVQO4GNBDTVE6XZQQMW4UMIHE",
+      "name": "Blend v2.1 BLND-USDC pool",
+      "kind": "protocol",
+      "source": "https://docs.blend.capital/mainnet-deployments"
+    },
+    {
+      "address": "CAQQR5SWBXKIGZKPBZDH3KM5GQ5GUTPKB7JAFCINLZBC5WXPJKRG3IM7",
+      "name": "Blend v2 backstop",
+      "kind": "protocol",
+      "source": "https://docs.blend.capital/mainnet-deployments"
+    },
+    {
+      "address": "CDSYOAVXFY7SM5S64IZPPPYB4GVGGLMQVFREPSQQEZVIWXX5R23G4QSU",
+      "name": "Blend v2 pool factory",
+      "kind": "protocol",
+      "source": "https://docs.blend.capital/mainnet-deployments"
+    },
+    {
+      "address": "CAS3FL6TLZKDGGSISDBWGGPXT3NRR4DYTZD7YOD3HMYO6LTJUVGRVEAM",
+      "name": "Blend v2 BLND-USDC pool",
+      "kind": "protocol",
+      "source": "https://docs.blend.capital/mainnet-deployments"
+    },
+    {
+      "address": "CAG5LRYQ5JVEUI5TEID72EYOVX44TTUJT5BQR2J6J77FH65PCCFAJDDH",
+      "name": "Soroswap router",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/soroswap/core/main/public/mainnet.contracts.json"
+    },
+    {
+      "address": "CA4HEQTL2WPEUYKYKCDOHCDNIV4QHNJ7EL4J4NQ6VADP7SYHVRYZ7AW2",
+      "name": "Soroswap factory",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/soroswap/core/main/public/mainnet.contracts.json"
+    },
+    {
+      "address": "CDKFHFJIET3A73A2YN4KV7NSV32S6YGQMUFH3DNJXLBWL4SKEGVRNFKI",
+      "name": "DeFindex factory",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/paltalabs/defindex/main/public/mainnet.contracts.json"
+    },
+    {
+      "address": "CAE2G5Z77UP7GYPYGFOWFGW7C7J6I4YP2AFGSADRKQY62SYUFLPNFTXL",
+      "name": "Circle CCTP token messenger",
+      "kind": "protocol",
+      "source": "https://developers.circle.com/cctp/references/stellar-contracts"
+    },
+    {
+      "address": "CACMENFFJPJMSDAJQLX4R7K3SFZIW2LJSE3R2UMLGSWHFHS353FVXAZV",
+      "name": "Circle CCTP message transmitter",
+      "kind": "protocol",
+      "source": "https://developers.circle.com/cctp/references/stellar-contracts"
+    },
+    {
+      "address": "CBZL2IH7F6BIDAA3WBNXYKIXSATJGMSW7K5P5MJ6STX5RXN47TZJDF5T",
+      "name": "Circle CCTP forwarder",
+      "kind": "protocol",
+      "source": "https://developers.circle.com/cctp/references/stellar-contracts"
+    },
+    {
+      "address": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+      "name": "Circle",
+      "kind": "issuer",
+      "source": "https://circle.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "GDHU6WRG4IEQXM5NZ4BMPKOXHW76MZM4Y2IEMFDVXBSDP6SJY4ITNPP2",
+      "name": "Circle",
+      "kind": "issuer",
+      "source": "https://circle.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "GA3ZBL3LBRKOF7CZ6MCA7JLPHWQCGYCCGKH4GVWNEDZOXW4IPXFGN2FQ",
+      "name": "Franklin Templeton",
+      "kind": "issuer",
+      "source": "https://www.franklintempleton.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "GAGICV3VBJSKKH5H5MQQIUTUP462YVHC23KUHZY6FJERRJFBDIVZBM5C",
+      "name": "Franklin Templeton",
+      "kind": "issuer",
+      "source": "https://www.franklintempleton.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "GBHNGLLIE3KWGKCHIKMHJ5HVZHYIK7WTBE4QF5PLAKL4CJGSEU7HZIW5",
+      "name": "Franklin Templeton",
+      "kind": "issuer",
+      "source": "https://www.franklintempleton.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "GD5J73EKK5IYL5XS3FBTHHX7CZIYRP7QXDL57XFWGC2WVYWT326OBXRP",
+      "name": "Franklin Templeton",
+      "kind": "issuer",
+      "source": "https://www.franklintempleton.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "GDQE7IXJ4HUHV6RQHIUPRJSEZE4DRS5WY577O2FY6YQ5LVWZ7JZTU2V5",
+      "name": "Paxos",
+      "kind": "issuer",
+      "source": "https://token-metadata.paxos.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "GAJMPX5NBOG6TQFPQGRABJEEB2YE7RFRLUKJDZAZGAD5GFX4J7TADAZ6",
+      "name": "Ondo Finance",
+      "kind": "issuer",
+      "source": "https://ondo.finance/.well-known/stellar.toml"
+    },
+    {
+      "address": "GCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC",
+      "name": "Etherfuse",
+      "kind": "issuer",
+      "source": "https://etherfuse.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "GARDNV3Q7YGT4AKSDF25LT32YSCCW4EV22Y2TV3I2PU2MMXJTEDL5T55",
+      "name": "Ultra Capital",
+      "kind": "issuer",
+      "source": "https://ultracapital.xyz/.well-known/stellar.toml"
+    },
+    {
+      "address": "GBFXOHVAS43OIWNIO7XLRJAHT3BICFEIKOJLZVXNT572MISM4CMGSOCC",
+      "name": "Ultra Capital",
+      "kind": "issuer",
+      "source": "https://ultracapital.xyz/.well-known/stellar.toml"
+    },
+    {
+      "address": "GBUVRNH4RW4VLHP4C5MOF46RRIRZLAVHYGX45MVSTKA2F6TMR7E7L6NW",
+      "name": "Ultra Capital",
+      "kind": "issuer",
+      "source": "https://ultracapital.xyz/.well-known/stellar.toml"
+    },
+    {
+      "address": "GDGTVWSM4MGS4T7Z6W4RPWOCHE2I6RDFCIFZGS3DOA63LWQTRNZNTTFF",
+      "name": "Ultra Capital",
+      "kind": "issuer",
+      "source": "https://ultracapital.xyz/.well-known/stellar.toml"
+    },
+    {
+      "address": "GDPJALI4AZKUU2W426U5WKMAT6CN3AJRPIIRYR2YM54TL2GDWO5O2MZM",
+      "name": "Ultra Capital",
+      "kind": "issuer",
+      "source": "https://ultracapital.xyz/.well-known/stellar.toml"
+    },
+    {
+      "address": "GDYQNEF2UWTK4L6HITMT53MZ6F5QWO3Q4UVE6SCGC4OMEQIZQQDERQFD",
+      "name": "Ultra Capital",
+      "kind": "issuer",
+      "source": "https://ultracapital.xyz/.well-known/stellar.toml"
+    },
+    {
+      "address": "GAXSGZ2JM3LNWOO4WRGADISNMWO4HQLG4QBGUZRKH5ZHL3EQBGX73ICE",
+      "name": "Aquarius",
+      "kind": "issuer",
+      "source": "https://aqua.network/.well-known/stellar.toml"
+    },
+    {
+      "address": "GBNZILSTVQZ4R7IKQDGHYGY2QXL5QOFJYQMXPKWRRM5PAV7Y4M67AQUA",
+      "name": "Aquarius",
+      "kind": "issuer",
+      "source": "https://aqua.network/.well-known/stellar.toml"
+    },
+    {
+      "address": "GAHNDAOJ7IB6KKMGKBGI5JWJHCTFXOVGY4U2N57C2CUZPK3SPEPCLU76",
+      "name": "Mykobo",
+      "kind": "service",
+      "source": "https://mykobo.co/.well-known/stellar.toml"
+    },
+    {
+      "address": "GAQRF3UGHBT6JYQZ7YSUYCIYWAF4T2SAA5237Q5LIQYJOHHFAWDXZ7NM",
+      "name": "Mykobo",
+      "kind": "issuer",
+      "source": "https://mykobo.co/.well-known/stellar.toml"
+    },
+    {
+      "address": "GDSTRSHXHGJ7ZIVRBXEYE5Q74XUVCUSEKEBR7UCHEUUEK72N7I7KJ6JH",
+      "name": "Stronghold",
+      "kind": "issuer",
+      "source": "https://stronghold.co/.well-known/stellar.toml"
+    },
+    {
+      "address": "GCYE7C77EB5AWAA25R5XMWNI2EDOKTTFTTPZKM2SR5DI4B4WFD52DARS",
+      "name": "Anclap",
+      "kind": "issuer",
+      "source": "https://api.anclap.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "GCSAZVWXZKWS4XS223M5F54H2B6XPIIXZZGP7KEAIU6YSL5HDRGCI3DG",
+      "name": "Latamex",
+      "kind": "issuer",
+      "source": "https://pubnet-sep.latamex.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "GDVKY2GU2DRXWTBEYJJWSFXIGBZV6AZNBVVSUHEPZI54LIS6BA7DVVSP",
+      "name": "nTokens",
+      "kind": "issuer",
+      "source": "https://ntokens.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "GASBV6W7GGED66MXEVC7YZHTWWYMSVYEY35USF2HJZBLABLYIFQGXZY6",
+      "name": "Linkio",
+      "kind": "issuer",
+      "source": "https://ngnc.online/.well-known/stellar.toml"
+    },
+    {
+      "address": "GCUIIJ6J6KIOOYOICVFOEVH6XRY3WX4NUZDYGPUCJQZM6R3OFJE2QGY2",
+      "name": "AUDC",
+      "kind": "issuer",
+      "source": "https://audd.digital/.well-known/stellar.toml"
+    },
+    {
+      "address": "GDC7X2MXTYSAKUUGAIQ7J7RPEIM7GXSAIWFYWWH4GLNFECQVJJLB2EEU",
+      "name": "AUDC",
+      "kind": "issuer",
+      "source": "https://audd.digital/.well-known/stellar.toml"
+    },
+    {
+      "address": "GDF6VOEGRWLOZ64PQQGKD2IYWA22RLT37GJKS2EJXZHT2VLAGWLC5TOB",
+      "name": "GMO Trust",
+      "kind": "issuer",
+      "source": "https://stablecoin.z.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "GBNLJIYH34UWO5YZFA3A3HD3N76R6DOI33N4JONUOHEEYZYCAYTEJ5AK",
+      "name": "Realio",
+      "kind": "issuer",
+      "source": "https://realio.fund/.well-known/stellar.toml"
+    },
+    {
+      "address": "GBRKMQ4IO5UURRRFLGLDIWBOWEF7ENC2BU5PB26ATAQRSWIZALE5EW2L",
+      "name": "Realio",
+      "kind": "service",
+      "source": "https://realio.fund/.well-known/stellar.toml"
+    },
+    {
+      "address": "GBDTAQDRSX3QOEAQQKYWRGOTFE5FHQTLIH5YAF2HGUY3PBKRXWDKBLHN",
+      "name": "Afreum",
+      "kind": "issuer",
+      "source": "https://afreum.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "GBX6YI45VU7WNAAKA3RBFDR3I3UKNFHTJPQ5F6KOOKSGYIAM4TRQN54W",
+      "name": "Afreum",
+      "kind": "issuer",
+      "source": "https://afreum.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "GCJFH6HI5UPQVTUUOAS7JPOEPCQZCNGM63GWMBL6ULGUL4XUXRIXXIEQ",
+      "name": "Afreum",
+      "kind": "issuer",
+      "source": "https://afreum.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "GDNUVPUOMWOF2ML5FA5E4HQDX7EHV3VCJTLLTO563PUMZKMHJUJIJSYI",
+      "name": "Afreum",
+      "kind": "issuer",
+      "source": "https://afreum.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "GASBLVHS5FOABSDNW5SPPH3QRJYXY5JHA2AOA2QHH2FJLZBRXSG4SWXT",
+      "name": "Wirex",
+      "kind": "issuer",
+      "source": "https://wxt.wirexapp.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "GBBS25EGYQPGEZCGCFBKG4OAGFXU6DSOQBGTHELLJT3HZXZJ34HWS6XV",
+      "name": "Glo Dollar",
+      "kind": "issuer",
+      "source": "https://app.glodollar.org/.well-known/stellar.toml"
+    },
+    {
+      "address": "GAVH5ZWACAY2PHPUG4FL3LHHJIYIHOFPSIUGM2KHK25CJWXHAV6QKDMN",
+      "name": "FxDAO",
+      "kind": "issuer",
+      "source": "https://assets.fxdao.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "GAX5TXB5RYJNLBUR477PEXM4X75APK2PGMTN6KEFQSESGWFXEAKFSXJO",
+      "name": "Phoenix Protocol",
+      "kind": "issuer",
+      "source": "https://app.phoenix-hub.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "GCHI6I3X62ND5XUMWINNNKXS2HPYZWKFQBZZYBSMHJ4MIP2XJXSZTXRF",
+      "name": "Reflector",
+      "kind": "issuer",
+      "source": "https://reflector.network/.well-known/stellar.toml"
+    },
+    {
+      "address": "GBDVX4VELCDSQ54KQJYTNHXAHFLBCA77ZY2USQBM4CSHTTV7DME7KALE",
+      "name": "KALE",
+      "kind": "issuer",
+      "source": "https://kalepail.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "GBOVQKJYHXRR3DX6NOX2RRYFRCUMSADGDESTDNBDS6CDVLGVESRTAC47",
+      "name": "ThreeFold",
+      "kind": "issuer",
+      "source": "https://threefold.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "GALLBRBQHAPW5FOVXXHYWR6J4ZDAQ35BMSNADYGBW25VOUHUYRZM4XIL",
+      "name": "Allbridge",
+      "kind": "issuer",
+      "source": "https://allbridge.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "GA6HCMBLTZS5VYYBCATRBRZ3BZJMAFUDKYYF6AH6MVCMGWMRDNSWJPIH",
+      "name": "Mobius Network",
+      "kind": "issuer",
+      "source": "https://mobius.network/.well-known/stellar.toml"
+    },
+    {
+      "address": "GC6OYQJIZF3HFXCYPFCBXYXNGIBQ4TNSFUBUXQJOZWIP6F3YZK4QH3VQ",
+      "name": "Scopuly",
+      "kind": "issuer",
+      "source": "https://scopuly.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "GDERSSCKJQPPXUQOZIOXGRVAGNLVPVZCJ2MAX7RCMVMWGRPVAEG7XGTK",
+      "name": "WhaleHub",
+      "kind": "issuer",
+      "source": "https://whalehub.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "GA2BEREZ5YCSVZ6OWME37DIOFEA7YH4ZLESVER3CMYIQAI24B5HMZMWZ",
+      "name": "Zeam Money",
+      "kind": "issuer",
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GA37M2LDWCDWPCHIST3NHF7GTYX55MN7IKXI56LPQ2QRJGSZQV6HCVLI",
+      "name": "Zeam Money",
+      "kind": "service",
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GAKTLPC4ZV37SSCITQ5IS5AQ4WPF4CF4VZJQPPAROSGXMYOATF5U6XPR",
+      "name": "Zeam Money",
+      "kind": "issuer",
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GAM5BKSKTHYS6IE4OUHCISGI6YVH75XIMOCG4RB5TR74KZDJRSNKEURZ",
+      "name": "Zeam Money",
+      "kind": "issuer",
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GAP5YLVKIS5UCT4IPEZASWOHKFSGWCJMWZ3SSIMARADIANT4XBRKGON5",
+      "name": "Zeam Money",
+      "kind": "issuer",
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GAROH4EV3WVVTRQKEY43GZK3XSRBEYETRVZ7SVG5LHWOAANSMCTJBB3U",
+      "name": "Zeam Money",
+      "kind": "issuer",
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GAT63G6FINKAES4473ZZZT3SYJVUIXKYBVFBQYQHEZF6EE3VY5AGBTCZ",
+      "name": "Zeam Money",
+      "kind": "issuer",
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GAVK5PDALDU5JHEOTUSGX3CGYWQ323WLTJHD7NGUSUXWTN74XIYOMURZ",
+      "name": "Zeam Money",
+      "kind": "issuer",
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GBBEPUYZBIB6H5WYTJBXXCESNXUBPTQILTCBGCJXJ7SIJ3W52V6IBWPZ",
+      "name": "Zeam Money",
+      "kind": "issuer",
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GBD4POYDWBVXJ7YP5KGPIXVNFLBLYCLXXGVX3CIL5CZ7HL2DKSKXTZSZ",
+      "name": "Zeam Money",
+      "kind": "issuer",
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GBGS4YM4WVWUGS6T53CIPDFAWCCO66T2RUT5GX6HSNJA2BF76Y33NGNZ",
+      "name": "Zeam Money",
+      "kind": "issuer",
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GC6W2P4RBL5IPNVCP2IFRQ7K3PXZ2PMPXVS5E4MIZMAZF64UHSF5KESZ",
+      "name": "Zeam Money",
+      "kind": "issuer",
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GCGJOW22JXLVK3DC6YOSENXFEEMMFDNKWNWQYEKKUXSDG7VDIVKAPXPQ",
+      "name": "Zeam Money",
+      "kind": "service",
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GCTG4YT2ZTYRODK5JCXFJ6V7P6HMQ62L27PPG5UGK57VUFDJ7DFDGBPZ",
+      "name": "Zeam Money",
+      "kind": "issuer",
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GD3MMNHD5U5H732GTLYO7DZVUNGPVP462KVNFO4HALNPP6C7ESQAGOLD",
+      "name": "Zeam Money",
+      "kind": "issuer",
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GDK7HJ6ZXDCXB7JFBL7K2PS2YIM76N7WYY6VK7SYO5YXBY7HZJE3MWKZ",
+      "name": "Zeam Money",
+      "kind": "issuer",
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GDLTLRHLJBRL2ARGHMGWCKS4FWE3Z6R3KFJNUY44F2AS3ML4USF7GHSZ",
+      "name": "Zeam Money",
+      "kind": "issuer",
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GDZBAWPUGAJI4CQTO53O6Y33WEZ4IRVDBLDYUY6EKGICP7OK53OYZARZ",
+      "name": "Zeam Money",
+      "kind": "issuer",
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GDZL62FHKSJCFLX4H5ANAJCQEKOTNSSCLQHHKSSDQSIP23JTUWQVHW7X",
+      "name": "Zeam Money",
+      "kind": "service",
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GACKTN5DAZGWXRWB2WLM6OPBDHAMT6SJNGLJZPQMEZBUR4JUGBX2UK7V",
+      "name": "Montelibero",
+      "kind": "issuer",
+      "source": "https://mtlf.me/.well-known/stellar.toml"
+    },
+    {
+      "address": "GDHDC4GBNPMENZAOBB4NCQ25TGZPDRK6ZGWUGSI22TVFATOLRPSUUSDM",
+      "name": "Montelibero",
+      "kind": "issuer",
+      "source": "https://mtlf.me/.well-known/stellar.toml"
+    },
+    {
+      "address": "GCGLKWJX5BPX2BOCOHYA6KUBZ67FR23DAHLG7VD3YRTGEYGZX57KUGFP",
+      "name": "LOBSTR",
+      "kind": "service",
+      "source": "https://lobstr.co/.well-known/stellar.toml"
+    }
+  ],
+  "reports": []
+}

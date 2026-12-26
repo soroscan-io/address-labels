@@ -1,0 +1,43 @@
+name: Suggest a name
+description: Tell which organization or service is behind an address
+title: "name: "
+labels: ["name"]
+body:
+  - type: input
+    id: address
+    attributes:
+      label: Address
+      description: An account (G...) or a contract (C...) on mainnet
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: The organization or service. People are not named here.
+      placeholder: "e.g. Kraken"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - Exchange, keeps the money of many customers together
+        - Issuer, creates a token
+        - Protocol, runs as contracts on the network
+        - Service, such as a wallet or a bridge
+        - Foundation
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: Proof
+      description: |
+        One of these:
+        - a link to a page of the organization that shows the address
+        - the domain, when its stellar.toml lists the account and the account has it as home domain
+        - for an exchange, a screenshot of its deposit screen with the address on it, without your memo and your balance
+    validations:
+      required: true

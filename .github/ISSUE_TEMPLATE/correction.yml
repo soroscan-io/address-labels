@@ -1,0 +1,26 @@
+name: Correct or remove an entry
+description: A name is wrong or out of date, or a report is not right
+title: "correction: "
+labels: ["correction"]
+body:
+  - type: input
+    id: address
+    attributes:
+      label: Address
+      description: The address of the entry
+    validations:
+      required: true
+  - type: textarea
+    id: what-is-wrong
+    attributes:
+      label: What is wrong
+      description: What the entry says, and what it has to say instead
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: Proof
+      description: Something that others can check. If the address is yours, say so, and we agree here on a way to show it.
+    validations:
+      required: true

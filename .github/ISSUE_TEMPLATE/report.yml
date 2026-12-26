@@ -1,0 +1,30 @@
+name: Report an address
+description: Warn others about an address that takes people's money or poses as somebody else
+title: "report: "
+labels: ["report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Everything you write here is public. Never share a secret key or a recovery phrase with anybody. Nobody can take back a payment on Stellar, so whoever offers that for a fee wants more of your money.
+  - type: input
+    id: address
+    attributes:
+      label: Address
+      description: An account (G...) or a contract (C...) on mainnet
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you saw and did, step by step, with dates
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Something that others can check, such as transactions, the address of the website, or screenshots
+    validations:
+      required: true
