@@ -20,9 +20,20 @@ A name needs one of these proofs, and its entry links to it:
 
 Only organizations and services are named, never people.
 
-A report needs evidence, which others can check, that the address takes people's money or poses as somebody else. It says in a few words what happened and links to the issue, where everybody can read the evidence and answer.
+A report needs evidence, which others can check, that the address takes people's money or poses as somebody else.
 
 A name is not a recommendation, and an address without a report can still be dangerous.
+
+## From a report to a warning
+
+1. Somebody fills in the form, here or through the Report link on the page of an address at Soroscan. The report is public at once, but nobody is warned yet.
+2. A maintainer checks the evidence on the network and answers in the issue. When something is missing, the answer says what.
+3. When the evidence holds, a pull request adds the address, a sentence about what happened and a link to the issue. Reports by maintainers go the same way, so every warning has an issue behind it.
+4. The merge closes the issue, and Soroscan shows the warning a few minutes later.
+
+A report that does not hold is closed with the reason. Whoever owns a reported address can answer in the issue at any time or ask for a correction, and a warning that turns out to be wrong is removed in the same open way.
+
+Suggested names take the same steps.
 
 ## Entries
 

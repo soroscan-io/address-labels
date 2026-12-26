@@ -7,6 +7,8 @@ body:
     attributes:
       value: |
         Everything you write here is public. Never share a secret key or a recovery phrase with anybody. Nobody can take back a payment on Stellar, so whoever offers that for a fee wants more of your money.
+
+        A maintainer checks the evidence and answers in the issue. Nobody is warned before that. [What happens to a report](https://github.com/soroscan-io/address-labels#from-a-report-to-a-warning)
   - type: input
     id: address
     attributes:
