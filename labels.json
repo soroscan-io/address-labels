@@ -121,6 +121,18 @@
       "source": "https://docs.aqua.network/developers/reference/addresses-and-networks"
     },
     {
+      "address": "CA6PUJLBYKZKUEKLZJMKBZLEKP2OTHANDEOWSFF44FTSYLKQPIICCJBE",
+      "name": "Aquarius XLM/USDC pool",
+      "kind": "protocol",
+      "source": "https://amm-api.aqua.network/pools/CA6PUJLBYKZKUEKLZJMKBZLEKP2OTHANDEOWSFF44FTSYLKQPIICCJBE/"
+    },
+    {
+      "address": "CCNXGPE4AQCSNEBZO3XJDKKDI3CRLYMVS6UWBBTVDLALLWMJEXBORQ2A",
+      "name": "Aquarius xSolvBTC/SolvBTC pool",
+      "kind": "protocol",
+      "source": "https://amm-api.aqua.network/pools/CCNXGPE4AQCSNEBZO3XJDKKDI3CRLYMVS6UWBBTVDLALLWMJEXBORQ2A/"
+    },
+    {
       "address": "GDJEHTBE6ZHUXSWFI642DCGLUOECLHPF3KSXHPXTSTJ7E3JF6MQ5EZYY",
       "name": "Blend",
       "kind": "issuer",
@@ -185,6 +197,24 @@
       "name": "DeFindex factory",
       "kind": "protocol",
       "source": "https://raw.githubusercontent.com/paltalabs/defindex/main/public/mainnet.contracts.json"
+    },
+    {
+      "address": "CDL74RF5BLYR2YBLCCI7F5FB6TPSCLKEJUBSD2RSVWZ4YHF3VMFAIGWA",
+      "name": "KALE farm",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/kalepail/kale-sc/main/README.md"
+    },
+    {
+      "address": "CBGSBKYMYO6OMGHQXXNOBRGVUDFUDVC2XLC3SXON5R2SNXILR7XCKKY3",
+      "name": "KALE tractor",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/kalepail/kale-site/farm/kale-tractor-sdk/README.md"
+    },
+    {
+      "address": "CA526Y2NQWGWVVQ7RFFPGAZMU66PSYJ3UC2MTVAV4ZU7OM5BOPHDXUSG",
+      "name": "RedStone price feeds",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/redstone-finance/redstone-oracles-monorepo/main/packages/stellar-connector/deployments/stellarMultiFeed/redstone_adapter-id.mainnet"
     },
     {
       "address": "CAE2G5Z77UP7GYPYGFOWFGW7C7J6I4YP2AFGSADRKQY62SYUFLPNFTXL",
