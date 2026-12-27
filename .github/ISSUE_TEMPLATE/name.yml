@@ -22,7 +22,7 @@ body:
     id: project
     attributes:
       label: Project
-      description: The one it belongs to, from https://github.com/soroscan-io/address-labels/tree/main/projects. A project that is missing there has a form of its own.
+      description: The one it belongs to, from https://github.com/soroscan-io/directory/tree/main/projects. A project that is missing there has a form of its own.
     validations:
       required: true
   - type: input

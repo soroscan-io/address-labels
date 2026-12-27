@@ -1,4 +1,4 @@
-# Address labels
+# Soroscan directory
 
 Who is behind an address on Stellar, which projects there are, and which addresses and websites were reported for taking people's money or posing as somebody else. [Soroscan](https://soroscan.io) shows these names, projects and warnings, and everybody is free to use them.
 
@@ -6,10 +6,10 @@ The list covers mainnet. Each project has a file of its own in [projects](projec
 
 ## Add something
 
-- [Suggest a name](https://github.com/soroscan-io/address-labels/issues/new?template=name.yml)
-- [Suggest a project](https://github.com/soroscan-io/address-labels/issues/new?template=project.yml)
-- [Report an address or a website](https://github.com/soroscan-io/address-labels/issues/new?template=report.yml)
-- [Correct or remove an entry](https://github.com/soroscan-io/address-labels/issues/new?template=correction.yml)
+- [Suggest a name](https://github.com/soroscan-io/directory/issues/new?template=name.yml)
+- [Suggest a project](https://github.com/soroscan-io/directory/issues/new?template=project.yml)
+- [Report an address or a website](https://github.com/soroscan-io/directory/issues/new?template=report.yml)
+- [Correct or remove an entry](https://github.com/soroscan-io/directory/issues/new?template=correction.yml)
 
 Who knows GitHub well can also open a pull request with the file of a project, one project each. It needs no issue: its text says where the proofs are, and the discussion can happen there. Only a report always starts with an issue, because the evidence has to stay where everybody finds it.
 
@@ -150,7 +150,7 @@ One of the two lists is enough. A domain is written in small letters, without `h
 
 ## Use the list in a program
 
-`https://soroscan-io.github.io/address-labels/labels.json` holds everything in one file, which is built from the files here after each change. New fields can be added to it, but the ones it has stay as they are.
+`https://soroscan-io.github.io/directory/labels.json` holds everything in one file, which is built from the files here after each change. New fields can be added to it, but the ones it has stay as they are.
 
 ```json
 {
@@ -168,14 +168,14 @@ One of the two lists is enough. A domain is written in small letters, without `h
     {
       "address": "the address",
       "note": "What happened, in a sentence or two.",
-      "source": "https://github.com/soroscan-io/address-labels/issues/1"
+      "source": "https://github.com/soroscan-io/directory/issues/1"
     }
   ],
   "domains": [
     {
       "domain": "example.com",
       "note": "What happened, in a sentence or two.",
-      "source": "https://github.com/soroscan-io/address-labels/issues/1"
+      "source": "https://github.com/soroscan-io/directory/issues/1"
     }
   ],
   "projects": [
@@ -188,7 +188,7 @@ One of the two lists is enough. A domain is written in small letters, without `h
       "docs": "https://docs.blend.capital/",
       "source_code": "https://github.com/blend-capital",
       "tokens": ["BLND-GDJEHTBE6ZHUXSWFI642DCGLUOECLHPF3KSXHPXTSTJ7E3JF6MQ5EZYY"],
-      "logo": "https://soroscan-io.github.io/address-labels/logos/blend.png"
+      "logo": "https://soroscan-io.github.io/directory/logos/blend.png"
     }
   ]
 }

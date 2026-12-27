@@ -9,7 +9,7 @@ from pathlib import Path
 
 import check
 
-SITE = "https://soroscan-io.github.io/address-labels"
+SITE = "https://soroscan-io.github.io/directory"
 
 
 def kind_of(entry, project):
