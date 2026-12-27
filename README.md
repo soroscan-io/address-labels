@@ -11,19 +11,19 @@ The list covers mainnet. Each project has a file of its own in [projects](projec
 - [Report an address](https://github.com/soroscan-io/address-labels/issues/new?template=report.yml)
 - [Correct or remove an entry](https://github.com/soroscan-io/address-labels/issues/new?template=correction.yml)
 
-Who knows GitHub well can also open a pull request with the file of a project.
+Who knows GitHub well can also open a pull request with the file of a project, one project each. It needs no issue: its text says where the proofs are, and the discussion can happen there. Only a report always starts with an issue, because the evidence has to stay where everybody finds it.
 
 ## What gets in
 
 A name needs one of these proofs, and its entry links to it:
 
 - A page of the organization shows the address.
-- The `stellar.toml` of the organization's domain lists the account, and the account has that domain as its home domain. One without the other proves nothing.
+- The `stellar.toml` of the organization's domain lists the account, and the account has that domain as its home domain. One without the other proves nothing. A contract has no home domain, so for one the file has to be on the website of the project.
 - The deposit screen of an exchange shows the address.
 
 Only organizations and services are named, never people.
 
-A project is what an organization or a service offers on Stellar. It needs at least one contract or account with such a proof. One plain sentence says what it offers, without praise, and the links lead to its own website, documentation and source code. A token is listed when its issuer belongs to the project, and either the `stellar.toml` of the issuer's domain lists the token or a page of the project shows its contract.
+A project is what an organization or a service offers on Stellar. It needs at least one contract or account with such a proof. One plain sentence says what it offers, without praise, and the links lead to its own website, documentation and source code. A token is listed when its issuer belongs to the project, and either the `stellar.toml` of the issuer's domain lists the token or a page of the project shows it: its contract, or its code together with its issuer.
 
 A report needs evidence, which others can check, that the address takes people's money or poses as somebody else.
 
@@ -85,6 +85,8 @@ The name of the file is the id of the project. It never changes, because links t
 `website`, `docs`, `source_code`, `tokens` and `tags` can be left out. The main token and the main address come first. `source` is the page with the proof.
 
 A logo is a PNG of 256 x 256 pixels and at most 100 KB in `logos`, with the same name as the file of the project. It comes from the project itself, and has a background of its own, so that it can be seen on light and on dark pages. A project can do without one.
+
+Most tokens bring their own picture through the `stellar.toml` of their issuer. One that cannot do that, and looks different from its project, has it in `logos` too, with the token as its name: `logos/USDT0-GATISXX6BZ6NC7IKQBY37CJD4SOZL3CYZJWXEDG6JVIY4WBS6KXJHN6Q.png`.
 
 | Kind | The project |
 |---|---|
@@ -177,7 +179,7 @@ The name of the file is the number of the issue with the evidence.
 }
 ```
 
-The `kind` of a name is `exchange`, `foundation`, `issuer`, `protocol` (a contract) or `service` (another account).
+The `kind` of a name is `exchange`, `foundation`, `issuer`, `protocol` (a contract) or `service` (another account). A project whose tokens have logos of their own also has `token_logos`, which leads from such a token to its picture.
 
 ## Thanks
 

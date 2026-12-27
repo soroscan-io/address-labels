@@ -205,8 +205,10 @@ def problems_with_logo(name, data, files):
   Everything that is wrong with one logo. All have the same size and no
   transparent parts, so that they stand in a row and can be seen on any page.
   """
-  if name.replace("logos/", "projects/").replace(".png", ".json") not in files or not name.endswith(".png"):
-    return ["has to be logos/ID.png with the ID of a project"]
+  owner, dot, form = name.removeprefix("logos/").rpartition(".")
+  tokens = [token for content in files.values() for token in content.get("tokens", [])]
+  if form != "png" or (f"projects/{owner}.json" not in files and owner not in tokens):
+    return ["has to be logos/ID.png with the ID of a project, or logos/TOKEN.png with one of its tokens"]
   if data[:8] != b"\x89PNG\r\n\x1a\n" or data[12:16] != b"IHDR":
     return ["is not a PNG"]
   problems = []
@@ -245,11 +247,12 @@ def fetch(url):
     return response.read(5_000_000)
 
 
-def why_unproven(entry, get=fetch):
+def why_unproven(entry, website=None, get=fetch):
   """
   What is missing from the proof of a name, or None when it holds. A website
   has to show the address. A stellar.toml can also list somebody else's token,
-  so there the account has to name the domain as well.
+  so there the account has to name the domain as well. A contract can name
+  none, so for one the file has to lie on the website of the project.
   """
   address, source = entry["address"], entry["source"]
   if address.encode() not in get(source):
@@ -257,25 +260,41 @@ def why_unproven(entry, get=fetch):
   if not source.endswith("/.well-known/stellar.toml"):
     return None
   domain = urlsplit(source).hostname
+  if address.startswith("C"):
+    own = urlsplit(website or "").hostname or ""
+    is_own = f".{domain}".endswith(f".{own.removeprefix('www.')}") and own != ""
+    return None if is_own else f"{source} is not on the website of the project"
   named = json.loads(get(f"{HORIZON}/accounts/{address}")).get("home_domain")
   return None if named == domain else f"the account names the domain {named} and not {domain}"
 
 
-def why_not_listed(token, addresses, get=fetch):
+def is_shown(token, page):
+  """Whether a page shows the code of a token right before its issuer, which no other token has together."""
+  code, _, issuer = token.partition("-")
+  text = " ".join(re.sub(r"<[^>]*>", " ", page).split())
+  return re.search(rf"\b{code}\b\W{{0,20}}{issuer}", text) is not None
+
+
+def why_not_listed(token, sources, get=fetch):
   """
   Why a token is not proven to be one of the project, or None when it is. Its
-  contract is one of the proven addresses, or the domain of its issuer lists it.
+  contract is one of the proven addresses, the domain of its issuer lists it,
+  or the page that proves the issuer shows its code there.
   """
-  if contract_of(token) in addresses:
+  if contract_of(token) in sources:
     return None
   code, _, issuer = token.partition("-")
   domain = json.loads(get(f"{HORIZON}/accounts/{issuer}")).get("home_domain")
-  if domain is None:
-    return "its issuer names no domain, and its contract is not one of the addresses"
-  page = f"https://{domain}/.well-known/stellar.toml"
-  listed = get(page).decode(errors="replace").split("[[CURRENCIES]]")[1:]
-  is_listed = any(issuer in entry and re.search(rf"""["']{code}["']""", entry) for entry in listed)
-  return None if is_listed else f"{page} does not list it"
+  reason = "its issuer names no domain that could list it"
+  if domain is not None:
+    page = f"https://{domain}/.well-known/stellar.toml"
+    listed = get(page).decode(errors="replace").split("[[CURRENCIES]]")[1:]
+    if any(issuer in entry and re.search(rf"""["']{code}["']""", entry) for entry in listed):
+      return None
+    reason = f"{page} does not list it"
+  if is_shown(token, get(sources[issuer]).decode(errors="replace")):
+    return None
+  return f"{reason}, and the project shows neither its contract nor its code with its issuer"
 
 
 def look_up(name, content, get=fetch):
@@ -286,9 +305,9 @@ def look_up(name, content, get=fetch):
   entries = content["addresses"]
   if name.startswith("reports/"):
     entries = [{"name": entry["address"], "address": entry["address"], "source": issue_of(name)} for entry in entries]
-  addresses = {entry["address"] for entry in entries}
-  claims = [(entry["name"], why_unproven, (entry,)) for entry in entries]
-  claims += [(token, why_not_listed, (token, addresses)) for token in content.get("tokens", [])]
+  sources = {entry["address"]: entry["source"] for entry in entries}
+  claims = [(entry["name"], why_unproven, (entry, content.get("website"))) for entry in entries]
+  claims += [(token, why_not_listed, (token, sources)) for token in content.get("tokens", [])]
   for claim, why_wrong, facts in claims:
     try:
       reason = why_wrong(*facts, get)

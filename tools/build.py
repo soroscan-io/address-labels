@@ -42,11 +42,13 @@ def build(files, logos=()):
       )
     if folder == "projects":
       logo = f"logos/{id}.png"
+      token_logos = {token: f"{SITE}/logos/{token}.png" for token in content.get("tokens", []) if f"logos/{token}.png" in logos}
       projects.append(
         {
           "id": id,
           **{field: value for field, value in content.items() if field != "addresses"},
           **({"logo": f"{SITE}/{logo}"} if logo in logos else {}),
+          **({"token_logos": token_logos} if token_logos else {}),
         }
       )
   return {"names": names, "reports": reports, "projects": projects}
