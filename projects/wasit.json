@@ -1,0 +1,20 @@
+{
+  "name": "Wasit",
+  "kind": "tool",
+  "about": "Developers use it to test whether their paid services take and settle payments correctly.",
+  "website": "https://www.usewasit.dev/",
+  "docs": "https://www.usewasit.dev/docs",
+  "source_code": "https://github.com/wasit-labs/wasit",
+  "addresses": [
+    {
+      "address": "GDAQ5TDRWB2GJ5OKN4QZKGJDUKZ5MTUTQNO2H6SD3RIMMZXIGQI2RBCA",
+      "name": "Wasit test receiver",
+      "source": "https://github.com/wasit-labs/wasit/blob/main/.planning/instawards/sow2/week-5/copies/mainnet-run-080/mainnet-run-0.8.0.txt"
+    },
+    {
+      "address": "GAOLORFNTCHKMQUI4U3Z7ZWXHJLXESAJLI6ZDK3AQ5X2D7PPTM3H3M32",
+      "name": "Wasit test payer",
+      "source": "https://github.com/wasit-labs/wasit/blob/main/.planning/instawards/sow2/week-5/copies/mainnet-run-080/mainnet-run-0.8.0.txt"
+    }
+  ]
+}
