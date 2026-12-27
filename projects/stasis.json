@@ -1,0 +1,15 @@
+{
+  "name": "Stasis",
+  "kind": "stablecoin",
+  "about": "Issues EURS, a token that follows the euro.",
+  "website": "https://stasis.net/",
+  "tokens": ["EURS-GC5FGCDEOGOGSNWCCNKS3OMEVDHTE3Q5A5FEQWQKV3AXA7N6KDQ2CUZJ"],
+  "addresses": [
+    {
+      "address": "GC5FGCDEOGOGSNWCCNKS3OMEVDHTE3Q5A5FEQWQKV3AXA7N6KDQ2CUZJ",
+      "name": "Stasis",
+      "tags": ["issuer"],
+      "source": "https://stasis.net/.well-known/stellar.toml"
+    }
+  ]
+}
