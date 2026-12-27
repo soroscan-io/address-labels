@@ -103,6 +103,7 @@ A logo is a PNG of 256 x 256 pixels and at most 100 KB in `logos`, with the same
 | Tag | The address |
 |---|---|
 | `bridge` | moves tokens or messages from and to other networks |
+| `do-not-use` | is one that the project itself warns about, for example after an attack |
 | `factory` | creates other contracts, such as pools |
 | `governance` | decides about the settings of a project |
 | `issuer` | makes tokens |
