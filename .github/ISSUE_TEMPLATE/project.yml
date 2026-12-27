@@ -58,4 +58,4 @@ body:
     id: links
     attributes:
       label: More links
-      description: Documentation and source code, when they are public
+      description: Documentation, source code and the logo, when they are public
