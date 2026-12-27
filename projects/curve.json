@@ -1,0 +1,28 @@
+{
+  "name": "Curve",
+  "kind": "defi",
+  "about": "People swap dollar tokens of different companies for each other here.",
+  "website": "https://www.curve.finance/",
+  "docs": "https://docs.curve.finance/",
+  "source_code": "https://github.com/curvefi",
+  "addresses": [
+    {
+      "address": "CC2DWZ5RDSC5BZKEDQ5BABNUATX5EFJ4GCOENDXULEDVBHH2OKXFKYS5",
+      "name": "Curve pool factory",
+      "tags": ["factory"],
+      "source": "https://raw.githubusercontent.com/curvefi/curve-frontend/main/apps/stellar/src/lib/networks.ts"
+    },
+    {
+      "address": "CDBO7EYIJEORR5OFQ6S7CD53GLJXSQIKKABDIXDPGYRCINOXDHK35NJQ",
+      "name": "Curve USDT0/USDC pool",
+      "tags": ["pool"],
+      "source": "https://prices.curve.finance/v1/chains/stellar"
+    },
+    {
+      "address": "CCCIPCJDDIGV7HAVUNAWHOLD3LGJ7N6OLS5RMGQXJFT2QBDNHMF2DKNI",
+      "name": "Curve USDC/USDT0/PYUSD pool",
+      "tags": ["pool"],
+      "source": "https://prices.curve.finance/v1/chains/stellar"
+    }
+  ]
+}
