@@ -1,0 +1,16 @@
+{
+  "name": "NEAR Intents",
+  "kind": "bridge",
+  "about": "People swap tokens of one network for tokens of another here.",
+  "website": "https://near-intents.org/",
+  "docs": "https://docs.near-intents.org/",
+  "source_code": "https://github.com/near/intents",
+  "addresses": [
+    {
+      "address": "GDJ4JZXZELZD737NVFORH4PSSQDWFDZTKW3AIDKHYQG23ZXBPDGGQBJK",
+      "name": "NEAR Intents treasury",
+      "tags": ["treasury"],
+      "source": "https://docs.near-intents.org/security-compliance/treasury-addresses"
+    }
+  ]
+}
