@@ -1,0 +1,54 @@
+{
+  "name": "Nila",
+  "kind": "defi",
+  "about": "Farmers in India borrow the money for planting here, and pay it back after the harvest.",
+  "website": "https://nila.land/",
+  "source_code": "https://github.com/NilaDAO/nila-soroban",
+  "addresses": [
+    {
+      "address": "CAJ2JJLZJ3QDV3BFYP5IH2SO3GYTIW7NLK2MK5YFUNXFDQ6T3ZOCQGZJ",
+      "name": "Nila crop fund",
+      "tags": ["pool"],
+      "source": "https://nila.land/audit/facts.txt"
+    },
+    {
+      "address": "CDTG4XSKBFJQCSPXEAYXEOUW5HE7BMIHYIXT4X5HJMHGDEJC5ZPT34XM",
+      "name": "Nila rupee exchange",
+      "tags": ["pool"],
+      "source": "https://nila.land/audit/facts.txt"
+    },
+    {
+      "address": "CCSB26TZKGMASFLVHRTJJNVJL3APP5NX5MZ7EJVQTRE7AQBBJLCESNDC",
+      "name": "Nila crop calendar",
+      "source": "https://nila.land/audit/facts.txt"
+    },
+    {
+      "address": "CAWW5N5OJ53CEBK2TSAZEIU6SWYHU3CDXSK6N7Q3RLKFVBX2MX5UHODN",
+      "name": "Nila nIN token",
+      "tags": ["token"],
+      "source": "https://nila.land/audit/facts.txt"
+    },
+    {
+      "address": "CDGXC3GRMNSSM4GTRTF7HB4GD47BKOB7F5QTZJV5YZ5GYRKS6QOW54TX",
+      "name": "Nila land titles",
+      "source": "https://nila.land/audit/facts.txt"
+    },
+    {
+      "address": "CCZOASMPMTKWLLKBYULQOCE4UGUDZ5AK4PFIO6R7KRPWIOCRK56MQ7SA",
+      "name": "Nila roles",
+      "source": "https://nila.land/audit/facts.txt"
+    },
+    {
+      "address": "CDLG5L7NYR56UJ7DPK6VP4X6OZPWXIGG7G3NPUBM762ELOWL2X4RYSDU",
+      "name": "Nila account factory",
+      "tags": ["factory"],
+      "source": "https://nila.land/audit/facts.txt"
+    },
+    {
+      "address": "GABG43CGVHEJBZ24ABEULUCY6SZCETNKC6YNFXQNDFN5H4SKEXG6IG5A",
+      "name": "Nila",
+      "tags": ["issuer"],
+      "source": "https://nila.land/audit/facts.txt"
+    }
+  ]
+}
