@@ -1,0 +1,53 @@
+{
+  "name": "STBL",
+  "kind": "stablecoin",
+  "about": "People hand in tokens backed by US government bonds and get USST, a token that follows the US dollar.",
+  "website": "https://www.stbl.com/",
+  "docs": "https://docs.stbl.com/",
+  "addresses": [
+    {
+      "address": "CBZ4DCE7PYMUTOAKKUTRSUPT3FJFVOWCSKWUM5A72D6SAVMUJE5JN2PJ",
+      "name": "STBL USST token",
+      "tags": ["token"],
+      "source": "https://docs.stbl.com/docs/introduction/developer-overview"
+    },
+    {
+      "address": "CA7AG25C72ZNHBKYJEGZ4GDZJO3A5OH4CT7ICBN6SE3HS43W4E4S4AGO",
+      "name": "STBL YLD token",
+      "tags": ["token"],
+      "source": "https://docs.stbl.com/docs/introduction/developer-overview"
+    },
+    {
+      "address": "CBPPOZ56UGLPIF6TGJZUA6LM7OEWQUVMX2SGAV3ZT5EOXRGSXR3CKQM7",
+      "name": "STBL core",
+      "source": "https://docs.stbl.com/docs/introduction/developer-overview"
+    },
+    {
+      "address": "CBFFLSKTIQIHFJTVEFZ2NF2ZNF2IPXUDOPUGLC4PUPMRUAFPABTSBRAJ",
+      "name": "STBL register",
+      "source": "https://docs.stbl.com/docs/introduction/developer-overview"
+    },
+    {
+      "address": "CD2HWOVQFUABQEMEI3X4AT2GJUWRRYYBT76O3NWJY5BHCJ3MOLZA35VC",
+      "name": "STBL USST issuer for USDY",
+      "source": "https://docs.stbl.com/docs/introduction/developer-overview"
+    },
+    {
+      "address": "CA2MXWMZPB2G5HHKPN47L4JI7IYWBFXZ66L4OO2EMXD3W2MKCMF6AVNM",
+      "name": "STBL USDY oracle",
+      "tags": ["oracle"],
+      "source": "https://docs.stbl.com/docs/introduction/developer-overview"
+    },
+    {
+      "address": "CAFLYLGCR6PSG2OR2O7GIQSXTMYIX4SM575EDIZA5HCNNVCCLYJSDXO7",
+      "name": "STBL USDY RWA oracle",
+      "tags": ["oracle"],
+      "source": "https://docs.stbl.com/docs/introduction/developer-overview"
+    },
+    {
+      "address": "CATOPAHXKSGLQ4RL37AP2I5SNPCAQ6Q5XMTHD5WQF27CUDHRYGBQV6FD",
+      "name": "STBL USDY yield distributor",
+      "source": "https://docs.stbl.com/docs/introduction/developer-overview"
+    }
+  ]
+}
