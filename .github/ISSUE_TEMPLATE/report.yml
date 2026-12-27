@@ -1,5 +1,5 @@
-name: Report an address
-description: Warn others about an address that takes people's money or poses as somebody else
+name: Report an address or a website
+description: Warn others about an address or a website that takes people's money or poses as somebody else
 title: "report: "
 labels: ["report"]
 body:
@@ -9,11 +9,11 @@ body:
         Everything you write here is public. Never share a secret key or a recovery phrase with anybody. Nobody can take back a payment on Stellar, so whoever offers that for a fee wants more of your money.
 
         A maintainer checks the evidence and answers in the issue. Nobody is warned before that. [What happens to a report](https://github.com/soroscan-io/address-labels#from-a-report-to-a-warning)
-  - type: input
+  - type: textarea
     id: address
     attributes:
-      label: Address
-      description: An account (G...) or a contract (C...) on mainnet
+      label: Address or website
+      description: An account (G...) or a contract (C...) on mainnet, a website such as example.com, or both. One on each line, and websites without https://, so that nobody opens them by mistake.
     validations:
       required: true
   - type: textarea
@@ -27,6 +27,6 @@ body:
     id: evidence
     attributes:
       label: Evidence
-      description: Something that others can check, such as transactions, the address of the website, or screenshots
+      description: Something that others can check, such as transactions or screenshots. A website can change or disappear, so show what it says and which address it asks people to pay.
     validations:
       required: true

@@ -22,11 +22,12 @@ def kind_of(entry, project):
 
 
 def build(files, logos=()):
-  names, reports, projects = [], [], []
+  names, reports, domains, projects = [], [], [], []
   for name, content in files.items():
     folder, _, id = name.removesuffix(".json").rpartition("/")
     if folder == "reports":
-      reports += [{**entry, "source": check.issue_of(name)} for entry in content["addresses"]]
+      reports += [{**entry, "source": check.issue_of(name)} for entry in content.get("addresses", [])]
+      domains += [{**entry, "source": check.issue_of(name)} for entry in content.get("domains", [])]
       continue
     for entry in content["addresses"]:
       belongs = {"project": id} if folder == "projects" else {}
@@ -51,7 +52,7 @@ def build(files, logos=()):
           **({"token_logos": token_logos} if token_logos else {}),
         }
       )
-  return {"names": names, "reports": reports, "projects": projects}
+  return {"names": names, "reports": reports, "domains": domains, "projects": projects}
 
 
 if __name__ == "__main__":

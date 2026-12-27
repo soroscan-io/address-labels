@@ -56,6 +56,29 @@ TAGS = [
   "vault",
 ]
 
+# many people have a website below these names, so a report needs the full name of the one
+SHARED_HOSTS = [
+  "blogspot.com",
+  "carrd.co",
+  "firebaseapp.com",
+  "framer.app",
+  "gitbook.io",
+  "github.io",
+  "herokuapp.com",
+  "netlify.app",
+  "notion.site",
+  "onrender.com",
+  "pages.dev",
+  "sites.google.com",
+  "vercel.app",
+  "web.app",
+  "webflow.io",
+  "weebly.com",
+  "wixsite.com",
+  "wordpress.com",
+  "workers.dev",
+]
+
 VERSION_BYTES = {"G": 6 << 3, "C": 2 << 3}
 
 
@@ -98,13 +121,26 @@ def each_once(is_right):
   return is_right_list
 
 
+def is_filled(value):
+  return isinstance(value, list) and value != []
+
+
 ADDRESS = (is_address, "is not a Stellar address, or has a typo in it")
-ADDRESSES = (lambda value: isinstance(value, list) and value != [], "has to be a list with at least one address")
+ADDRESSES = (is_filled, "has to be a list with at least one address")
+DOMAIN = (
+  matches(r"(?=.{1,253}$)(?!www\..+\.)([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?\.)+([a-z]{2,63}|xn--[a-z0-9-]{0,58}[a-z0-9])"),
+  "has to be the plain name of a website in small letters, such as example.com, without https://, www. or a path",
+)
+DOMAINS = (is_filled, "has to be a list with at least one website")
 NAME = (
   matches(r"[A-Za-z0-9][A-Za-z0-9 .,&()+:'/-]{1,39}"),
   "has to be 2 to 40 plain characters",
 )
 LINK = (matches(r"https://[a-z0-9.-]+\.[a-z]{2,}(/[!-~]*)?"), "has to be an https link")
+NOTE = (
+  matches(r"[A-Z][ -~]{9,198}\."),
+  "has to say what happened in plain words, at most 200 characters, and end with a period",
+)
 
 # for each field, what makes it right and what to say when it is not
 PROJECT = {
@@ -129,20 +165,16 @@ NAMED = {
     "has to be an https link to the page that proves the name",
   ),
 }
-REPORTED = {
-  "address": ADDRESS,
-  "note": (
-    matches(r"[A-Z][ -~]{9,198}\."),
-    "has to say what happened in plain words, at most 200 characters, and end with a period",
-  ),
-}
+CASE = {"addresses": ADDRESSES, "domains": DOMAINS}
+REPORTED = {"address": ADDRESS, "note": NOTE}
+REPORTED_DOMAIN = {"domain": DOMAIN, "note": NOTE}
 OPTIONAL = {"website", "docs", "source_code", "tokens", "tags"}
 
-# for each file, the fields it has and the fields of its addresses
+# for each file, the fields it has and the fields of the entries in its lists
 SHAPES = {
-  r"projects/(?=[^/]{2,40}\.json$)[a-z0-9]+(-[a-z0-9]+)*\.json": (PROJECT, NAMED),
-  r"network\.json": ({"addresses": ADDRESSES}, NAMED),
-  r"reports/[1-9][0-9]*\.json": ({"addresses": ADDRESSES}, REPORTED),
+  r"projects/(?=[^/]{2,40}\.json$)[a-z0-9]+(-[a-z0-9]+)*\.json": (PROJECT, {"addresses": NAMED}),
+  r"network\.json": ({"addresses": ADDRESSES}, {"addresses": NAMED}),
+  r"reports/[1-9][0-9]*\.json": (CASE, {"addresses": REPORTED, "domains": REPORTED_DOMAIN}),
 }
 
 
@@ -180,15 +212,21 @@ def problems_in(name, content):
     return ["has to be projects/ID.json with small letters, digits and single hyphens, or reports/ISSUE.json"]
   if isinstance(content, ValueError):
     return [f"is not JSON: {content}"]
-  rules, rules_of_addresses = shape
+  rules, lists = shape
+  if rules is CASE:
+    given = set(content) if isinstance(content, dict) else set()
+    if not given or not given <= set(CASE):
+      return ["needs addresses, domains or both, and no other field"]
+    rules = {field: rule for field, rule in CASE.items() if field in given}
   problems = problems_with(content, rules)
   if problems:
     return problems
-  for position, entry in enumerate(content["addresses"], start=1):
-    problems += [f"addresses, entry {position}: {problem}" for problem in problems_with(entry, rules_of_addresses)]
+  for field, rules_of_entry in lists.items():
+    for position, entry in enumerate(content.get(field, []), start=1):
+      problems += [f"{field}, entry {position}: {problem}" for problem in problems_with(entry, rules_of_entry)]
   if problems:
     return problems
-  issuers = {entry["address"] for entry in content["addresses"] if "issuer" in entry.get("tags", [])}
+  issuers = {entry["address"] for entry in content.get("addresses", []) if "issuer" in entry.get("tags", [])}
   return [
     f"tokens: the issuer of {token} is not one of the addresses with the tag issuer"
     for token in content.get("tokens", [])
@@ -222,17 +260,49 @@ def problems_with_logo(name, data, files):
   return problems
 
 
-def problems_between(files):
-  """The addresses that have two names or two reports."""
+def covers(domain, host):
+  """A domain stands for itself and for everything below it."""
+  return f".{host}".endswith(f".{domain}")
+
+
+def hosts_in(content):
+  """The websites that a file of names leads to."""
+  links = [content[field] for field in ("website", "docs", "source_code") if field in content]
+  links += [entry["source"] for entry in content["addresses"]]
+  return [urlsplit(link).hostname for link in links]
+
+
+def problems_with_domains(files):
+  """The reported domains that stand in two places, or that would warn about a website nobody reported."""
+  spared = {host: "where many people have websites of their own" for host in SHARED_HOSTS}
+  for name, content in files.items():
+    if not name.startswith("reports/"):
+      spared.update((host, f"which stands in {name}") for host in hosts_in(content))
   seen = {}
   problems = []
   for name, content in files.items():
-    for entry in content["addresses"]:
+    for domain in [entry["domain"] for entry in content.get("domains", [])]:
+      problems += [(name, f"{domain} covers {host}, {reason}") for host, reason in spared.items() if covers(domain, host)]
+      problems += [
+        (name, f"{domain}: {other} already stands in {place}, and a domain covers everything below it")
+        for other, place in seen.items()
+        if covers(domain, other) or covers(other, domain)
+      ]
+      seen[domain] = name
+  return problems
+
+
+def problems_between(files):
+  """What is wrong with the files together: an entry stands in two places, or a report covers too much."""
+  seen = {}
+  problems = []
+  for name, content in files.items():
+    for entry in content.get("addresses", []):
       place = (name.startswith("reports/"), entry["address"])
       if place in seen:
         problems.append((name, f"{entry['address']} already stands in {seen[place]}"))
       seen[place] = name
-  return problems
+  return problems + problems_with_domains(files)
 
 
 def issue_of(name):
@@ -261,11 +331,18 @@ def why_unproven(entry, website=None, get=fetch):
     return None
   domain = urlsplit(source).hostname
   if address.startswith("C"):
-    own = urlsplit(website or "").hostname or ""
-    is_own = f".{domain}".endswith(f".{own.removeprefix('www.')}") and own != ""
+    own = urlsplit(website or "").hostname
+    is_own = own is not None and covers(own.removeprefix("www."), domain)
     return None if is_own else f"{source} is not on the website of the project"
   named = json.loads(get(f"{HORIZON}/accounts/{address}")).get("home_domain")
   return None if named == domain else f"the account names the domain {named} and not {domain}"
+
+
+def why_unshown(domain, source, get=fetch):
+  """What is missing when a page does not show a website by its whole name, or None when it does."""
+  name = rf"(?<![\w.-])(www\.)?{re.escape(domain)}(?![\w-]|\.\w)"
+  is_there = re.search(name, get(source).decode(errors="replace"), re.IGNORECASE)
+  return None if is_there else f"{source} does not show the website"
 
 
 def is_shown(token, page):
@@ -302,12 +379,13 @@ def look_up(name, content, get=fetch):
   What the network says about the proofs of a file: an error when one is gone,
   a warning when it could not be read, because some websites turn programs away.
   """
-  entries = content["addresses"]
+  entries = content.get("addresses", [])
   if name.startswith("reports/"):
     entries = [{"name": entry["address"], "address": entry["address"], "source": issue_of(name)} for entry in entries]
   sources = {entry["address"]: entry["source"] for entry in entries}
   claims = [(entry["name"], why_unproven, (entry, content.get("website"))) for entry in entries]
   claims += [(token, why_not_listed, (token, sources)) for token in content.get("tokens", [])]
+  claims += [(entry["domain"], why_unshown, (entry["domain"], issue_of(name))) for entry in content.get("domains", [])]
   for claim, why_wrong, facts in claims:
     try:
       reason = why_wrong(*facts, get)
