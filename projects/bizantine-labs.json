@@ -1,0 +1,79 @@
+{
+  "name": "Bizantine Labs",
+  "kind": "defi",
+  "about": "Decides where money of professional investors is lent out, and watches the risks.",
+  "website": "https://bizantinelabs.xyz/",
+  "docs": "https://docs.bizantinelabs.xyz/",
+  "addresses": [
+    {
+      "address": "CDXSG7JNJXZGZURVXDXYM7L2F52JCI7PA6FEQ3LJTLSRBV65MXYPNJML",
+      "name": "Bizantine Labs curator proxy",
+      "source": "https://docs.bizantinelabs.xyz/vaults/tbizusdc-core/overview"
+    },
+    {
+      "address": "CBH7TKSKKYF2AXSMRUCM5RATSB22PVZPBVWN6ZDCHCH37TKR3DKE4XAA",
+      "name": "Bizantine Labs tBizUSDC-CORE vault",
+      "tags": ["vault"],
+      "source": "https://docs.bizantinelabs.xyz/vaults/tbizusdc-core/overview"
+    },
+    {
+      "address": "CCZF6EUIP2ZYSDX6SXMJCIYDQBXKJWMFJ6OJCYBGFZVT4RSK67JIQ2GW",
+      "name": "Bizantine Labs tBizUSDC-CORE token",
+      "tags": ["token"],
+      "source": "https://docs.bizantinelabs.xyz/vaults/tbizusdc-core/overview"
+    },
+    {
+      "address": "CB6XEPVIX4GGQC7M7WU3JI4VCJEDH43SCIWZY6265S3LMZQGOXDUTGX5",
+      "name": "Bizantine Labs ERC-4626 proxy",
+      "source": "https://docs.bizantinelabs.xyz/vaults/tbizusdc-core/overview"
+    },
+    {
+      "address": "CA4SFINF6U2X533ZLTRUNQI3EHFQXAINZR6QXWXT46LKUKORPOQVYYQT",
+      "name": "Bizantine Labs governance",
+      "tags": ["governance"],
+      "source": "https://docs.bizantinelabs.xyz/vaults/tbizusdc-core/overview"
+    },
+    {
+      "address": "CDWB5P44ESHPS47F4USHICZ4O2IPKCBCRTDDWFXVZZDP7H43MTBQQQZO",
+      "name": "Bizantine Labs Blend adapter",
+      "tags": ["strategy"],
+      "source": "https://docs.bizantinelabs.xyz/vaults/tbizusdc-core/overview"
+    },
+    {
+      "address": "CBGZL4EHE77GJ23VD47WDRC4XBXTNFQPG3PSXTQJBGPVTK4WYPRWFVDP",
+      "name": "Bizantine Labs BTC/USDC adapter",
+      "tags": ["strategy"],
+      "source": "https://docs.bizantinelabs.xyz/vaults/tbizusdc-core/overview"
+    },
+    {
+      "address": "CC2WFNZPXZHKTPFCPWLFXGDLEV2YD344MEN72XGUUMXUHY7PDDTCA5TV",
+      "name": "Bizantine Labs XLM/USDC adapter",
+      "tags": ["strategy"],
+      "source": "https://docs.bizantinelabs.xyz/vaults/tbizusdc-core/overview"
+    },
+    {
+      "address": "CCWURNFYN4OHUYDKQGLOCBZ4ABX2ILMVFGT6V4UJ2SGF3FY7ZNPO7IWH",
+      "name": "Bizantine Labs XRP/USDC adapter",
+      "tags": ["strategy"],
+      "source": "https://docs.bizantinelabs.xyz/vaults/tbizusdc-core/overview"
+    },
+    {
+      "address": "CAVFJ5AETBAC52ZNUGIWJSLOHPT43S2HPP4OAFWNBPYINOK4IOTFWR7K",
+      "name": "Bizantine Labs ZEC/USDC adapter",
+      "tags": ["strategy"],
+      "source": "https://docs.bizantinelabs.xyz/vaults/tbizusdc-core/overview"
+    },
+    {
+      "address": "CBPN2FYGGUFUYL73NAIQOJTVGGDZLHW6D4L3M2ING4NPYPHPZS2QK3TU",
+      "name": "Bizantine Labs old governance",
+      "tags": ["governance", "old"],
+      "source": "https://docs.bizantinelabs.xyz/vaults/tbizusdc-core/overview"
+    },
+    {
+      "address": "CCBFW24W4K3D6M6IXE4PDYN262B3H4FKJ3YDGJVDQREGNFZ6ICCB7GGV",
+      "name": "Bizantine Labs old curator proxy",
+      "tags": ["old"],
+      "source": "https://docs.bizantinelabs.xyz/vaults/tbizusdc-core/overview"
+    }
+  ]
+}

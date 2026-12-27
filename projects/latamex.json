@@ -1,0 +1,15 @@
+{
+  "name": "Latamex",
+  "kind": "payments",
+  "about": "Helps businesses in Latin America move money between local currencies and crypto.",
+  "website": "https://www.latamex.com/",
+  "tokens": ["ARST-GCSAZVWXZKWS4XS223M5F54H2B6XPIIXZZGP7KEAIU6YSL5HDRGCI3DG"],
+  "addresses": [
+    {
+      "address": "GCSAZVWXZKWS4XS223M5F54H2B6XPIIXZZGP7KEAIU6YSL5HDRGCI3DG",
+      "name": "Latamex",
+      "tags": ["issuer"],
+      "source": "https://pubnet-sep.latamex.com/.well-known/stellar.toml"
+    }
+  ]
+}

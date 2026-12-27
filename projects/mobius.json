@@ -1,0 +1,15 @@
+{
+  "name": "Mobius Network",
+  "kind": "payments",
+  "about": "An app store that takes its own token as payment; its pages have not changed for years.",
+  "website": "https://mobius.network/",
+  "tokens": ["MOBI-GA6HCMBLTZS5VYYBCATRBRZ3BZJMAFUDKYYF6AH6MVCMGWMRDNSWJPIH"],
+  "addresses": [
+    {
+      "address": "GA6HCMBLTZS5VYYBCATRBRZ3BZJMAFUDKYYF6AH6MVCMGWMRDNSWJPIH",
+      "name": "Mobius Network",
+      "tags": ["issuer"],
+      "source": "https://mobius.network/.well-known/stellar.toml"
+    }
+  ]
+}

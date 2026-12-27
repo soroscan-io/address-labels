@@ -1,0 +1,40 @@
+{
+  "name": "Upshift",
+  "kind": "defi",
+  "about": "People and companies put in dollars or XLM here, and specialists invest them for a return.",
+  "website": "https://www.upshift.finance/",
+  "docs": "https://docs.upshift.finance/",
+  "source_code": "https://github.com/upshift-protocol",
+  "addresses": [
+    {
+      "address": "CALFCZ4TY2CLHDHNJWCZX6JKYGUPV7P3GNQ3UVABXNE5JCV2E774APUM",
+      "name": "Upshift Sentora USDC vault",
+      "tags": ["vault"],
+      "source": "https://docs.upshift.finance/contracts/addresses"
+    },
+    {
+      "address": "CCL3WITWFFXIHV2I52ECV5DPIEOFSTU3PBPR53ILPLF2IP5KHECXRUTY",
+      "name": "Upshift Gami earnUSDC vault",
+      "tags": ["vault"],
+      "source": "https://docs.upshift.finance/contracts/addresses"
+    },
+    {
+      "address": "CC6TRAPQD3NK7THUKWPV5SL2JHKQGNXZVB6S6MVYFSLRWAKEFUWZKZ7J",
+      "name": "Upshift Gami earnXLM vault",
+      "tags": ["vault"],
+      "source": "https://docs.upshift.finance/contracts/addresses"
+    },
+    {
+      "address": "CDUUKPCCGY5NAGCYWEBXVAGVUEDGICB4QLBQMLJTOE4F62AKOEVQPQTH",
+      "name": "Upshift Sentora PYUSD vault",
+      "tags": ["vault"],
+      "source": "https://docs.upshift.finance/contracts/addresses"
+    },
+    {
+      "address": "CAY66YC6UHJVYN2UZJSTT3N6EKAXEWGLUDRVFVCUDKXIIF62I4SZFFNJ",
+      "name": "Upshift Sentora XLM vault",
+      "tags": ["vault"],
+      "source": "https://docs.upshift.finance/contracts/addresses"
+    }
+  ]
+}

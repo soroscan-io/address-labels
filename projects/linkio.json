@@ -1,0 +1,20 @@
+{
+  "name": "Linkio",
+  "kind": "stablecoin",
+  "about": "Issues NGNC, a token that follows the Nigerian naira, and changes currencies for businesses.",
+  "website": "https://www.linkio.world/",
+  "docs": "https://docs.linkio.world/",
+  "tokens": [
+    "NGNC-GASBV6W7GGED66MXEVC7YZHTWWYMSVYEY35USF2HJZBLABLYIFQGXZY6",
+    "GHSC-GASBV6W7GGED66MXEVC7YZHTWWYMSVYEY35USF2HJZBLABLYIFQGXZY6",
+    "KESC-GASBV6W7GGED66MXEVC7YZHTWWYMSVYEY35USF2HJZBLABLYIFQGXZY6"
+  ],
+  "addresses": [
+    {
+      "address": "GASBV6W7GGED66MXEVC7YZHTWWYMSVYEY35USF2HJZBLABLYIFQGXZY6",
+      "name": "Linkio",
+      "tags": ["issuer"],
+      "source": "https://ngnc.online/.well-known/stellar.toml"
+    }
+  ]
+}

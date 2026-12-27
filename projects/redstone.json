@@ -1,0 +1,172 @@
+{
+  "name": "RedStone",
+  "kind": "oracle",
+  "about": "Brings prices of tokens, currencies and other assets onto Stellar for other apps to use.",
+  "website": "https://www.redstone.finance/",
+  "docs": "https://docs.redstone.finance/",
+  "source_code": "https://github.com/redstone-finance",
+  "addresses": [
+    {
+      "address": "CA526Y2NQWGWVVQ7RFFPGAZMU66PSYJ3UC2MTVAV4ZU7OM5BOPHDXUSG",
+      "name": "RedStone price feeds",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/redstone-finance/redstone-oracles-monorepo/main/packages/stellar-connector/deployments/stellarMultiFeed/redstone_adapter-id.mainnet"
+    },
+    {
+      "address": "CCDM2U5E3SBMPJUQCBIER4BSFAVSJTY5I5EQEZIRDZSA3YOJH3YM4TW5",
+      "name": "RedStone BENJI fundamental feed",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/redstone-finance/redstone-oracles-monorepo/main/packages/stellar-connector/deployments/stellarMultiFeed/redstone_price_feed-BENJI_ETHEREUM_FUNDAMENTAL-id.mainnet"
+    },
+    {
+      "address": "CBLEPHLNPTCW3DY2NF5BYCZVECIP2K6YWBA3JDTU3HMQV6AKXB5GKTXA",
+      "name": "RedStone BTC price feed",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/redstone-finance/redstone-oracles-monorepo/main/packages/stellar-connector/deployments/stellarMultiFeed/redstone_price_feed-BTC-id.mainnet"
+    },
+    {
+      "address": "CCYGBQZ5JKE2TGK2XNNVIZRKFEIT27NZADS3XJFSO4CCIH3LHIUP34LG",
+      "name": "RedStone CETES price feed",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/redstone-finance/redstone-oracles-monorepo/main/packages/stellar-connector/deployments/stellarMultiFeed/redstone_price_feed-CETES-id.mainnet"
+    },
+    {
+      "address": "CBC3S2VH7CM3DLGC62QXM4UD4YKCQULRLENAEEO7ZZ6U4OMZIQ5B777O",
+      "name": "RedStone ETH price feed",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/redstone-finance/redstone-oracles-monorepo/main/packages/stellar-connector/deployments/stellarMultiFeed/redstone_price_feed-ETH-id.mainnet"
+    },
+    {
+      "address": "CAY3Q4DVBMS6OXWQWZWNOCVG7M3JNO6GL2PNZSQ6YH3NJOLW7O7IUWES",
+      "name": "RedStone EUROB price feed",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/redstone-finance/redstone-oracles-monorepo/main/packages/stellar-connector/deployments/stellarMultiFeed/redstone_price_feed-EUROB-id.mainnet"
+    },
+    {
+      "address": "CD4H2CN6ROCXVZFDTMLFCSU4O5CKLJP5BCFECNMNZEATNABEDRVGFKNI",
+      "name": "RedStone EURC/EUR price feed",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/redstone-finance/redstone-oracles-monorepo/main/packages/stellar-connector/deployments/stellarMultiFeed/redstone_price_feed-EUROC-EUR-id.mainnet"
+    },
+    {
+      "address": "CDIBUKDR3AUJFOG3Z5PH2UIKTNK6FQEUBODVH4FA7DST4NITPKKYHMAP",
+      "name": "RedStone GILTS price feed",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/redstone-finance/redstone-oracles-monorepo/main/packages/stellar-connector/deployments/stellarMultiFeed/redstone_price_feed-GILTS-id.mainnet"
+    },
+    {
+      "address": "CDF24LSSKG55VEN2MRKNHEWK3XT5YKQ6XRXNVTNSRBMFL2FOMAC2MZ5O",
+      "name": "RedStone KTB price feed",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/redstone-finance/redstone-oracles-monorepo/main/packages/stellar-connector/deployments/stellarMultiFeed/redstone_price_feed-KTB-id.mainnet"
+    },
+    {
+      "address": "CDYTKTOHHMMZQSBGEVTFSOAMN6ABFCRZ6TCNLZNFQZ6OK3ZGDB3666IV",
+      "name": "RedStone MXNe price feed",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/redstone-finance/redstone-oracles-monorepo/main/packages/stellar-connector/deployments/stellarMultiFeed/redstone_price_feed-MXNe-id.mainnet"
+    },
+    {
+      "address": "CB3PNR7FSAHQH3UAVYKSJVPLWEQRPPYVFL2UIR4P3RYEPZLTOF7PL2L4",
+      "name": "RedStone PYUSD price feed",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/redstone-finance/redstone-oracles-monorepo/main/packages/stellar-connector/deployments/stellarMultiFeed/redstone_price_feed-PYUSD-id.mainnet"
+    },
+    {
+      "address": "CBKC3LPRNTAOOJLNLG2GFKSMLLSDNHEUBVJO22Y2MY2RJLLYIXCRPK53",
+      "name": "RedStone SPXU price feed",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/redstone-finance/redstone-oracles-monorepo/main/packages/stellar-connector/deployments/stellarMultiFeed/redstone_price_feed-SPXU-id.mainnet"
+    },
+    {
+      "address": "CA5ZDXNDNOR7RA6M6HAB5ZPITD2NU3DIW2AFJCBTV2MJHRUPQXNI2LSE",
+      "name": "RedStone SolvBTC price feed",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/redstone-finance/redstone-oracles-monorepo/main/packages/stellar-connector/deployments/stellarMultiFeed/redstone_price_feed-SolvBTC-id.mainnet"
+    },
+    {
+      "address": "CDJ26SW7PDQPKFWMPECFWTLXIMLZRBKHII563RAJMLVUEAUFIP6GCPGE",
+      "name": "RedStone SolvBTC.BBN/USD price feed",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/redstone-finance/redstone-oracles-monorepo/main/packages/stellar-connector/deployments/stellarMultiFeed/redstone_price_feed-SolvBTC.BBN_FUNDAMENTAL-USD-id.mainnet"
+    },
+    {
+      "address": "CBCVJGBJGNPMYCEU3YVYQIH5Y6KSNATRLRLCZCMS26QTCUV367AD54BE",
+      "name": "RedStone SolvBTC.BBN price feed",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/redstone-finance/redstone-oracles-monorepo/main/packages/stellar-connector/deployments/stellarMultiFeed/redstone_price_feed-SolvBTC.BBN_FUNDAMENTAL-id.mainnet"
+    },
+    {
+      "address": "CAQY3PREVJLM4Y3HK5SKWMHY5E4ULJO6B4VYQ7AK5IUQX6JC57IVIO7O",
+      "name": "RedStone SolvBTC/USD fundamental feed",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/redstone-finance/redstone-oracles-monorepo/main/packages/stellar-connector/deployments/stellarMultiFeed/redstone_price_feed-SolvBTC_FUNDAMENTAL-USD-id.mainnet"
+    },
+    {
+      "address": "CCE4HNAVDIJJAJQYETON5CCER57MDYXLW45JEXYXI2QMASWFAHAPL5PT",
+      "name": "RedStone SolvBTC fundamental feed",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/redstone-finance/redstone-oracles-monorepo/main/packages/stellar-connector/deployments/stellarMultiFeed/redstone_price_feed-SolvBTC_FUNDAMENTAL-id.mainnet"
+    },
+    {
+      "address": "CAO3JDDO52PV5SNIR4WRLBNTE72CY6B4JO5PNSSRRM4TC5DZ5X5ZSJVC",
+      "name": "RedStone TESOURO price feed",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/redstone-finance/redstone-oracles-monorepo/main/packages/stellar-connector/deployments/stellarMultiFeed/redstone_price_feed-TESOURO-id.mainnet"
+    },
+    {
+      "address": "CC2GB2TZTX24XIAM375YDWUDXA3PR2GDMNFUL2Z5VNXUMKPPOBES3CXM",
+      "name": "RedStone USDC price feed",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/redstone-finance/redstone-oracles-monorepo/main/packages/stellar-connector/deployments/stellarMultiFeed/redstone_price_feed-USDC-id.mainnet"
+    },
+    {
+      "address": "CDMB5QA5QXXSTKYK5FDIL5UCZ5SDW4THIZ3RUJ5J22ZVVGXXOYCDBJYN",
+      "name": "RedStone USDT0 price feed",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/redstone-finance/redstone-oracles-monorepo/main/packages/stellar-connector/deployments/stellarMultiFeed/redstone_price_feed-USDT0-id.mainnet"
+    },
+    {
+      "address": "CAEGYZFAJ3HLSDBUIVJ77SK5HLLS4MPE4LO5OB2W3L2TEDMAS6RCTMZ4",
+      "name": "RedStone USTRY price feed",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/redstone-finance/redstone-oracles-monorepo/main/packages/stellar-connector/deployments/stellarMultiFeed/redstone_price_feed-USTRY-id.mainnet"
+    },
+    {
+      "address": "CAXRDLYBL7ZNE754UX33XTVGTA7MNTIFWURTFJBTRKHPTNP2P36TU2ZF",
+      "name": "RedStone XLM price feed",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/redstone-finance/redstone-oracles-monorepo/main/packages/stellar-connector/deployments/stellarMultiFeed/redstone_price_feed-XLM-id.mainnet"
+    },
+    {
+      "address": "CDK5U5R2GZVJVGGY4ABPARGN3WMCWSIUEF2ONVN2ELNO47GE7SVB57FX",
+      "name": "RedStone earnUSDC/USD fundamental feed",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/redstone-finance/redstone-oracles-monorepo/main/packages/stellar-connector/deployments/stellarMultiFeed/redstone_price_feed-earnUSDC_FUNDAMENTAL-USD-id.mainnet"
+    },
+    {
+      "address": "CC2DNHE5EFPPVJ47BJCRIQCEZ7KVHOATVR5QMNBEKKZQF2EZO7U7YTHT",
+      "name": "RedStone earnUSDC fundamental feed",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/redstone-finance/redstone-oracles-monorepo/main/packages/stellar-connector/deployments/stellarMultiFeed/redstone_price_feed-earnUSDC_FUNDAMENTAL-id.mainnet"
+    },
+    {
+      "address": "CDTDRJMUKLND6X2B6XFOONCB6AAMX2QYD46ELKIT2RSC5LHOXDKHNUJ7",
+      "name": "RedStone earnUSDC share price feed",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/redstone-finance/redstone-oracles-monorepo/main/packages/stellar-connector/deployments/stellarMultiFeed/redstone_price_feed-earnUSDC_PPS_FUNDAMENTAL-USD-id.mainnet"
+    },
+    {
+      "address": "CCFFK56RHKVSJF6ADIB35TLLRG7IN76H2WHO7P4SFVNYMLZOSVLLSDI2",
+      "name": "RedStone iBENJI fundamental feed",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/redstone-finance/redstone-oracles-monorepo/main/packages/stellar-connector/deployments/stellarMultiFeed/redstone_price_feed-iBENJI_ETHEREUM_FUNDAMENTAL-id.mainnet"
+    },
+    {
+      "address": "CBMGLKUQZVSAIL5CPDDAWSUY7MAKXISHMOZEVLMBUWBMFGHRJSR4WYRF",
+      "name": "RedStone SEP-40 price feed",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/redstone-finance/redstone-oracles-monorepo/main/packages/stellar-connector/deployments/stellarMultiFeed/redstone_sep_40-id.mainnet"
+    }
+  ]
+}

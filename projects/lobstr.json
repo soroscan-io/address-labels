@@ -1,0 +1,14 @@
+{
+  "name": "LOBSTR",
+  "kind": "wallet",
+  "about": "A wallet to hold, send and trade tokens on Stellar; only its user holds the keys.",
+  "website": "https://lobstr.co/",
+  "docs": "https://lobstr.co/help-center/",
+  "addresses": [
+    {
+      "address": "GCGLKWJX5BPX2BOCOHYA6KUBZ67FR23DAHLG7VD3YRTGEYGZX57KUGFP",
+      "name": "LOBSTR",
+      "source": "https://lobstr.co/.well-known/stellar.toml"
+    }
+  ]
+}

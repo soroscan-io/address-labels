@@ -1,0 +1,44 @@
+{
+  "name": "win-trader",
+  "kind": "defi",
+  "about": "People trade on rising or falling prices here, against a shared pool of USDC.",
+  "website": "https://win-trader.com/",
+  "docs": "https://win-trader.com/docs",
+  "source_code": "https://github.com/win-trader/contracts",
+  "addresses": [
+    {
+      "address": "CA2CFAV4US5TF3MMO6OE3BFTVYNV4G7PIQDCU43CENAGTY36MEQEPHTI",
+      "name": "win-trader oracle router",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/win-trader/contracts/main/deployments/mainnet.json"
+    },
+    {
+      "address": "CCCM35AHYSTDGGDBHJTOOZD7Y4KDJJNVKEGPQXPJMFKLAXMTVQENCCVF",
+      "name": "win-trader config manager",
+      "source": "https://raw.githubusercontent.com/win-trader/contracts/main/deployments/mainnet.json"
+    },
+    {
+      "address": "CBLTC3HBXK2RTTW2VZ2YOD3J4EG32RY3GSMDLMCC3KL3HWFB6XLELKG4",
+      "name": "win-trader vault",
+      "tags": ["vault"],
+      "source": "https://raw.githubusercontent.com/win-trader/contracts/main/deployments/mainnet.json"
+    },
+    {
+      "address": "CDHDQK6BAYBFF7C5XVAXZZ4GLT6KCUKPLYJI5ZK53MVLGYVNANOI4CEL",
+      "name": "win-trader request router",
+      "tags": ["router"],
+      "source": "https://raw.githubusercontent.com/win-trader/contracts/main/deployments/mainnet.json"
+    },
+    {
+      "address": "CA4UBK5YVGK2PATR7XZY4WVSY6OV2KNZ2N6C7JMSGX6QVDWWKJDDJPKM",
+      "name": "win-trader position manager",
+      "source": "https://raw.githubusercontent.com/win-trader/contracts/main/deployments/mainnet.json"
+    },
+    {
+      "address": "CBFDJDERGZMK44NJTK4MKLNXFVWARF56A6OGFZOCFCIEXKMFM3S3VJ5L",
+      "name": "win-trader governor",
+      "tags": ["governance"],
+      "source": "https://raw.githubusercontent.com/win-trader/contracts/main/deployments/mainnet.json"
+    }
+  ]
+}

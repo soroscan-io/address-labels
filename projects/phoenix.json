@@ -1,0 +1,165 @@
+{
+  "name": "Phoenix",
+  "kind": "defi",
+  "about": "People swap tokens here and add to shared pools to earn a part of the fees.",
+  "website": "https://www.phoenix-hub.io/",
+  "source_code": "https://github.com/Phoenix-Protocol-Group",
+  "tokens": ["PHO-GAX5TXB5RYJNLBUR477PEXM4X75APK2PGMTN6KEFQSESGWFXEAKFSXJO"],
+  "addresses": [
+    {
+      "address": "CCLZRD4E72T7JCZCN3P7KNPYNXFYKQCL64ECLX7WP5GNVYPYJGU2IO2G",
+      "name": "Phoenix multihop",
+      "tags": ["router"],
+      "source": "https://raw.githubusercontent.com/Phoenix-Protocol-Group/phoenix-contracts/main/scripts/upgrade_mainnet.sh"
+    },
+    {
+      "address": "CBCZGGNOEUZG4CAAE7TGTQQHETZMKUT4OIPFHHPKEUX46U4KXBBZ3GLH",
+      "name": "Phoenix XLM/PHO pool",
+      "tags": ["pool"],
+      "source": "https://raw.githubusercontent.com/Phoenix-Protocol-Group/phoenix-contracts/main/scripts/upgrade_mainnet.sh"
+    },
+    {
+      "address": "GAX5TXB5RYJNLBUR477PEXM4X75APK2PGMTN6KEFQSESGWFXEAKFSXJO",
+      "name": "Phoenix Protocol",
+      "tags": ["issuer"],
+      "source": "https://app.phoenix-hub.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "CB4SVAWJA6TSRNOJZ7W2AWFW46D5VR4ZMFZKDIKXEINZCZEGZCJZCKMI",
+      "name": "Phoenix factory",
+      "tags": ["factory"],
+      "source": "https://raw.githubusercontent.com/Phoenix-Protocol-Group/phoenix-contracts/main/scripts/upgrade_mainnet.sh"
+    },
+    {
+      "address": "CDEGWCGEMNFZT3UUQD7B4TTPDHXZLGEDB6WIP4PWNTXOR5EZD34HJ64O",
+      "name": "Phoenix vesting",
+      "source": "https://raw.githubusercontent.com/Phoenix-Protocol-Group/phoenix-contracts/main/scripts/upgrade_mainnet.sh"
+    },
+    {
+      "address": "CD5XNKK3B6BEF2N7ULNHHGAMOKZ7P6456BFNIHRF4WNTEDKBRWAE7IAA",
+      "name": "Phoenix PHO/USDC pool",
+      "tags": ["pool"],
+      "source": "https://raw.githubusercontent.com/Phoenix-Protocol-Group/phoenix-contracts/main/scripts/upgrade_mainnet.sh"
+    },
+    {
+      "address": "CBHCRSVX3ZZ7EGTSYMKPEFGZNWRVCSESQR3UABET4MIW52N4EVU6BIZX",
+      "name": "Phoenix XLM/USDC pool",
+      "tags": ["pool"],
+      "source": "https://raw.githubusercontent.com/Phoenix-Protocol-Group/phoenix-contracts/main/scripts/upgrade_mainnet.sh"
+    },
+    {
+      "address": "CBISULYO5ZGS32WTNCBMEFCNKNSLFXCQ4Z3XHVDP4X4FLPSEALGSY3PS",
+      "name": "Phoenix XLM/EURC pool",
+      "tags": ["pool"],
+      "source": "https://raw.githubusercontent.com/Phoenix-Protocol-Group/phoenix-contracts/main/scripts/upgrade_mainnet.sh"
+    },
+    {
+      "address": "CDQLKNH3725BUP4HPKQKMM7OO62FDVXVTO7RCYPID527MZHJG2F3QBJW",
+      "name": "Phoenix USDC/VEUR pool",
+      "tags": ["pool"],
+      "source": "https://raw.githubusercontent.com/Phoenix-Protocol-Group/phoenix-contracts/main/scripts/upgrade_mainnet.sh"
+    },
+    {
+      "address": "CBW5G5SO5SDYUGQVU7RMZ2KJ34POM3AMODOBIV2RQYG4KJDUUBVC3P2T",
+      "name": "Phoenix USDC/VCHF pool",
+      "tags": ["pool"],
+      "source": "https://raw.githubusercontent.com/Phoenix-Protocol-Group/phoenix-contracts/main/scripts/upgrade_mainnet.sh"
+    },
+    {
+      "address": "CDMXKSLG5GITGFYERUW2MRYOBUQCMRT2QE5Y4PU3QZ53EBFWUXAXUTBC",
+      "name": "Phoenix XLM/USDx pool",
+      "tags": ["pool"],
+      "source": "https://raw.githubusercontent.com/Phoenix-Protocol-Group/phoenix-contracts/main/scripts/upgrade_mainnet.sh"
+    },
+    {
+      "address": "CC6MJZN3HFOJKXN42ANTSCLRFOMHLFXHWPNAX64DQNUEBDMUYMPHASAV",
+      "name": "Phoenix EURx/USDC pool",
+      "tags": ["pool"],
+      "source": "https://raw.githubusercontent.com/Phoenix-Protocol-Group/phoenix-contracts/main/scripts/upgrade_mainnet.sh"
+    },
+    {
+      "address": "CB5QUVK5GS3IU23TMFZQ3P5J24YBBZP5PHUQAEJ2SP5K55PFTJRUQG2L",
+      "name": "Phoenix XLM/EURx pool",
+      "tags": ["pool"],
+      "source": "https://raw.githubusercontent.com/Phoenix-Protocol-Group/phoenix-contracts/main/scripts/upgrade_mainnet.sh"
+    },
+    {
+      "address": "CCKOC2LJTPDBKDHTL3M5UO7HFZ2WFIHSOKCELMKQP3TLCIVUBKOQL4HB",
+      "name": "Phoenix XLM/GBPx pool",
+      "tags": ["pool"],
+      "source": "https://raw.githubusercontent.com/Phoenix-Protocol-Group/phoenix-contracts/main/scripts/upgrade_mainnet.sh"
+    },
+    {
+      "address": "CCUCE5H5CKW3S7JBESGCES6ZGDMWLNRY3HOFET3OH33MXZWKXNJTKSM3",
+      "name": "Phoenix GBPx/USDC pool",
+      "tags": ["pool"],
+      "source": "https://raw.githubusercontent.com/Phoenix-Protocol-Group/phoenix-contracts/main/scripts/upgrade_mainnet.sh"
+    },
+    {
+      "address": "CDOXQONPND365K6MHR3QBSVVTC3MKR44ORK6TI2GQXUXGGAS5SNDAYRI",
+      "name": "Phoenix PHO/USDC staking",
+      "tags": ["staking"],
+      "source": "https://raw.githubusercontent.com/Phoenix-Protocol-Group/phoenix-contracts/main/scripts/upgrade_mainnet.sh"
+    },
+    {
+      "address": "CBRGNWGAC25CPLMOAMR7WBPOF5QTFA5RYXQH4DEJ4K65G2QFLTLMW7RO",
+      "name": "Phoenix XLM/PHO staking",
+      "tags": ["staking"],
+      "source": "https://raw.githubusercontent.com/Phoenix-Protocol-Group/phoenix-contracts/main/scripts/upgrade_mainnet.sh"
+    },
+    {
+      "address": "CAF3UJ45ZQJP6USFUIMVMGOUETUTXEC35R2247VJYIVQBGKTKBZKNBJ3",
+      "name": "Phoenix XLM/USDC staking",
+      "tags": ["staking"],
+      "source": "https://raw.githubusercontent.com/Phoenix-Protocol-Group/phoenix-contracts/main/scripts/upgrade_mainnet.sh"
+    },
+    {
+      "address": "CDEQYRWFU3IHPRR6H6VOQRUU3JFS6DTUYUL4YAQSD3ALB5IPBTEOZUFM",
+      "name": "Phoenix XLM/EURC staking",
+      "tags": ["staking"],
+      "source": "https://raw.githubusercontent.com/Phoenix-Protocol-Group/phoenix-contracts/main/scripts/upgrade_mainnet.sh"
+    },
+    {
+      "address": "CCP653KENMYCAYQ3PHJDT6PITMG4XYKVWV3OEDDCOAOS6Z4GOMXGYH3Z",
+      "name": "Phoenix USDC/VEUR staking",
+      "tags": ["staking"],
+      "source": "https://raw.githubusercontent.com/Phoenix-Protocol-Group/phoenix-contracts/main/scripts/upgrade_mainnet.sh"
+    },
+    {
+      "address": "CCIWIW6ESCCCFMEI5QOSUHDKTMBEMRJ22F7GPYNRKM2UI2FH6WYUKOUU",
+      "name": "Phoenix USDC/VCHF staking",
+      "tags": ["staking"],
+      "source": "https://raw.githubusercontent.com/Phoenix-Protocol-Group/phoenix-contracts/main/scripts/upgrade_mainnet.sh"
+    },
+    {
+      "address": "CBULEXIMZ5C4CSUPZ4E5LXATWDZNS6MDM2A57DAUD5GXSUG4IWKLOSOC",
+      "name": "Phoenix XLM/USDx staking",
+      "tags": ["staking"],
+      "source": "https://raw.githubusercontent.com/Phoenix-Protocol-Group/phoenix-contracts/main/scripts/upgrade_mainnet.sh"
+    },
+    {
+      "address": "CD2YKNPX3JPTGDANJRPEJS42MPQLEVUVVRZKJYLLUSPJKQJA7LUANBO4",
+      "name": "Phoenix EURx/USDC staking",
+      "tags": ["staking"],
+      "source": "https://raw.githubusercontent.com/Phoenix-Protocol-Group/phoenix-contracts/main/scripts/upgrade_mainnet.sh"
+    },
+    {
+      "address": "CDBMVFP7KJXW3YEFSLOU5GYUQHHJJI7QPZJPCSPDK6HHBCBZAMCHS2QY",
+      "name": "Phoenix XLM/EURx staking",
+      "tags": ["staking"],
+      "source": "https://raw.githubusercontent.com/Phoenix-Protocol-Group/phoenix-contracts/main/scripts/upgrade_mainnet.sh"
+    },
+    {
+      "address": "CDH6JILIADIC5SKE6OZJAYV3GM62RTR4O54OMVNP4ZOK4HH4J2JWJPVW",
+      "name": "Phoenix XLM/GBPx staking",
+      "tags": ["staking"],
+      "source": "https://raw.githubusercontent.com/Phoenix-Protocol-Group/phoenix-contracts/main/scripts/upgrade_mainnet.sh"
+    },
+    {
+      "address": "CBDCTYZSZIOWCK5IGCQZNFUOJ53KMPYG2MG7GMVGE3A2LEYCFTDYYZ3S",
+      "name": "Phoenix GBPx/USDC staking",
+      "tags": ["staking"],
+      "source": "https://raw.githubusercontent.com/Phoenix-Protocol-Group/phoenix-contracts/main/scripts/upgrade_mainnet.sh"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Soroswap",
+  "kind": "defi",
+  "about": "Finds the best price for swapping one token for another across Stellar's markets.",
+  "website": "https://soroswap.finance/",
+  "docs": "https://docs.soroswap.finance/",
+  "source_code": "https://github.com/soroswap",
+  "addresses": [
+    {
+      "address": "CAG5LRYQ5JVEUI5TEID72EYOVX44TTUJT5BQR2J6J77FH65PCCFAJDDH",
+      "name": "Soroswap router",
+      "tags": ["router"],
+      "source": "https://raw.githubusercontent.com/soroswap/core/main/public/mainnet.contracts.json"
+    },
+    {
+      "address": "CA4HEQTL2WPEUYKYKCDOHCDNIV4QHNJ7EL4J4NQ6VADP7SYHVRYZ7AW2",
+      "name": "Soroswap factory",
+      "tags": ["factory"],
+      "source": "https://raw.githubusercontent.com/soroswap/core/main/public/mainnet.contracts.json"
+    },
+    {
+      "address": "CARVQXFP4JF5ELLXUMQ6DALR346YVGBMQOHB4ENA7SSVXAYABXLBDDC4",
+      "name": "Soroswap Aggregator v3",
+      "tags": ["router"],
+      "source": "https://docs.soroswap.finance/aggregator/technical-reference/contracts/aggregator-v3"
+    },
+    {
+      "address": "CCIGFRCEKN33YOGN37URMPPCWLJ43U2BXNHCLKH7LKUXJJAUTJMFVASK",
+      "name": "Soroswap fee treasury",
+      "tags": ["treasury"],
+      "source": "https://docs.soroswap.finance/aggregator/technical-reference/contracts/aggregator-v3"
+    },
+    {
+      "address": "CAYP3UWLJM7ZPTUKL6R6BFGTRWLZ46LRKOXTERI2K6BIJAWGYY62TXTO",
+      "name": "Soroswap old aggregator",
+      "tags": ["router", "old"],
+      "source": "https://docs.soroswap.finance/aggregator/technical-reference/contracts/aggregator-v3"
+    }
+  ]
+}

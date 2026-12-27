@@ -1,0 +1,20 @@
+{
+  "name": "Mykobo",
+  "kind": "payments",
+  "about": "Turns euros in a bank account into EURC tokens on Stellar, and back again.",
+  "website": "https://mykobo.co/",
+  "tokens": ["EURC-GAQRF3UGHBT6JYQZ7YSUYCIYWAF4T2SAA5237Q5LIQYJOHHFAWDXZ7NM"],
+  "addresses": [
+    {
+      "address": "GAHNDAOJ7IB6KKMGKBGI5JWJHCTFXOVGY4U2N57C2CUZPK3SPEPCLU76",
+      "name": "Mykobo",
+      "source": "https://mykobo.co/.well-known/stellar.toml"
+    },
+    {
+      "address": "GAQRF3UGHBT6JYQZ7YSUYCIYWAF4T2SAA5237Q5LIQYJOHHFAWDXZ7NM",
+      "name": "Mykobo",
+      "tags": ["issuer"],
+      "source": "https://mykobo.co/.well-known/stellar.toml"
+    }
+  ]
+}

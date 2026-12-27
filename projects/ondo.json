@@ -1,0 +1,39 @@
+{
+  "name": "Ondo Finance",
+  "kind": "rwa",
+  "about": "Issues USDY, a token backed by US government bonds that earns interest for its holder.",
+  "website": "https://ondo.finance/",
+  "docs": "https://docs.ondo.finance/",
+  "source_code": "https://github.com/ondoprotocol",
+  "tokens": ["USDY-GAJMPX5NBOG6TQFPQGRABJEEB2YE7RFRLUKJDZAZGAD5GFX4J7TADAZ6"],
+  "addresses": [
+    {
+      "address": "GAJMPX5NBOG6TQFPQGRABJEEB2YE7RFRLUKJDZAZGAD5GFX4J7TADAZ6",
+      "name": "Ondo Finance",
+      "tags": ["issuer"],
+      "source": "https://ondo.finance/.well-known/stellar.toml"
+    },
+    {
+      "address": "CB3YA656OYIHU57657I5KGSBRHE5I3OZU4VFC22PYAOANFZHEWNYGAGP",
+      "name": "USDY token",
+      "tags": ["token"],
+      "source": "https://docs.ondo.finance/addresses"
+    },
+    {
+      "address": "CAJ4WISNJNHNL6EMO75K7L4EBMUUNFTAQ3MFAQAFNLYRTB72B2NYJIIX",
+      "name": "Ondo Finance USDY bridge",
+      "tags": ["bridge"],
+      "source": "https://docs.ondo.finance/addresses"
+    },
+    {
+      "address": "GC5T3RH2VK3G44FIHMOZY5UGN56L52UYFGHKFUX6X2HNIGEZ2PFXMI23",
+      "name": "Ondo Finance USDY redemptions",
+      "source": "https://docs.ondo.finance/addresses"
+    },
+    {
+      "address": "GAD3O7FODAFLAOXVVKGFBKQFFJFXSJ3LHWSPLEDEI5WQTCXQOE27JGNY",
+      "name": "Ondo Finance USDC recipient",
+      "source": "https://docs.ondo.finance/addresses"
+    }
+  ]
+}

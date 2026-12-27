@@ -1,0 +1,49 @@
+{
+  "name": "Peridot",
+  "kind": "defi",
+  "about": "People lend USDC, EURC and XLM here to earn interest, or borrow against them.",
+  "website": "https://peridot.finance/",
+  "docs": "https://peridot.finance/docs",
+  "source_code": "https://github.com/PeridotFinance",
+  "addresses": [
+    {
+      "address": "CCVUFGXKFVPAHWMMDDL6HXKUN2B2G73Z27VRM3WXZBBSQEUTNLI6YPEX",
+      "name": "Peridot controller",
+      "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/main/peridot-contracts/addresses.md"
+    },
+    {
+      "address": "CBU4Y7CJFOUZZE3QBOXTKM54UTUYW3SDJWTNMDGJBNCR5HS5UCEKV3BE",
+      "name": "Peridot XLM vault",
+      "tags": ["vault"],
+      "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/main/peridot-contracts/addresses.md"
+    },
+    {
+      "address": "CBVUJJIJTRJNOORPPCVH72DP7YDCOMDHI6WYKP3WOFVEPSCVP3TBXHIN",
+      "name": "Peridot USDC vault",
+      "tags": ["vault"],
+      "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/main/peridot-contracts/addresses.md"
+    },
+    {
+      "address": "CD3WN3PLW63HFZXE56OTRLMBV46WG54TFPGRL4RDQ43HQTTWVB4RPO3G",
+      "name": "Peridot EURC vault",
+      "tags": ["vault"],
+      "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/main/peridot-contracts/addresses.md"
+    },
+    {
+      "address": "CDNJSOJKURHQUDBO7OHK7Z64R2CNMIAWXENHM24ALK7Y3H56EU6PUOKR",
+      "name": "Peridot token",
+      "tags": ["token"],
+      "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/main/peridot-contracts/addresses.md"
+    },
+    {
+      "address": "CCPJFBH5WSNZVMCUQCBM4X5334L6ZL3W4Q33XJAK45RCDHJ2JGJ5AP6A",
+      "name": "Peridot XLM interest model",
+      "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/main/peridot-contracts/addresses.md"
+    },
+    {
+      "address": "CCI5LBBNYOASPQ62GIRY54PDEYWWURJB75HNRAFOU4LTOU3XBC73IB5I",
+      "name": "Peridot USDC/EURC interest model",
+      "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/main/peridot-contracts/addresses.md"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Scopuly",
+  "kind": "wallet",
+  "about": "A wallet to hold, send and trade tokens on Stellar.",
+  "website": "https://scopuly.com/",
+  "tokens": ["SCOP-GC6OYQJIZF3HFXCYPFCBXYXNGIBQ4TNSFUBUXQJOZWIP6F3YZK4QH3VQ"],
+  "addresses": [
+    {
+      "address": "GC6OYQJIZF3HFXCYPFCBXYXNGIBQ4TNSFUBUXQJOZWIP6F3YZK4QH3VQ",
+      "name": "Scopuly",
+      "tags": ["issuer"],
+      "source": "https://scopuly.com/.well-known/stellar.toml"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Centrifuge",
+  "kind": "rwa",
+  "about": "Fund managers issue shares of their funds here as tokens that investors can buy and sell back.",
+  "website": "https://centrifuge.io/",
+  "docs": "https://docs.centrifuge.io/",
+  "source_code": "https://github.com/centrifuge",
+  "addresses": [
+    {
+      "address": "CBI7UCH5KGSVQRO5H4SUCZUTZABCITZLRHQQZTWL2TK4RZ72TAR6IHRV",
+      "name": "Centrifuge deJTRSY token",
+      "tags": ["token"],
+      "source": "https://docs.centrifuge.io/llms-full.txt"
+    }
+  ]
+}

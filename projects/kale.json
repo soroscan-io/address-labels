@@ -1,0 +1,33 @@
+{
+  "name": "KALE",
+  "kind": "game",
+  "about": "People earn KALE, a token for fun, by letting their device solve small puzzles.",
+  "website": "https://kalefarm.xyz/",
+  "docs": "https://kalefarm.xyz/about/",
+  "source_code": "https://github.com/kalepail/KALE-sc",
+  "tokens": ["KALE-GBDVX4VELCDSQ54KQJYTNHXAHFLBCA77ZY2USQBM4CSHTTV7DME7KALE"],
+  "addresses": [
+    {
+      "address": "CDL74RF5BLYR2YBLCCI7F5FB6TPSCLKEJUBSD2RSVWZ4YHF3VMFAIGWA",
+      "name": "KALE farm",
+      "source": "https://raw.githubusercontent.com/kalepail/kale-sc/main/README.md"
+    },
+    {
+      "address": "CBGSBKYMYO6OMGHQXXNOBRGVUDFUDVC2XLC3SXON5R2SNXILR7XCKKY3",
+      "name": "KALE tractor",
+      "source": "https://raw.githubusercontent.com/kalepail/kale-site/farm/kale-tractor-sdk/README.md"
+    },
+    {
+      "address": "GBDVX4VELCDSQ54KQJYTNHXAHFLBCA77ZY2USQBM4CSHTTV7DME7KALE",
+      "name": "KALE",
+      "tags": ["issuer"],
+      "source": "https://kalepail.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "CB23WRDQWGSP6YPMY4UV5C4OW5CBTXKYN3XEATG7KJEZCXMJBYEHOUOV",
+      "name": "KALE token",
+      "tags": ["token"],
+      "source": "https://raw.githubusercontent.com/kalepail/kale-sc/main/README.md"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Stronghold",
+  "kind": "payments",
+  "about": "A company that handles payments for businesses and issues the token SHX.",
+  "website": "https://stronghold.co/",
+  "docs": "https://docs.strongholdpay.com/",
+  "tokens": ["SHX-GDSTRSHXHGJ7ZIVRBXEYE5Q74XUVCUSEKEBR7UCHEUUEK72N7I7KJ6JH"],
+  "addresses": [
+    {
+      "address": "GDSTRSHXHGJ7ZIVRBXEYE5Q74XUVCUSEKEBR7UCHEUUEK72N7I7KJ6JH",
+      "name": "Stronghold",
+      "tags": ["issuer"],
+      "source": "https://stronghold.co/.well-known/stellar.toml"
+    }
+  ]
+}

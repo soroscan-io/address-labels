@@ -1,0 +1,23 @@
+{
+  "name": "Paxos",
+  "kind": "stablecoin",
+  "about": "Issues PYUSD, PayPal's dollar token, which can be swapped back for one dollar.",
+  "website": "https://www.paxos.com/",
+  "docs": "https://docs.paxos.com/",
+  "source_code": "https://github.com/paxosglobal",
+  "tokens": ["PYUSD-GDQE7IXJ4HUHV6RQHIUPRJSEZE4DRS5WY577O2FY6YQ5LVWZ7JZTU2V5"],
+  "addresses": [
+    {
+      "address": "GDQE7IXJ4HUHV6RQHIUPRJSEZE4DRS5WY577O2FY6YQ5LVWZ7JZTU2V5",
+      "name": "Paxos",
+      "tags": ["issuer"],
+      "source": "https://token-metadata.paxos.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "CCCRWH6Q3FNP3I2I57BDLM5AFAT7O6OF6GKQOC6SSJNDAVRZ57SPHGU2",
+      "name": "PYUSD token",
+      "tags": ["token"],
+      "source": "https://docs.paxos.com/guides/stablecoin/pyusd/mainnet"
+    }
+  ]
+}

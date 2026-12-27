@@ -1,0 +1,46 @@
+{
+  "name": "Afreum",
+  "kind": "defi",
+  "about": "An app to save, swap and pay with tokens named after the currencies of many countries.",
+  "website": "https://afreum.com/",
+  "tokens": [
+    "AFR-GBX6YI45VU7WNAAKA3RBFDR3I3UKNFHTJPQ5F6KOOKSGYIAM4TRQN54W",
+    "AFRX-GBDTAQDRSX3QOEAQQKYWRGOTFE5FHQTLIH5YAF2HGUY3PBKRXWDKBLHN",
+    "AIDR-GCJFH6HI5UPQVTUUOAS7JPOEPCQZCNGM63GWMBL6ULGUL4XUXRIXXIEQ",
+    "AINR-GCJFH6HI5UPQVTUUOAS7JPOEPCQZCNGM63GWMBL6ULGUL4XUXRIXXIEQ",
+    "ABDT-GCJFH6HI5UPQVTUUOAS7JPOEPCQZCNGM63GWMBL6ULGUL4XUXRIXXIEQ",
+    "ANGN-GDNUVPUOMWOF2ML5FA5E4HQDX7EHV3VCJTLLTO563PUMZKMHJUJIJSYI",
+    "APHP-GCJFH6HI5UPQVTUUOAS7JPOEPCQZCNGM63GWMBL6ULGUL4XUXRIXXIEQ",
+    "AVND-GCJFH6HI5UPQVTUUOAS7JPOEPCQZCNGM63GWMBL6ULGUL4XUXRIXXIEQ",
+    "AUSD-GDNUVPUOMWOF2ML5FA5E4HQDX7EHV3VCJTLLTO563PUMZKMHJUJIJSYI",
+    "AIQD-GCJFH6HI5UPQVTUUOAS7JPOEPCQZCNGM63GWMBL6ULGUL4XUXRIXXIEQ",
+    "ACNY-GDNUVPUOMWOF2ML5FA5E4HQDX7EHV3VCJTLLTO563PUMZKMHJUJIJSYI",
+    "AEUR-GDNUVPUOMWOF2ML5FA5E4HQDX7EHV3VCJTLLTO563PUMZKMHJUJIJSYI"
+  ],
+  "addresses": [
+    {
+      "address": "GBDTAQDRSX3QOEAQQKYWRGOTFE5FHQTLIH5YAF2HGUY3PBKRXWDKBLHN",
+      "name": "Afreum",
+      "tags": ["issuer"],
+      "source": "https://afreum.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "GBX6YI45VU7WNAAKA3RBFDR3I3UKNFHTJPQ5F6KOOKSGYIAM4TRQN54W",
+      "name": "Afreum",
+      "tags": ["issuer"],
+      "source": "https://afreum.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "GCJFH6HI5UPQVTUUOAS7JPOEPCQZCNGM63GWMBL6ULGUL4XUXRIXXIEQ",
+      "name": "Afreum",
+      "tags": ["issuer"],
+      "source": "https://afreum.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "GDNUVPUOMWOF2ML5FA5E4HQDX7EHV3VCJTLLTO563PUMZKMHJUJIJSYI",
+      "name": "Afreum",
+      "tags": ["issuer"],
+      "source": "https://afreum.com/.well-known/stellar.toml"
+    }
+  ]
+}

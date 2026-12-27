@@ -1,0 +1,10 @@
+{
+  "addresses": [
+    {
+      "address": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+      "name": "XLM token",
+      "tags": ["token"],
+      "source": "https://raw.githubusercontent.com/stellar/stellar-mpp-sdk/main/README.md"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "name": "Zenex",
+  "kind": "defi",
+  "about": "People trade on rising or falling prices here, with larger sums than they put in.",
+  "website": "https://zenex.trade/",
+  "docs": "https://docs.zenex.trade/",
+  "addresses": [
+    {
+      "address": "CCFAGINF6GMNNPIHXDIUM6KOSDMTKIU5J67O5Y75MGOJAYVOVHYUP5ZB",
+      "name": "Zenex XLM-USD market",
+      "tags": ["market"],
+      "source": "https://docs.zenex.trade/deployments"
+    },
+    {
+      "address": "CBUVUGE7HY7AEBCYWG2GV5XCGP7D3THKR7VWCOPQEXYV2N45WWYCHTLD",
+      "name": "Zenex XLM-USD vault",
+      "tags": ["vault"],
+      "source": "https://docs.zenex.trade/deployments"
+    },
+    {
+      "address": "CDOF5KRURJ7RRBPORHYSSKT727X3IBNF3LGOFHZND4HBTS5FRUZRJEZT",
+      "name": "Zenex market router",
+      "tags": ["router"],
+      "source": "https://docs.zenex.trade/deployments"
+    },
+    {
+      "address": "CAAV74JF5VYH2JIZDUBBSHIEGPOTCCIJSCKDLY6QV5YIA5UHMAOTKBR3",
+      "name": "Zenex factory",
+      "tags": ["factory"],
+      "source": "https://docs.zenex.trade/deployments"
+    },
+    {
+      "address": "CB5BZHXMRRR3KEYGLI63VNMMUD63XAVOLNAMVR7XKUMG5NZQKRGDCL7U",
+      "name": "Zenex oracle",
+      "tags": ["oracle"],
+      "source": "https://docs.zenex.trade/deployments"
+    },
+    {
+      "address": "CDRHGQD77L3BAFI6A7DPSGLDQZ4BAS7A4OXDD6CTJK3HLLNBCRKY3JCY",
+      "name": "Zenex treasury",
+      "tags": ["treasury"],
+      "source": "https://docs.zenex.trade/deployments"
+    },
+    {
+      "address": "CDOAKNTCQZSBQJY7FFQI7RUURJKY37KYI6GV464H2YHTDJ7DBI27F4J5",
+      "name": "Zenex fee forwarder",
+      "source": "https://docs.zenex.trade/deployments"
+    },
+    {
+      "address": "CD7CBMLDXJNXOGJPAPSE62WIHMKGNSXPY4CW6Z5UWNDTBUDEYWMWNHHQ",
+      "name": "Zenex wallet factory",
+      "tags": ["factory"],
+      "source": "https://docs.zenex.trade/deployments"
+    },
+    {
+      "address": "CAOZCITWHWAXH5FRU4EULQ5EN2HMTCHICRNC4R5ZAOVD7XHCCQSJ42IB",
+      "name": "Zenex old XLM-USD market",
+      "tags": ["market", "old"],
+      "source": "https://docs.zenex.trade/deployments"
+    },
+    {
+      "address": "CB2MX4WXJHOHCTDTN5DCFC7G3TLFLOYLCRCINPK7G2A3EUVW2AYVA56N",
+      "name": "Zenex old XLM-USD vault",
+      "tags": ["vault", "old"],
+      "source": "https://docs.zenex.trade/deployments"
+    },
+    {
+      "address": "CBOKFCC24264FHSAK2PZ5U6VYMDMJWU55FORXE7ZT6EWBOLVK3TBLAOI",
+      "name": "Zenex old wallet factory",
+      "tags": ["factory", "old"],
+      "source": "https://docs.zenex.trade/deployments"
+    },
+    {
+      "address": "CDIFOB7JFHWKIWDTMCFWTV2EMYPSLT77KPSXESMZT5W7OSLDAMCAEOTV",
+      "name": "Zenex old session policy",
+      "tags": ["old"],
+      "source": "https://docs.zenex.trade/deployments"
+    }
+  ]
+}

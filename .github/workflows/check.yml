@@ -2,8 +2,9 @@ name: Check
 
 on:
   pull_request:
-  push:
-    branches: [main]
+  schedule:
+    - cron: "17 3 * * 1"
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -13,6 +14,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - run: python3 check.py
-      - run: python3 test_check.py
-      - run: python3 check.py sources
+        with:
+          fetch-depth: 2
+      - run: python3 tools/check.py
+      - run: python3 tools/test_check.py
+      - name: Look up the proofs of the changed files
+        if: github.event_name == 'pull_request'
+        run: git diff --name-only --diff-filter=d HEAD^1 -- projects reports network.json | xargs -r python3 tools/check.py sources
+      - name: Look up every proof
+        if: github.event_name != 'pull_request'
+        run: python3 tools/check.py sources

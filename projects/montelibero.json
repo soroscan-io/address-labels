@@ -1,0 +1,51 @@
+{
+  "name": "Montelibero",
+  "kind": "rwa",
+  "about": "A community whose members own shares of a common fund and pay each other with its euro token.",
+  "website": "https://montelibero.org/",
+  "docs": "https://monte.wiki/en/",
+  "source_code": "https://github.com/montelibero-org",
+  "tokens": [
+    "EURMTL-GACKTN5DAZGWXRWB2WLM6OPBDHAMT6SJNGLJZPQMEZBUR4JUGBX2UK7V",
+    "MTL-GACKTN5DAZGWXRWB2WLM6OPBDHAMT6SJNGLJZPQMEZBUR4JUGBX2UK7V",
+    "SATSMTL-GACKTN5DAZGWXRWB2WLM6OPBDHAMT6SJNGLJZPQMEZBUR4JUGBX2UK7V",
+    "USDM-GDHDC4GBNPMENZAOBB4NCQ25TGZPDRK6ZGWUGSI22TVFATOLRPSUUSDM",
+    "MTLRECT-GACKTN5DAZGWXRWB2WLM6OPBDHAMT6SJNGLJZPQMEZBUR4JUGBX2UK7V",
+    "BTCMTL-GACKTN5DAZGWXRWB2WLM6OPBDHAMT6SJNGLJZPQMEZBUR4JUGBX2UK7V",
+    "MTLand-GACKTN5DAZGWXRWB2WLM6OPBDHAMT6SJNGLJZPQMEZBUR4JUGBX2UK7V",
+    "EURDEBT-GACKTN5DAZGWXRWB2WLM6OPBDHAMT6SJNGLJZPQMEZBUR4JUGBX2UK7V",
+    "AUMTL-GACKTN5DAZGWXRWB2WLM6OPBDHAMT6SJNGLJZPQMEZBUR4JUGBX2UK7V"
+  ],
+  "addresses": [
+    {
+      "address": "GACKTN5DAZGWXRWB2WLM6OPBDHAMT6SJNGLJZPQMEZBUR4JUGBX2UK7V",
+      "name": "Montelibero",
+      "tags": ["issuer"],
+      "source": "https://mtlf.me/.well-known/stellar.toml"
+    },
+    {
+      "address": "GDHDC4GBNPMENZAOBB4NCQ25TGZPDRK6ZGWUGSI22TVFATOLRPSUUSDM",
+      "name": "Montelibero",
+      "tags": ["issuer"],
+      "source": "https://mtlf.me/.well-known/stellar.toml"
+    },
+    {
+      "address": "GD2SNF4QHUJD6VRAXWDA4CDUYENYB23YDFQ74DVC4P5SYR54AAVCUMFA",
+      "name": "Montelibero",
+      "tags": ["issuer"],
+      "source": "https://mtlf.me/.well-known/stellar.toml"
+    },
+    {
+      "address": "GCKCV7T56CAPFUYMCQUYSEUMZRC7GA7CAQ2BOL3RPS4NQXDTRCSULMFB",
+      "name": "Montelibero",
+      "tags": ["issuer"],
+      "source": "https://mtlf.me/.well-known/stellar.toml"
+    },
+    {
+      "address": "GA7I6SGUHQ26ARNCD376WXV5WSE7VJRX6OEFNFCEGRLFGZWQIV73LABR",
+      "name": "Montelibero",
+      "tags": ["issuer"],
+      "source": "https://mtlf.me/.well-known/stellar.toml"
+    }
+  ]
+}

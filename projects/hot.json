@@ -1,0 +1,16 @@
+{
+  "name": "HOT",
+  "kind": "bridge",
+  "about": "Moves XLM, USDC and other tokens between Stellar and other networks, and has its own wallet.",
+  "website": "https://hot-labs.org/",
+  "docs": "https://docs.hotdao.ai/",
+  "source_code": "https://github.com/hot-dao",
+  "addresses": [
+    {
+      "address": "CCLWL5NYSV2WJQ3VBU44AMDHEVKEPA45N2QP2LL62O3JVKPGWWAQUVAG",
+      "name": "HOT Bridge",
+      "tags": ["bridge"],
+      "source": "https://raw.githubusercontent.com/hot-dao/omni-sdk/main/src/bridge-stellar/index.ts"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Agama",
+  "kind": "defi",
+  "about": "A shared pool of USDC, meant to be lent to businesses for interest; it opened in December 2026.",
+  "website": "https://agama.finance/",
+  "docs": "https://docs.agama.finance/",
+  "source_code": "https://github.com/agamafinance",
+  "addresses": [
+    {
+      "address": "CD2AZ7QNAV77GANJMOO2PGNZORFOZZ7BUKBAXOXDGBO6TJTOI2K5ZLE4",
+      "name": "Agama USD vault",
+      "tags": ["vault"],
+      "source": "https://raw.githubusercontent.com/agamafinance/agama-stellar-vaults/main/docs/MAINNET.md"
+    },
+    {
+      "address": "CBDJUOSMMHXS3XK4SXNGVHF6V3FKITLAHWWDRVXKQM4ALFBYYK4HP2EG",
+      "name": "Agama allocation engine",
+      "source": "https://raw.githubusercontent.com/agamafinance/agama-stellar-vaults/main/docs/MAINNET.md"
+    },
+    {
+      "address": "CBZEYENET5OUY2UV4EYGFNDTKUG2BPAWC25EYKDGYOSAIZE4O7GNC2M7",
+      "name": "Agama oracle",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/agamafinance/agama-stellar-vaults/main/docs/MAINNET.md"
+    },
+    {
+      "address": "CAJDX4B5NR33A73RR5EJCWUX2CFLREJ7ECFZ7RQLOYSHGQK6UFBUYUI3",
+      "name": "Agama private credit adapter",
+      "tags": ["strategy"],
+      "source": "https://raw.githubusercontent.com/agamafinance/agama-stellar-vaults/main/docs/MAINNET.md"
+    },
+    {
+      "address": "CBYPWEOTDLFLZNNOMYCRH2DWSGGLX3H2Z52C7O2PWFUWH7MWL4UIXKRN",
+      "name": "Agama Etherfuse adapter",
+      "tags": ["strategy"],
+      "source": "https://raw.githubusercontent.com/agamafinance/agama-stellar-vaults/main/docs/MAINNET.md"
+    },
+    {
+      "address": "CDHHJIN2QU6IH2HJ5UFJ7L2663DXNUZ63Z3EQZIE3ULTIS6PGEVIJRKA",
+      "name": "Agama USDC/agUSD Soroswap pool",
+      "tags": ["pool"],
+      "source": "https://raw.githubusercontent.com/agamafinance/agama-stellar-vaults/main/docs/MAINNET.md"
+    }
+  ]
+}

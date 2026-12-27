@@ -1,0 +1,16 @@
+{
+  "name": "Nido",
+  "kind": "wallet",
+  "about": "A wallet for Stellar apps that people open with face or fingerprint, without a secret phrase.",
+  "website": "https://nido.fyi/",
+  "docs": "https://nido.fyi/docs/",
+  "source_code": "https://github.com/nidohq/nido",
+  "addresses": [
+    {
+      "address": "CBJJQ3SLH2EOZ5EEZYVWBRLA5SBE7XSILIFYKP5PS3ENBOHSIJESZDYY",
+      "name": "Nido account factory",
+      "tags": ["factory"],
+      "source": "https://raw.githubusercontent.com/nidohq/nido/main/packages/passkey-sdk/src/perch/factory.mainnet.json"
+    }
+  ]
+}

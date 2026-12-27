@@ -1,0 +1,26 @@
+{
+  "name": "SODAX",
+  "kind": "defi",
+  "about": "Gives apps swaps, loans and savings that work across Stellar and many other networks.",
+  "website": "https://www.sodax.com/",
+  "docs": "https://docs.sodax.com/",
+  "source_code": "https://github.com/gosodax",
+  "addresses": [
+    {
+      "address": "CCGF33A4CO6D3BXFEKPXVCFCZBK76I3AQOZK6KIKRPAWAZR3632WHCJ3",
+      "name": "SODAX asset manager",
+      "tags": ["bridge"],
+      "source": "https://docs.sodax.com/developers/deployments/mainnet"
+    },
+    {
+      "address": "CD7Q7M4Z4QWVTSJV6ELRFIBKTOLIW5KNCAL7R7T3W5PQ36MDPPN7DV3R",
+      "name": "SODAX rate limit",
+      "source": "https://docs.sodax.com/developers/deployments/mainnet"
+    },
+    {
+      "address": "CDSDDKUHGVHTKXTM655D2TCVRET7TYMK3KSOY4WLSMBRHNNFYJXMSUGG",
+      "name": "SODAX intent filler",
+      "source": "https://docs.sodax.com/developers/deployments/mainnet"
+    }
+  ]
+}

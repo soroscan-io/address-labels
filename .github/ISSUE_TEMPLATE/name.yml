@@ -14,20 +14,22 @@ body:
     id: name
     attributes:
       label: Name
-      description: The organization or service. People are not named here.
-      placeholder: "e.g. Kraken"
+      description: The organization or service first, then what the address is. People are not named here.
+      placeholder: "e.g. Kraken, or Blend v2 pool factory"
     validations:
       required: true
-  - type: dropdown
-    id: kind
+  - type: input
+    id: project
     attributes:
-      label: Kind
-      options:
-        - Exchange, keeps the money of many customers together
-        - Issuer, creates a token
-        - Protocol, runs as contracts on the network
-        - Service, such as a wallet or a bridge
-        - Foundation
+      label: Project
+      description: The one it belongs to, from https://github.com/soroscan-io/address-labels/tree/main/projects. A project that is missing there has a form of its own.
+    validations:
+      required: true
+  - type: input
+    id: what-it-does
+    attributes:
+      label: What it does
+      description: In a few words, such as "makes the tokens", "pool for XLM and USDC" or "needs a memo with each payment"
     validations:
       required: true
   - type: textarea

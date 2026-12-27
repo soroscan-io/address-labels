@@ -1,0 +1,78 @@
+{
+  "name": "BLNT",
+  "kind": "defi",
+  "about": "People lend and borrow tokens here in separate pools; it builds on the code of Blend.",
+  "website": "https://blnt.trade/",
+  "source_code": "https://github.com/BLNT-Protocol",
+  "tokens": ["BLNT-GAP2ACGH3O6TRFAERGM4USJ6XWU3U2BFIK224JPV6NI3CUNEEEGTBTFB"],
+  "addresses": [
+    {
+      "address": "CAHCUKBPTW5DR5RNXOHCTJD5U76A6EEZXYZAQFRQEEQRXQ3CRUZ6Z3MO",
+      "name": "BLNT backstop",
+      "source": "https://raw.githubusercontent.com/BLNT-Protocol/blnt-contracts-v3/main/README.md"
+    },
+    {
+      "address": "CAUTPSQDAJEUV5XEU3EXFVYRGDJLEJGVTFJCFZCSPTDCREAMZ573VF4D",
+      "name": "BLNT YieldBlent pool",
+      "tags": ["pool"],
+      "source": "https://raw.githubusercontent.com/BLNT-Protocol/blnt-contracts-v3/main/README.md"
+    },
+    {
+      "address": "GAP2ACGH3O6TRFAERGM4USJ6XWU3U2BFIK224JPV6NI3CUNEEEGTBTFB",
+      "name": "BLNT",
+      "tags": ["issuer"],
+      "source": "https://raw.githubusercontent.com/BLNT-Protocol/blnt-contracts-v3/main/README.md"
+    },
+    {
+      "address": "CCBNWP5L7ZSXA3DBWCMFAVKFVRW3ZHWO7B5J557W42O64DDZNPJP7VDS",
+      "name": "BLNT token",
+      "tags": ["token"],
+      "source": "https://raw.githubusercontent.com/BLNT-Protocol/blnt-contracts-v3/main/README.md"
+    },
+    {
+      "address": "CACSQWCMKG45TUHCQ3LXHOB7YEEJH4W376ZHQPXH2IZ3TE4NJHFZMCY7",
+      "name": "BLNT Fixed pool",
+      "tags": ["pool"],
+      "source": "https://raw.githubusercontent.com/BLNT-Protocol/blnt-contracts-v3/main/README.md"
+    },
+    {
+      "address": "CAKLFWAHB2RIYRBSPUL6EH43AIQ5ILBEM7HTMWYSJRL7PHZQ676KMCV5",
+      "name": "BLNT pool factory",
+      "tags": ["factory"],
+      "source": "https://raw.githubusercontent.com/BLNT-Protocol/blnt-contracts-v3/main/README.md"
+    },
+    {
+      "address": "CDSO6FQSBJ3U3AJHBNNLHHKSMKTTDDN3GLGF3KZTMXBFV7SVB43ZJERT",
+      "name": "BLNT emitter",
+      "source": "https://raw.githubusercontent.com/BLNT-Protocol/blnt-contracts-v3/main/README.md"
+    },
+    {
+      "address": "CANIE64BDFKLHROLOIY2KTQVBWUZNUKZP75DLXC272QM7TIN5N3M4LVA",
+      "name": "BLNT backfill",
+      "source": "https://raw.githubusercontent.com/BLNT-Protocol/blnt-contracts-v3/main/README.md"
+    },
+    {
+      "address": "CBNRUFL5KYTT7TQMYKRMHQU5KY4LDQEUVXLI6ECKJU7OJGHC3OLGJFBV",
+      "name": "BLNT lockup backfill",
+      "source": "https://raw.githubusercontent.com/BLNT-Protocol/blnt-contracts-v3/main/README.md"
+    },
+    {
+      "address": "CDQMIKIHKA5UY3FQJ2UDTLNX3GOPD3GPNZWSPTOBVOHEUMQJQXOPC7Y3",
+      "name": "BLNT/USDC Comet pool",
+      "tags": ["pool"],
+      "source": "https://raw.githubusercontent.com/BLNT-Protocol/blnt-contracts-v3/main/README.md"
+    },
+    {
+      "address": "CA5HX3D47PQZWC2E7VWXCKH4534P2NOJEOIXAWU47MI4QV2FQUYY3FLC",
+      "name": "BLNT/XLM Comet pool",
+      "tags": ["pool"],
+      "source": "https://raw.githubusercontent.com/BLNT-Protocol/blnt-contracts-v3/main/README.md"
+    },
+    {
+      "address": "CDN7JD6SP32RZHB3DHK4S4AWCCQF6GYIUO455UCR4RGRZILZDRD24N36",
+      "name": "BLNT YieldBlent oracle",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/BLNT-Protocol/blnt-contracts-v3/main/README.md"
+    }
+  ]
+}

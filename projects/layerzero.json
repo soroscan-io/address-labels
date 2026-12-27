@@ -1,0 +1,15 @@
+{
+  "name": "LayerZero",
+  "kind": "bridge",
+  "about": "Apps use it to send tokens and messages between Stellar and many other networks.",
+  "website": "https://layerzero.network/",
+  "docs": "https://docs.layerzero.network/",
+  "source_code": "https://github.com/LayerZero-Labs",
+  "addresses": [
+    {
+      "address": "CDW44DSP5EQBFC2IC5ZIRFC5WIZDMKL34IUFI6FZ6TIE446C6YAT5YTS",
+      "name": "LayerZero price feed",
+      "source": "https://metadata.layerzero-api.com/v1/metadata/deployments"
+    }
+  ]
+}

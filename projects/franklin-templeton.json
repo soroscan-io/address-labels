@@ -1,0 +1,39 @@
+{
+  "name": "Franklin Templeton",
+  "kind": "rwa",
+  "about": "An investment company whose money market fund people can own as BENJI tokens.",
+  "website": "https://www.franklintempleton.com/",
+  "docs": "https://digitalassets.franklintempleton.com/api-docs/",
+  "tokens": [
+    "BENJI-GBHNGLLIE3KWGKCHIKMHJ5HVZHYIK7WTBE4QF5PLAKL4CJGSEU7HZIW5",
+    "gBENJI-GD5J73EKK5IYL5XS3FBTHHX7CZIYRP7QXDL57XFWGC2WVYWT326OBXRP",
+    "grBENJI-GA3ZBL3LBRKOF7CZ6MCA7JLPHWQCGYCCGKH4GVWNEDZOXW4IPXFGN2FQ",
+    "sgBENJI-GAGICV3VBJSKKH5H5MQQIUTUP462YVHC23KUHZY6FJERRJFBDIVZBM5C"
+  ],
+  "addresses": [
+    {
+      "address": "GA3ZBL3LBRKOF7CZ6MCA7JLPHWQCGYCCGKH4GVWNEDZOXW4IPXFGN2FQ",
+      "name": "Franklin Templeton",
+      "tags": ["issuer"],
+      "source": "https://www.franklintempleton.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "GAGICV3VBJSKKH5H5MQQIUTUP462YVHC23KUHZY6FJERRJFBDIVZBM5C",
+      "name": "Franklin Templeton",
+      "tags": ["issuer"],
+      "source": "https://www.franklintempleton.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "GBHNGLLIE3KWGKCHIKMHJ5HVZHYIK7WTBE4QF5PLAKL4CJGSEU7HZIW5",
+      "name": "Franklin Templeton",
+      "tags": ["issuer"],
+      "source": "https://www.franklintempleton.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "GD5J73EKK5IYL5XS3FBTHHX7CZIYRP7QXDL57XFWGC2WVYWT326OBXRP",
+      "name": "Franklin Templeton",
+      "tags": ["issuer"],
+      "source": "https://www.franklintempleton.com/.well-known/stellar.toml"
+    }
+  ]
+}

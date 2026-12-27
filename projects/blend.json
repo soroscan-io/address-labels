@@ -1,0 +1,127 @@
+{
+  "name": "Blend",
+  "kind": "defi",
+  "about": "People lend and borrow tokens here, without a bank in between.",
+  "website": "https://www.blend.capital/",
+  "docs": "https://docs.blend.capital/",
+  "source_code": "https://github.com/blend-capital",
+  "tokens": ["BLND-GDJEHTBE6ZHUXSWFI642DCGLUOECLHPF3KSXHPXTSTJ7E3JF6MQ5EZYY"],
+  "addresses": [
+    {
+      "address": "GDJEHTBE6ZHUXSWFI642DCGLUOECLHPF3KSXHPXTSTJ7E3JF6MQ5EZYY",
+      "name": "Blend",
+      "tags": ["issuer"],
+      "source": "https://docs.blend.capital/mainnet-deployments"
+    },
+    {
+      "address": "CCOQM6S7ICIUWA225O5PSJWUBEMXGFSSW2PQFO6FP4DQEKMS5DASRGRR",
+      "name": "Blend emitter",
+      "source": "https://docs.blend.capital/mainnet-deployments"
+    },
+    {
+      "address": "CCS4AZ5ORM6VLLPJTJUFRNXWBMHOO3L5WHHRPL2ZMILE35ZDMQFHOQMJ",
+      "name": "Blend v2.1 backstop",
+      "source": "https://docs.blend.capital/mainnet-deployments"
+    },
+    {
+      "address": "CACUXRNBUFV7BFPKUDLVJFQI6H7EHHNSJPOFJSCWJCYUUYMORM6C63AL",
+      "name": "Blend v2.1 pool factory",
+      "tags": ["factory"],
+      "source": "https://docs.blend.capital/mainnet-deployments"
+    },
+    {
+      "address": "CASYAKK3SHDN6S2E6IUOBVRXT3KKPVQCVQO4GNBDTVE6XZQQMW4UMIHE",
+      "name": "Blend v2.1 BLND-USDC pool",
+      "tags": ["pool"],
+      "source": "https://docs.blend.capital/mainnet-deployments"
+    },
+    {
+      "address": "CAQQR5SWBXKIGZKPBZDH3KM5GQ5GUTPKB7JAFCINLZBC5WXPJKRG3IM7",
+      "name": "Blend v2 backstop",
+      "source": "https://docs.blend.capital/mainnet-deployments"
+    },
+    {
+      "address": "CDSYOAVXFY7SM5S64IZPPPYB4GVGGLMQVFREPSQQEZVIWXX5R23G4QSU",
+      "name": "Blend v2 pool factory",
+      "tags": ["factory"],
+      "source": "https://docs.blend.capital/mainnet-deployments"
+    },
+    {
+      "address": "CAS3FL6TLZKDGGSISDBWGGPXT3NRR4DYTZD7YOD3HMYO6LTJUVGRVEAM",
+      "name": "Blend v2 BLND-USDC pool",
+      "tags": ["pool"],
+      "source": "https://docs.blend.capital/mainnet-deployments"
+    },
+    {
+      "address": "CAJJZSGMMM3PD7N33TAPHGBUGTB43OC73HVIK2L2G6BNGGGYOSSYBXBD",
+      "name": "Blend v2 Fixed pool",
+      "tags": ["pool"],
+      "source": "https://raw.githubusercontent.com/blend-capital/blend-utils/main/mainnet.contracts.json"
+    },
+    {
+      "address": "CCCCIQSDILITHMM7PBSLVDT5MISSY7R26MNZXCX4H7J5JQ5FPIYOGYFS",
+      "name": "Blend v2 YieldBlox pool",
+      "tags": ["pool"],
+      "source": "https://raw.githubusercontent.com/blend-capital/blend-utils/main/mainnet.contracts.json"
+    },
+    {
+      "address": "CDMAVJPFXPADND3YRL4BSM3AKZWCTFMX27GLLXCML3PD62HEQS5FPVAI",
+      "name": "Blend v2 Etherfuse pool",
+      "tags": ["pool"],
+      "source": "https://raw.githubusercontent.com/blend-capital/blend-ui/main/src/utils/version.ts"
+    },
+    {
+      "address": "CD25MNVTZDL4Y3XBCPCJXGXATV5WUHHOWMYFF4YBEGU5FCPGMYTVG5JY",
+      "name": "BLND token",
+      "tags": ["token"],
+      "source": "https://docs.blend.capital/mainnet-deployments"
+    },
+    {
+      "address": "CBUTN4KJSULJAUZYTYIGSMYAOO7PBJSAQ5OP6UTGYHOXA6UQYBAEOBB3",
+      "name": "Blend bootstrapper",
+      "source": "https://raw.githubusercontent.com/blend-capital/blend-utils/main/mainnet.contracts.json"
+    },
+    {
+      "address": "CA2LVIPU6HJHHPPD6EDDYJTV2QEUBPGOAVJ4VIYNTMFUCRM4LFK3TJKF",
+      "name": "Blend Comet factory",
+      "tags": ["factory"],
+      "source": "https://raw.githubusercontent.com/blend-capital/blend-utils/main/mainnet.contracts.json"
+    },
+    {
+      "address": "CC4HHXPKR3FIXUQEC53MAK2IVWD6APAEBBXP5XCIW5FISN6PQOAC6UXG",
+      "name": "Blend v2 Solv pool",
+      "tags": ["pool"],
+      "source": "https://raw.githubusercontent.com/blend-capital/blend-ui/main/src/utils/version.ts"
+    },
+    {
+      "address": "CCZD6ESMOGMPWH2KRO4O7RGTAPGTUPFWFQBELQSS7ZUK63V3TZWETGAG",
+      "name": "Blend v1 pool factory",
+      "tags": ["factory", "old"],
+      "source": "https://raw.githubusercontent.com/blend-capital/blend-utils/main/mainnet.contracts.json"
+    },
+    {
+      "address": "CAO3AGAMZVRMHITL36EJ2VZQWKYRPWMQAPDQD5YEOF3GIF7T44U4JAL3",
+      "name": "Blend v1 backstop",
+      "tags": ["old"],
+      "source": "https://raw.githubusercontent.com/blend-capital/blend-utils/main/mainnet.contracts.json"
+    },
+    {
+      "address": "CDVQVKOY2YSXS2IC7KN6MNASSHPAO7UN2UR2ON4OI2SKMFJNVAMDX6DP",
+      "name": "Blend v1 Fixed pool",
+      "tags": ["pool", "old"],
+      "source": "https://raw.githubusercontent.com/blend-capital/blend-utils/main/mainnet.contracts.json"
+    },
+    {
+      "address": "CBP7NO6F7FRDHSOFQBT2L2UWYIZ2PU76JKVRYAQTG3KZSQLYAOKIF2WB",
+      "name": "Blend v1 YieldBlox pool",
+      "tags": ["pool", "old"],
+      "source": "https://raw.githubusercontent.com/blend-capital/blend-utils/main/mainnet.contracts.json"
+    },
+    {
+      "address": "CAQF5KNOFIGRI24NQRRGUPD46Q45MGMXZMRTQFXS25Y4NZVNPT34GM6S",
+      "name": "Blend v1 ReflectorFusion pool",
+      "tags": ["pool", "old"],
+      "source": "https://raw.githubusercontent.com/blend-capital/blend-ui/main/src/utils/version.ts"
+    }
+  ]
+}

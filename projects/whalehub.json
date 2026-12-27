@@ -1,0 +1,34 @@
+{
+  "name": "WhaleHub",
+  "kind": "defi",
+  "about": "People put in AQUA here; it votes for them on Aquarius and pays them the rewards.",
+  "website": "https://whalehub.io/",
+  "docs": "https://whalehub-1.gitbook.io/whalehub",
+  "tokens": ["BLUB-GDERSSCKJQPPXUQOZIOXGRVAGNLVPVZCJ2MAX7RCMVMWGRPVAEG7XGTK"],
+  "addresses": [
+    {
+      "address": "GDERSSCKJQPPXUQOZIOXGRVAGNLVPVZCJ2MAX7RCMVMWGRPVAEG7XGTK",
+      "name": "WhaleHub",
+      "tags": ["issuer"],
+      "source": "https://whalehub.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "CC72BEVVKHQ57PB5FCKAZYRXCSR6DOQSTN46QR7RZMMM64YWNRPDS24S",
+      "name": "WhaleHub staking",
+      "tags": ["staking"],
+      "source": "https://whalehub-1.gitbook.io/whalehub/technical/chain-information"
+    },
+    {
+      "address": "CC67FMPFQNGSFTXK53VUJ5FUTYQC6XVJPFZJCVTP4EGH7ZCQBNFOXQ5P",
+      "name": "WhaleHub old rewards",
+      "tags": ["old"],
+      "source": "https://whalehub-1.gitbook.io/whalehub/technical/chain-information"
+    },
+    {
+      "address": "CBMFDIRY5OKI4JJURXC4SMEQPWB4UUADIADJK4NA6CYBNOYK4W4TMLLF",
+      "name": "BLUB token",
+      "tags": ["token"],
+      "source": "https://whalehub-1.gitbook.io/whalehub/technical/chain-information"
+    }
+  ]
+}
