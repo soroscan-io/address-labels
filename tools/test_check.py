@@ -14,6 +14,7 @@ ACCOUNT = "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN"
 CONTRACT = "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75"
 OTHER = "CBQDHNBFBZYE4MKPWBSJOPIYLW4SFSXAXUTSXJN76GNKYVYPCKWC6QUK"
 TOKEN = f"USDC-{ACCOUNT}"
+COPY = "circle-bonus.example"
 TOML = "https://circle.com/.well-known/stellar.toml"
 PAGE = "https://circle.com/contracts"
 ISSUE = "https://github.com/soroscan-io/address-labels/issues/12"
@@ -31,7 +32,8 @@ GOOD = {
   },
   "network.json": {"addresses": [{"address": OTHER, "name": "XLM token", "source": "https://stellar.org/xlm"}]},
   "reports/12.json": {
-    "addresses": [{"address": OTHER, "note": "Asked visitors of a copied website to sign away their money."}]
+    "addresses": [{"address": OTHER, "note": "Asked visitors of a copied website to sign away their money."}],
+    "domains": [{"domain": COPY, "note": "Copied the website of Circle to take the money of its visitors."}],
   },
 }
 
@@ -46,10 +48,14 @@ def damaged(file, /, **changes):
   return files
 
 
-def damaged_address(file, /, **changes):
+def damaged_entry(file, field, /, **changes):
   files = copy.deepcopy(GOOD)
-  files[file]["addresses"][0].update(changes)
+  files[file][field][0].update(changes)
   return files
+
+
+def reported(*domains):
+  return {"domains": [{"domain": domain, "note": "Took the money of its visitors."} for domain in domains]}
 
 
 class TheFiles(unittest.TestCase):
@@ -98,34 +104,94 @@ class TheFiles(unittest.TestCase):
           self.assertEqual(name, "projects/circle.json")
           self.assertTrue(problem.startswith(f"{field} "), problem)
 
-  def test_every_field_of_an_address_is_checked(self):
+  def test_every_field_of_an_entry_is_checked(self):
+    notes = ["Scam.", "It took the money of its visitors", "Took \u20ac5 from every visitor.", "A" * 201 + "."]
     wrong = {
-      "projects/circle.json": {
+      ("projects/circle.json", "addresses"): {
         "address": [ACCOUNT[:-1], "circle.com"],
         "name": ["", "Circle\u202e"],
         "tags": [[], "issuer", ["Issuer"], ["issuer", "issuer"], [["issuer"]], None],
         "source": ["circle.com", "http://circle.com/", "https://circle.com", "javascript:alert(1)"],
       },
-      "reports/12.json": {
-        "address": [CONTRACT + "A"],
-        "note": ["Scam.", "It took the money of its visitors", "Took \u20ac5 from every visitor.", "A" * 201 + "."],
-      },
+      ("reports/12.json", "addresses"): {"address": [CONTRACT + "A", COPY], "note": notes},
+      ("reports/12.json", "domains"): {"domain": ["https://example.com", ACCOUNT], "note": notes},
     }
-    self.assertEqual(set(wrong["projects/circle.json"]), set(check.NAMED))
-    self.assertEqual(set(wrong["reports/12.json"]), set(check.REPORTED))
-    for name, fields in wrong.items():
+    self.assertEqual(set(wrong["projects/circle.json", "addresses"]), set(check.NAMED))
+    self.assertEqual(set(wrong["reports/12.json", "addresses"]), set(check.REPORTED))
+    self.assertEqual(set(wrong["reports/12.json", "domains"]), set(check.REPORTED_DOMAIN))
+    for (name, place), fields in wrong.items():
       for field, values in fields.items():
         for value in values:
-          with self.subTest(name=name, field=field, value=value):
-            [(where, problem)] = problems(damaged_address(name, **{field: value}))
+          with self.subTest(name=name, place=place, field=field, value=value):
+            [(where, problem)] = problems(damaged_entry(name, place, **{field: value}))
             self.assertEqual(where, name)
-            self.assertTrue(problem.startswith(f"addresses, entry 1: {field} "), problem)
+            self.assertTrue(problem.startswith(f"{place}, entry 1: {field} "), problem)
+
+  def test_a_domain_is_a_plain_name_in_small_letters(self):
+    is_right, _ = check.DOMAIN
+    longest = ".".join(["a" * 63] * 3 + ["a" * 57, "com"])
+    self.assertEqual(len(longest), 253)
+    for domain in (
+      "example.com",
+      "pay.example.com",
+      "1-2.example",
+      "xn--bcher-kva.example",
+      "example.xn--p1ai",
+      "www.com",
+      longest,
+    ):
+      self.assertTrue(is_right(domain), domain)
+    for domain in (
+      "",
+      "example",
+      "Example.com",
+      "https://example.com",
+      "//example.com",
+      "example.com/pay",
+      "example.com:443",
+      "name@example.com",
+      "example.com.",
+      ".example.com",
+      "example..com",
+      "*.example.com",
+      "www.example.com",
+      "-example.com",
+      "example-.com",
+      "exam_ple.com",
+      "exam ple.com",
+      "example.com\n",
+      "example.c0m",
+      "192.0.2.1",
+      "b\u00fccher.example",
+      "a" * 64 + ".com",
+      f"{longest}m",
+      None,
+      ["example.com"],
+    ):
+      self.assertFalse(is_right(domain), domain)
+
+  def test_a_case_needs_an_address_or_a_website(self):
+    case = GOOD["reports/12.json"]
+    for field in case:
+      self.assertEqual(check.problems_in("reports/12.json", {field: case[field]}), [])
+      self.assertEqual(check.problems_between({**GOOD, "reports/12.json": {field: case[field]}}), [])
+      [problem] = check.problems_in("reports/12.json", {**case, field: []})
+      self.assertTrue(problem.startswith(f"{field} [] has to be a list with at least one "), problem)
+    for content in ({}, [], None, COPY, {**case, "source": ISSUE}):
+      self.assertEqual(
+        check.problems_in("reports/12.json", content), ["needs addresses, domains or both, and no other field"]
+      )
+
+  def test_only_a_case_of_reports_has_websites(self):
+    for name in ("projects/circle.json", "network.json"):
+      self.assertEqual(len(problems(damaged(name, **reported("example.com")))), 1, name)
 
   def test_only_some_fields_can_be_left_out(self):
     for rules, name, take in (
       (check.PROJECT, "projects/circle.json", lambda file: file),
       (check.NAMED, "network.json", lambda file: file["addresses"][0]),
       (check.REPORTED, "reports/12.json", lambda file: file["addresses"][0]),
+      (check.REPORTED_DOMAIN, "reports/12.json", lambda file: file["domains"][0]),
     ):
       for field in rules:
         files = copy.deepcopy(GOOD)
@@ -136,7 +202,8 @@ class TheFiles(unittest.TestCase):
   def test_an_unknown_field_is_a_problem(self):
     self.assertEqual(len(problems(damaged("projects/circle.json", logo="circle.svg"))), 1)
     self.assertEqual(len(problems(damaged("reports/12.json", source="https://example.com/"))), 1)
-    self.assertEqual(len(problems(damaged_address("network.json", project="circle"))), 1)
+    self.assertEqual(len(problems(damaged_entry("network.json", "addresses", project="circle"))), 1)
+    self.assertEqual(len(problems(damaged_entry("reports/12.json", "domains", source=ISSUE))), 1)
     self.assertEqual(len(check.problems_in("network.json", [ACCOUNT])), 1)
     self.assertEqual(len(check.problems_in("network.json", {"addresses": [ACCOUNT, {}]})), 2)
 
@@ -151,7 +218,7 @@ class TheFiles(unittest.TestCase):
     self.assertEqual(len(check.problems_in("projects/circle.yml", project)), 1)
 
   def test_a_token_needs_its_issuer(self):
-    files = damaged_address("projects/circle.json", tags=["old"])
+    files = damaged_entry("projects/circle.json", "addresses", tags=["old"])
     self.assertEqual(
       problems(files),
       [("projects/circle.json", f"tokens: the issuer of {TOKEN} is not one of the addresses with the tag issuer")],
@@ -161,8 +228,49 @@ class TheFiles(unittest.TestCase):
     self.assertEqual(check.problems_between(GOOD), [])
     for name in ("network.json", "reports/12.json"):
       other = {"network.json": "projects/stellar.json", "reports/12.json": "reports/13.json"}[name]
-      files = {**GOOD, other: GOOD[name]}
+      files = {**GOOD, other: {"addresses": GOOD[name]["addresses"]}}
       self.assertEqual(check.problems_between(files), [(other, f"{OTHER} already stands in {name}")])
+
+  def test_a_website_stands_in_one_case_only(self):
+    for domain in (COPY, f"pay.{COPY}", f"a.b.{COPY}"):
+      for first, second in ((COPY, domain), (domain, COPY)):
+        reason = f"{second}: {first} already stands in reports/13.json, and a domain covers everything below it"
+        cases = {"reports/13.json": reported(first), "reports/14.json": reported(second)}
+        self.assertEqual(check.problems_between(cases), [("reports/14.json", reason)])
+        self.assertEqual(check.problems_between({"reports/13.json": reported(first, second)}), [("reports/13.json", reason)])
+    others = reported(f"not{COPY}", f"{COPY}.com", "bonus.example", "a.pay.example", "b.pay.example")
+    self.assertEqual(check.problems_between({**GOOD, "reports/13.json": others}), [])
+
+  def test_a_report_does_not_cover_a_website_of_a_project(self):
+    links = {
+      "website": "https://www.circle.com",
+      "docs": "https://docs.circle.example/stellar",
+      "source_code": "https://git.circle.example/stellar",
+    }
+    files = damaged("projects/circle.json", **links)
+    files["projects/circle.json"]["addresses"][1]["source"] = "https://proofs.circle.example/"
+    for domain, host, place in (
+      ("circle.com", "www.circle.com", "projects/circle.json"),
+      ("docs.circle.example", "docs.circle.example", "projects/circle.json"),
+      ("git.circle.example", "git.circle.example", "projects/circle.json"),
+      ("proofs.circle.example", "proofs.circle.example", "projects/circle.json"),
+      ("stellar.org", "stellar.org", "network.json"),
+    ):
+      found = check.problems_between({"reports/13.json": reported(domain), **files})
+      self.assertIn(("reports/13.json", f"{domain} covers {host}, which stands in {place}"), found)
+    others = reported("old.circle.com", "notcircle.com", "circle.com.example", "circle.org")
+    self.assertEqual(check.problems_between({**files, "reports/13.json": others}), [])
+
+  def test_a_place_that_many_people_share_needs_the_full_name(self):
+    for host in check.SHARED_HOSTS:
+      self.assertTrue(check.DOMAIN[0](host), host)
+      self.assertEqual(
+        check.problems_between({"reports/13.json": reported(host)}),
+        [("reports/13.json", f"{host} covers {host}, where many people have websites of their own")],
+      )
+      self.assertEqual(check.problems_between({"reports/13.json": reported(f"bonus.{host}")}), [])
+    [(_, problem)] = check.problems_between({"reports/13.json": reported("google.com")})
+    self.assertEqual(problem, "google.com covers sites.google.com, where many people have websites of their own")
 
   def test_the_files_are_read_in_a_fixed_order(self):
     with tempfile.TemporaryDirectory() as folder:
@@ -184,6 +292,7 @@ class TheFiles(unittest.TestCase):
       (GOOD, 0),
       (damaged("projects/circle.json", kind="bank"), 1),
       ({**GOOD, "reports/13.json": GOOD["reports/12.json"]}, 1),
+      ({**GOOD, "reports/13.json": reported("circle.com")}, 1),
     ):
       with patch.object(check, "read", lambda files=files: files), patch.object(check, "read_logos", dict), patch("builtins.print"):
         self.assertEqual(check.main([]), code)
@@ -241,7 +350,7 @@ class TheProof(unittest.TestCase):
     TOML: f'ACCOUNTS=["{ACCOUNT}"]\n[[CURRENCIES]]\ncode="USDC"\nissuer="{ACCOUNT}"\n',
     PAGE: f"<p>{CONTRACT}</p>",
     f"{check.HORIZON}/accounts/{ACCOUNT}": '{"home_domain": "circle.com"}',
-    ISSUE: f"<p>{OTHER}</p>",
+    ISSUE: f"<p>{OTHER} and <code>{COPY}</code></p>",
   }
 
   def found(self, name="projects/circle.json", files=GOOD, **pages):
@@ -263,8 +372,25 @@ class TheProof(unittest.TestCase):
     self.assertEqual((level, problem), ("error", f"USDC token: {PAGE} does not show the address"))
 
   def test_an_issue_shows_the_reported_address(self):
-    [(level, problem)] = self.found("reports/12.json", pages={ISSUE: "<p>Edited</p>"})
+    [(level, problem)] = self.found("reports/12.json", pages={ISSUE: f"<p>{COPY}</p>"})
     self.assertEqual((level, problem), ("error", f"{OTHER}: {ISSUE} does not show the address"))
+
+  def test_an_issue_shows_the_reported_website_by_its_whole_name(self):
+    files = {"reports/12.json": reported("example.com")}
+    for text in ("example.com", "https://example.com/pay?to=1", "http://www.example.com", "At Example.com.", "`example.com`, too"):
+      self.assertEqual(self.found("reports/12.json", files, pages={ISSUE: f"<p>{text}</p>"}), [], text)
+    for text in (
+      "Edited",
+      "notexample.com",
+      "not-example.com",
+      "pay.example.com",
+      "example.community",
+      "example.com-pay.org",
+      "example.com.org",
+      "examplescom",
+    ):
+      found = self.found("reports/12.json", files, pages={ISSUE: f"<p>{text}</p>"})
+      self.assertEqual(found, [("error", f"example.com: {ISSUE} does not show the website")], text)
 
   def test_a_page_that_is_gone_is_an_error_and_one_that_turns_programs_away_a_warning(self):
     for code, expected in ((404, "error"), (410, "error"), (403, "warning"), (503, "warning")):
@@ -345,7 +471,7 @@ class TheProof(unittest.TestCase):
         self.assertEqual(found, expected)
 
   def test_a_missing_proof_fails_the_run(self):
-    for page, code in ((ACCOUNT + CONTRACT + OTHER, 0), ("Moved", 1)):
+    for page, code in ((f"{ACCOUNT} {CONTRACT} {OTHER} {COPY}", 0), ("Moved", 1)):
       answers = {**self.pages, PAGE: page, "https://stellar.org/xlm": page, ISSUE: page}
       with patch.object(check, "read", lambda: GOOD), patch.object(check, "read_logos", dict), patch("builtins.print"):
         with patch.object(check, "look_up", lambda name, content, look_up=check.look_up: look_up(name, content, lambda url: answers[url].encode())):
@@ -371,6 +497,9 @@ class ThePublishedFile(unittest.TestCase):
             "source": ISSUE,
           }
         ],
+        "domains": [
+          {"domain": COPY, "note": "Copied the website of Circle to take the money of its visitors.", "source": ISSUE}
+        ],
         "projects": [
           {
             "id": "circle",
@@ -383,6 +512,13 @@ class ThePublishedFile(unittest.TestCase):
         ],
       },
     )
+
+  def test_a_case_can_have_only_one_of_the_lists(self):
+    case = GOOD["reports/12.json"]
+    for field, empty in (("addresses", "domains"), ("domains", "reports")):
+      built = build.build({"reports/12.json": {field: case[field]}})
+      self.assertEqual(built[empty], [])
+      self.assertEqual(sum(map(len, built.values())), 1)
 
   def test_a_project_leads_to_its_logo(self):
     [project] = build.build(GOOD, {"logos/circle.png": png()})["projects"]

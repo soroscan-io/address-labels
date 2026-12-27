@@ -1,6 +1,6 @@
 # Address labels
 
-Who is behind an address on Stellar, which projects there are, and which addresses were reported for taking people's money or posing as somebody else. [Soroscan](https://soroscan.io) shows these names, projects and warnings, and everybody is free to use them.
+Who is behind an address on Stellar, which projects there are, and which addresses and websites were reported for taking people's money or posing as somebody else. [Soroscan](https://soroscan.io) shows these names, projects and warnings, and everybody is free to use them.
 
 The list covers mainnet. Each project has a file of its own in [projects](projects), and each case of reports one in [reports](reports). Programs get everything [in one file](#use-the-list-in-a-program).
 
@@ -8,7 +8,7 @@ The list covers mainnet. Each project has a file of its own in [projects](projec
 
 - [Suggest a name](https://github.com/soroscan-io/address-labels/issues/new?template=name.yml)
 - [Suggest a project](https://github.com/soroscan-io/address-labels/issues/new?template=project.yml)
-- [Report an address](https://github.com/soroscan-io/address-labels/issues/new?template=report.yml)
+- [Report an address or a website](https://github.com/soroscan-io/address-labels/issues/new?template=report.yml)
 - [Correct or remove an entry](https://github.com/soroscan-io/address-labels/issues/new?template=correction.yml)
 
 Who knows GitHub well can also open a pull request with the file of a project, one project each. It needs no issue: its text says where the proofs are, and the discussion can happen there. Only a report always starts with an issue, because the evidence has to stay where everybody finds it.
@@ -25,25 +25,25 @@ Only organizations and services are named, never people.
 
 A project is what an organization or a service offers on Stellar. It needs at least one contract or account with such a proof. One plain sentence says what it offers, without praise, and the links lead to its own website, documentation and source code. A token is listed when its issuer belongs to the project, and either the `stellar.toml` of the issuer's domain lists the token or a page of the project shows it: its contract, or its code together with its issuer.
 
-A report needs evidence, which others can check, that the address takes people's money or poses as somebody else.
+A report needs evidence, which others can check, that an address or a website takes people's money or poses as somebody else. For a website it also has to show what the website has to do with Stellar, such as an account that it asks people to pay. A website can change or disappear, so pictures of it help. That it stands in somebody else's list is not evidence.
 
-A name or a project here is not a recommendation, and an address without a report can still be dangerous.
+A name or a project here is not a recommendation, and an address or a website without a report can still be dangerous.
 
 ## From a report to a warning
 
 1. Somebody fills in the form, here or through the Report link on the page of an address at Soroscan. The report is public at once, but nobody is warned yet.
 2. A maintainer checks the evidence on the network and answers in the issue. When something is missing, the answer says what.
-3. When the evidence holds, a pull request adds the address and a sentence about what happened, in a file with the number of the issue. Reports by maintainers go the same way, so every warning has an issue behind it.
+3. When the evidence holds, a pull request adds the address or the website and a sentence about what happened, in a file with the number of the issue. Reports by maintainers go the same way, so every warning has an issue behind it.
 4. The merge closes the issue, and Soroscan shows the warning a few minutes later.
 
 When more comes to light later:
 
-- New addresses get an issue and a file of their own, also when the same people are behind them. The issue mentions the earlier one, so GitHub links the two.
-- New evidence about an address that is already in the list goes into its issue. Its sentence is updated when that changes what is known.
+- New addresses and websites get an issue and a file of their own, also when the same people are behind them. The issue mentions the earlier one, so GitHub links the two.
+- New evidence about an address or a website that is already in the list goes into its issue. Its sentence is updated when that changes what is known.
 
-So an address stands in one file only, and the number of that file always leads to the evidence.
+So an address or a website stands in one file only, and the number of that file always leads to the evidence.
 
-A report that does not hold is closed with the reason. Whoever owns a reported address can answer in the issue at any time or ask for a correction, and a warning that turns out to be wrong is removed in the same open way.
+A report that does not hold is closed with the reason. Whoever owns a reported address or website can answer in the issue at any time or ask for a correction, and a warning that turns out to be wrong is removed in the same open way.
 
 Suggested names and projects take the same steps.
 
@@ -52,7 +52,7 @@ Suggested names and projects take the same steps.
 ```
 projects/blend.json   a project: what it offers, its links, its tokens, its addresses with their proofs
 logos/blend.png       the logo of that project
-reports/1.json        the addresses that issue 1 has the evidence against
+reports/1.json        the addresses and websites that issue 1 has the evidence against
 network.json          what belongs to the network itself and to no project
 tools/check.py        checks the files, and looks up whether the proofs still hold
 tools/build.py        puts everything together to the one file that programs read
@@ -132,9 +132,17 @@ The name of the file is the number of the issue with the evidence.
       "address": "the address",
       "note": "What happened, in a sentence or two."
     }
+  ],
+  "domains": [
+    {
+      "domain": "example.com",
+      "note": "What happened, in a sentence or two."
+    }
   ]
 }
 ```
+
+One of the two lists is enough. A domain is written in small letters, without `https://`, `www.` or a path. It stands for everything below it too, so it must not cover a website of a project in this list. Where many people have websites, such as below `github.io`, it has to be the full name of the one.
 
 ### Check a change
 
@@ -163,6 +171,13 @@ The name of the file is the number of the issue with the evidence.
       "source": "https://github.com/soroscan-io/address-labels/issues/1"
     }
   ],
+  "domains": [
+    {
+      "domain": "example.com",
+      "note": "What happened, in a sentence or two.",
+      "source": "https://github.com/soroscan-io/address-labels/issues/1"
+    }
+  ],
   "projects": [
     {
       "id": "blend",
@@ -180,6 +195,8 @@ The name of the file is the number of the issue with the evidence.
 ```
 
 The `kind` of a name is `exchange`, `foundation`, `issuer`, `protocol` (a contract) or `service` (another account). A project whose tokens have logos of their own also has `token_logos`, which leads from such a token to its picture.
+
+To find out whether a website was reported, compare its name with each `domain` from the end, by whole parts: `example.com` also means `pay.example.com`, but never `notexample.com`. Do that in small letters, without a dot at the end, and with the `xn--` form of a name that has other letters than a to z.
 
 ## Thanks
 

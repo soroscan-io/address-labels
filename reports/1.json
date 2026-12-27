@@ -48,5 +48,31 @@
       "address": "GAV5V62N76M6GNNYS3ZVJYGGXENB5OCFE6PXWGBH72F4F4BN7S3ELBXA",
       "note": "Sells GoogleUltra in the name of Google, and took more than 295,000 XLM for it. Nothing shows that Google is behind it."
     }
+  ],
+  "domains": [
+    {
+      "domain": "googlgo.org",
+      "note": "Calls itself ALPHABET (GOOGLE) STELLAR and lists the accounts that make and sell AlphabetGo. Nothing shows that Google is behind it."
+    },
+    {
+      "domain": "googlbed.org",
+      "note": "Calls itself ALPHABET (GOOGLE) STELLAR and lists the accounts that make and sell GoogleBed. Nothing shows that Google is behind it."
+    },
+    {
+      "domain": "googlsummit.org",
+      "note": "Calls itself ALPHABET (GOOGLE) STELLAR and lists the accounts that make and sell GoogleSummit. Nothing shows that Google is behind it."
+    },
+    {
+      "domain": "googlrise.org",
+      "note": "Calls itself ALPHABET (GOOGLE) STELLAR and lists the accounts that make and sell GoogleRise. Nothing shows that Google is behind it."
+    },
+    {
+      "domain": "googlfund.org",
+      "note": "Calls itself ALPHABET (GOOGLE) STELLAR and lists the accounts that make and sell GoogleFund. Nothing shows that Google is behind it."
+    },
+    {
+      "domain": "googlultra.org",
+      "note": "Calls itself ALPHABET (GOOGLE) STELLAR and lists the accounts that make and sell GoogleUltra. Nothing shows that Google is behind it."
+    }
   ]
 }
