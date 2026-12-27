@@ -2,7 +2,7 @@
   "name": "NEAR Intents",
   "kind": "bridge",
   "about": "People swap tokens of one network for tokens of another here.",
-  "website": "https://near-intents.org/",
+  "website": "https://near.com/",
   "docs": "https://docs.near-intents.org/",
   "source_code": "https://github.com/near/intents",
   "addresses": [
