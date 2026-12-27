@@ -1,0 +1,16 @@
+{
+  "name": "Brale",
+  "kind": "stablecoin",
+  "about": "Companies use it to issue dollar tokens of their own.",
+  "website": "https://brale.xyz/",
+  "docs": "https://docs.brale.xyz/",
+  "tokens": ["SBC-GCQCNWT22JDLENQAVIE6DRJGHWAQ6EX2H5ABGPV55EJUPPZM5UA7KHZR"],
+  "addresses": [
+    {
+      "address": "GCQCNWT22JDLENQAVIE6DRJGHWAQ6EX2H5ABGPV55EJUPPZM5UA7KHZR",
+      "name": "Brale",
+      "tags": ["issuer"],
+      "source": "https://brale.xyz/.well-known/stellar.toml"
+    }
+  ]
+}
