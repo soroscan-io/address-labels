@@ -1,0 +1,16 @@
+{
+  "name": "VNX",
+  "kind": "stablecoin",
+  "about": "Issues VCHF, a token that follows the Swiss franc.",
+  "website": "https://vnx.io/",
+  "docs": "https://vnx.gitbook.io/vnx-global",
+  "tokens": ["VCHF-GDXLSLCOPPHTWOQXLLKSVN4VN3G67WD2ENU7UMVAROEYVJLSPSEWXIZN"],
+  "addresses": [
+    {
+      "address": "GDXLSLCOPPHTWOQXLLKSVN4VN3G67WD2ENU7UMVAROEYVJLSPSEWXIZN",
+      "name": "VNX",
+      "tags": ["issuer"],
+      "source": "https://vnx.io/transparency"
+    }
+  ]
+}
