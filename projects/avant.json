@@ -1,0 +1,34 @@
+{
+  "name": "Avant",
+  "kind": "defi",
+  "about": "People put in dollar tokens here, and Avant invests them for a return.",
+  "website": "https://avant.capital/",
+  "docs": "https://docs.avant.capital/",
+  "source_code": "https://github.com/Avant-Protocol",
+  "tokens": ["savUSD-GBCSESJONU4FJGIRC4UTDHQFE43IL4U4I4HP5JKPKAJVNMQO76672MJJ"],
+  "addresses": [
+    {
+      "address": "CBW5332J2RUTSOIUESSNBNLESPEIEUG6G4LOQOAM6IP3ANORCMN5CPQB",
+      "name": "Avant savUSD token",
+      "tags": ["token"],
+      "source": "https://docs.avant.capital/security/contract-addresses"
+    },
+    {
+      "address": "CAFF3MOUW3AGMNIZNKYWESUWGVFUPZJTD54IT4RNOK5R7NG46LMVOWZV",
+      "name": "Avant savUSD bridge",
+      "tags": ["bridge"],
+      "source": "https://docs.avant.capital/security/contract-addresses"
+    },
+    {
+      "address": "CDZH2IMBK2S32IXTRT2C6GXX45VUFWOMKZ42LKCV3XSEVWIA3OLKE7FE",
+      "name": "Avant savUSD mint manager",
+      "source": "https://docs.avant.capital/security/contract-addresses"
+    },
+    {
+      "address": "GBCSESJONU4FJGIRC4UTDHQFE43IL4U4I4HP5JKPKAJVNMQO76672MJJ",
+      "name": "Avant",
+      "tags": ["issuer"],
+      "source": "https://docs.avant.capital/security/contract-addresses"
+    }
+  ]
+}
