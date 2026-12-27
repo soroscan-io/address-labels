@@ -1,0 +1,51 @@
+{
+  "name": "Firefly",
+  "kind": "bridge",
+  "about": "Moves XRP from its own network to Stellar and back.",
+  "website": "https://fchain.io/",
+  "tokens": ["XRP-GBXRPL45NPHCVMFFAYZVUVFFVKSIZ362ZXFP7I2ETNQ3QKZMFLPRDTD5"],
+  "addresses": [
+    {
+      "address": "GBXRPL45NPHCVMFFAYZVUVFFVKSIZ362ZXFP7I2ETNQ3QKZMFLPRDTD5",
+      "name": "Firefly",
+      "tags": ["issuer"],
+      "source": "https://fchain.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "GCNY5OXYSY4FKHOPT2SPOQZAOEIGXB5LBYW3HVU3OWSTQITS65M5RCNY",
+      "name": "Firefly",
+      "tags": ["issuer"],
+      "source": "https://fchain.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "GBETHKBL5TCUTQ3JPDIYOZ5RDARTMHMEKIO2QZQ7IOZ4YC5XV3C2IKYU",
+      "name": "Firefly",
+      "tags": ["issuer"],
+      "source": "https://fchain.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "GAZEX2USUBMMWFRZFS77VDJYXUFLXI4ZGFPWX6TBNZCSTEQWNLFZMXFF",
+      "name": "Firefly",
+      "tags": ["issuer"],
+      "source": "https://fchain.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "GCMS2VO5ANJCESJBZVC3INFSETS3K4UWMU47W7KSQ2BYASEQAN4NUSTM",
+      "name": "Firefly",
+      "tags": ["issuer"],
+      "source": "https://fchain.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "GBCHK4TINAK6KXTD4BBWWKR5BI2OKJ7C7HYX55BJ5I4KHNQMTL5UXBCH",
+      "name": "Firefly",
+      "tags": ["issuer"],
+      "source": "https://fchain.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "GACKZW62KSR37PEVRN6RUO2GKRONUZ5OHDUAEXJ3HFF3UN4RGDFEIIUU",
+      "name": "Firefly",
+      "tags": ["issuer"],
+      "source": "https://fchain.io/.well-known/stellar.toml"
+    }
+  ]
+}
