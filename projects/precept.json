@@ -1,0 +1,76 @@
+{
+  "name": "Precept",
+  "kind": "defi",
+  "about": "People lend tokens to others here, in markets kept apart from each other.",
+  "website": "https://precept.templarfi.org/",
+  "docs": "https://docs.precept.templarfi.org/",
+  "source_code": "https://github.com/Templar-Protocol/precept",
+  "addresses": [
+    {
+      "address": "CDOU4OEOBWACSNAH7T72IAR4JXJDNS4ZFVHT7TWILVKVBOR3DZT3VSK2",
+      "name": "Precept XLM/USDC market",
+      "tags": ["pool"],
+      "source": "https://raw.githubusercontent.com/Templar-Protocol/precept/main/registry/mainnet.jsonl"
+    },
+    {
+      "address": "CBH2ITLUBJ7H5A4ZZOWCUJ6LSXSDVN3LAMKVJ3JWIQ6TT5YCYVNA2LDH",
+      "name": "Precept deJAAA/USDC market",
+      "tags": ["pool"],
+      "source": "https://raw.githubusercontent.com/Templar-Protocol/precept/main/registry/mainnet.jsonl"
+    },
+    {
+      "address": "CAQUAPB65UWMBBXGLANN7PCJ5XI6W2RKNMP6EAD3BIWD2RYEU6G755NZ",
+      "name": "Precept USPC/USDC market",
+      "tags": ["pool"],
+      "source": "https://raw.githubusercontent.com/Templar-Protocol/precept/main/registry/mainnet.jsonl"
+    },
+    {
+      "address": "CATCV2SDNCBG7B6QREAXRFTM3IW63ZYCT2TVCZHPIUI7AIWNTC2OLXVP",
+      "name": "Precept XLM/USDC oracle adapter",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/Templar-Protocol/precept/main/registry/mainnet.jsonl"
+    },
+    {
+      "address": "CB7HCQ5EZO74I2K52WPVZLB5CBLB4S4SPPV6NDXPHFPMKY3MI4JBJBDX",
+      "name": "Precept deJAAA/USDC oracle adapter",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/Templar-Protocol/precept/main/registry/mainnet.jsonl"
+    },
+    {
+      "address": "CBZ6MHIJ62ILVLL2KUKXVQHSCCTD7WTDH5BJKBWEIZTHHF73ETUHXXKB",
+      "name": "Precept USPC/USDC oracle adapter",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/Templar-Protocol/precept/main/registry/mainnet.jsonl"
+    },
+    {
+      "address": "CBTCHY4LFA5K3SDCOSUCZWO6VNKL4M7WRVXSRCXGVJGEZTX4D3DGGI4X",
+      "name": "Precept XLM and deJAAA price oracle",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/Templar-Protocol/precept/main/registry/mainnet.jsonl"
+    },
+    {
+      "address": "CAYLM3UFSPQ6FILUSXOKGFDIHF4VO2LJU52E5A6PT2DRYK62LLQFFGIJ",
+      "name": "Precept USPC price oracle",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/Templar-Protocol/precept/main/registry/mainnet.jsonl"
+    },
+    {
+      "address": "CDXOHZDLLF6AMQ5NLZQOWRSBQIJBFPC4KWQ6SOLKQSQOP2EYDQC4E5IB",
+      "name": "Precept Pyth price source",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/Templar-Protocol/precept/main/registry/mainnet.jsonl"
+    },
+    {
+      "address": "CDMDXJAYS5IJ3AZ7DOBWQBRUQAYB4UFCFWCMMUZRJLRMX4O5RS4ABRL5",
+      "name": "Precept Chainlink price source",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/Templar-Protocol/precept/main/registry/mainnet.jsonl"
+    },
+    {
+      "address": "CAOAWPLNVWVHR5TMNLNT2EWXLVXCNUWVFIMV4C7OJWDGCKFI7RTUB5EU",
+      "name": "Precept price updater",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/Templar-Protocol/precept/main/registry/mainnet.jsonl"
+    }
+  ]
+}
