@@ -221,7 +221,13 @@ class TheLogos(unittest.TestCase):
 
   def test_a_logo_belongs_to_a_project(self):
     for name in ("logos/kraken.png", "logos/circle.jpg", "logos/circle"):
-      self.assertEqual(check.problems_with_logo(name, png(), GOOD), ["has to be logos/ID.png with the ID of a project"])
+      [problem] = check.problems_with_logo(name, png(), GOOD)
+      self.assertTrue(problem.startswith("has to be logos/ID.png with the ID of a project"), problem)
+
+  def test_a_token_can_have_a_logo_of_its_own(self):
+    self.assertEqual(check.problems_with_logo(f"logos/{TOKEN}.png", png(), GOOD), [])
+    for name in (f"logos/EURC-{ACCOUNT}.png", f"logos/{TOKEN}.svg", f"logos/{ACCOUNT}.png"):
+      self.assertEqual(len(check.problems_with_logo(name, png(), GOOD)), 1, name)
 
   def test_a_wrong_logo_fails_the_run(self):
     for data, code in ((png(), 0), (png(color=6), 1)):
@@ -284,7 +290,8 @@ class TheProof(unittest.TestCase):
     other = listed.replace("USDC", "EURC")
     for toml in (f'ACCOUNTS=["{ACCOUNT}"]\ncode="USDC"', other, listed.replace("USDC", "USDC2")):
       [(level, problem)] = self.found(files=files, pages={TOML: toml})
-      self.assertEqual((level, problem), ("error", f"{TOKEN}: {TOML} does not list it"))
+      self.assertEqual(level, "error")
+      self.assertTrue(problem.startswith(f"{TOKEN}: {TOML} does not list it, and "), problem)
     self.assertEqual(self.found(files=files, pages={TOML: other + listed}), [])
     self.assertEqual(self.found(files=files, pages={TOML: listed.replace('"', "'")}), [])
 
@@ -296,15 +303,46 @@ class TheProof(unittest.TestCase):
     )
     self.assertEqual(self.found(pages={TOML: f'ACCOUNTS=["{ACCOUNT}"]'}), [])
 
-  def test_a_token_whose_issuer_names_no_domain(self):
+  def test_a_page_that_shows_a_token_with_its_issuer_proves_it(self):
+    page = "https://circle.com/usdc"
     files = copy.deepcopy(GOOD)
     files["projects/circle.json"]["addresses"][:] = [
-      {"address": ACCOUNT, "name": "Circle", "tags": ["issuer"], "source": "https://circle.com/usdc"}
+      {"address": ACCOUNT, "name": "Circle", "tags": ["issuer"], "source": page}
     ]
-    pages = {"https://circle.com/usdc": ACCOUNT, f"{check.HORIZON}/accounts/{ACCOUNT}": "{}"}
-    [(level, problem)] = self.found(files=files, pages=pages)
-    self.assertEqual(level, "error")
-    self.assertIn("its issuer names no domain", problem)
+    row = f"<tr>\n  <td>Stellar (<b>USDC</b>)</td>\n  <td><a href='#'>{ACCOUNT}</a></td>\n</tr>"
+    for domain in ("{}", '{"home_domain": "circle.com"}'):
+      known = {f"{check.HORIZON}/accounts/{ACCOUNT}": domain, TOML: f'ACCOUNTS=["{ACCOUNT}"]'}
+      self.assertEqual(self.found(files=files, pages={**known, page: row}), [])
+      for other in (
+        ACCOUNT,
+        row.replace("USDC", "EURC"),
+        row.replace("USDC", "USDC2"),
+        row.replace("USDC", "yUSDC"),
+        f"USDC is made by several banks. Ours is {ACCOUNT}",
+        f"{ACCOUNT} USDC",
+      ):
+        [(level, problem)] = self.found(files=files, pages={**known, page: other})
+        self.assertEqual(level, "error", other)
+        self.assertIn("neither its contract nor its code with its issuer", problem)
+
+  def test_a_contract_in_a_stellar_toml_needs_one_on_the_website_of_the_project(self):
+    listed = f'{self.pages[TOML]}[[CURRENCIES]]\ncode="USDC"\ncontract="{CONTRACT}"\n'
+    for source, website, is_right in (
+      (TOML, "https://www.circle.com", True),
+      (TOML, "https://circle.com/usdc", True),
+      ("https://stellar.circle.com/.well-known/stellar.toml", "https://www.circle.com", True),
+      ("https://notcircle.com/.well-known/stellar.toml", "https://www.circle.com", False),
+      (TOML, "https://app.circle.com", False),
+      (TOML, None, False),
+    ):
+      files = copy.deepcopy(GOOD)
+      project = files["projects/circle.json"]
+      project["addresses"][1]["source"] = source
+      project["website"] = website
+      with self.subTest(source=source, website=website):
+        found = self.found(files=files, pages={TOML: listed, source: listed})
+        expected = [] if is_right else [("error", f"USDC token: {source} is not on the website of the project")]
+        self.assertEqual(found, expected)
 
   def test_a_missing_proof_fails_the_run(self):
     for page, code in ((ACCOUNT + CONTRACT + OTHER, 0), ("Moved", 1)):
@@ -351,6 +389,14 @@ class ThePublishedFile(unittest.TestCase):
     self.assertEqual(project["logo"], "https://soroscan-io.github.io/address-labels/logos/circle.png")
     [project] = build.build(GOOD, {"logos/kraken.png": png()})["projects"]
     self.assertNotIn("logo", project)
+    self.assertNotIn("token_logos", project)
+
+  def test_a_token_leads_to_its_own_logo(self):
+    [project] = build.build(GOOD, {"logos/circle.png": png(), f"logos/{TOKEN}.png": png()})["projects"]
+    self.assertEqual(project["logo"], "https://soroscan-io.github.io/address-labels/logos/circle.png")
+    self.assertEqual(
+      project["token_logos"], {TOKEN: f"https://soroscan-io.github.io/address-labels/logos/{TOKEN}.png"}
+    )
 
   def test_the_kind_of_a_name(self):
     account, contract = {"address": ACCOUNT}, {"address": CONTRACT}
