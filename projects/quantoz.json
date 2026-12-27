@@ -1,0 +1,20 @@
+{
+  "name": "Quantoz",
+  "kind": "stablecoin",
+  "about": "Issues EURQ and USDQ, tokens that can be paid back in euros and US dollars.",
+  "website": "https://www.quantoz.com/",
+  "docs": "https://docs.quantoz.com/",
+  "source_code": "https://github.com/QuantozTechnology",
+  "tokens": [
+    "EURQ-GCA6KZBWPBOEF6M2MZBTXRMKLMWRZOUCL2JFSIDT3WTDBOFIVDC4C4CE",
+    "USDQ-GCA6KZBWPBOEF6M2MZBTXRMKLMWRZOUCL2JFSIDT3WTDBOFIVDC4C4CE"
+  ],
+  "addresses": [
+    {
+      "address": "GCA6KZBWPBOEF6M2MZBTXRMKLMWRZOUCL2JFSIDT3WTDBOFIVDC4C4CE",
+      "name": "Quantoz",
+      "tags": ["issuer"],
+      "source": "https://www.quantoz.com/tokens/"
+    }
+  ]
+}
