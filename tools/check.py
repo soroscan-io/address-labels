@@ -195,6 +195,30 @@ def problems_in(name, content):
   ]
 
 
+def read_logos(folder=ROOT):
+  return {path.relative_to(folder).as_posix(): path.read_bytes() for path in sorted(folder.glob("logos/[!.]*"))}
+
+
+def problems_with_logo(name, data, files):
+  """
+  Everything that is wrong with one logo. All have the same size and no
+  transparent parts, so that they stand in a row and can be seen on any page.
+  """
+  if name.replace("logos/", "projects/").replace(".png", ".json") not in files or not name.endswith(".png"):
+    return ["has to be logos/ID.png with the ID of a project"]
+  if data[:8] != b"\x89PNG\r\n\x1a\n" or data[12:16] != b"IHDR":
+    return ["is not a PNG"]
+  problems = []
+  width, height, color = int.from_bytes(data[16:20], "big"), int.from_bytes(data[20:24], "big"), data[25]
+  if (width, height) != (256, 256):
+    problems.append(f"has {width} x {height} pixels and not 256 x 256")
+  if color in (4, 6) or b"tRNS" in data:
+    problems.append("has transparent parts and needs a background of its own")
+  if len(data) > 100_000:
+    problems.append(f"has {len(data)} bytes, more than 100000")
+  return problems
+
+
 def problems_between(files):
   """The addresses that have two names or two reports."""
   seen = {}
@@ -278,6 +302,7 @@ def look_up(name, content, get=fetch):
 def main(arguments):
   files = read()
   problems = [(name, problem) for name, content in files.items() for problem in problems_in(name, content)]
+  problems += [(name, problem) for name, data in read_logos().items() for problem in problems_with_logo(name, data, files)]
   problems = [("error", *problem) for problem in problems or problems_between(files)]
   if not problems and arguments[:1] == ["sources"]:
     chosen = [name for name in files if name in (arguments[1:] or files)]

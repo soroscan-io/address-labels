@@ -51,6 +51,7 @@ Suggested names and projects take the same steps.
 
 ```
 projects/blend.json   a project: what it offers, its links, its tokens, its addresses with their proofs
+logos/blend.png       the logo of that project
 reports/1.json        the addresses that issue 1 has the evidence against
 network.json          what belongs to the network itself and to no project
 tools/check.py        checks the files, and looks up whether the proofs still hold
@@ -82,6 +83,8 @@ The name of the file is the id of the project. It never changes, because links t
 ```
 
 `website`, `docs`, `source_code`, `tokens` and `tags` can be left out. The main token and the main address come first. `source` is the page with the proof.
+
+A logo is a PNG of 256 x 256 pixels and at most 100 KB in `logos`, with the same name as the file of the project. It comes from the project itself, and has a background of its own, so that it can be seen on light and on dark pages. A project can do without one.
 
 | Kind | The project |
 |---|---|
@@ -166,7 +169,8 @@ The name of the file is the number of the issue with the evidence.
       "website": "https://www.blend.capital/",
       "docs": "https://docs.blend.capital/",
       "source_code": "https://github.com/blend-capital",
-      "tokens": ["BLND-GDJEHTBE6ZHUXSWFI642DCGLUOECLHPF3KSXHPXTSTJ7E3JF6MQ5EZYY"]
+      "tokens": ["BLND-GDJEHTBE6ZHUXSWFI642DCGLUOECLHPF3KSXHPXTSTJ7E3JF6MQ5EZYY"],
+      "logo": "https://soroscan-io.github.io/address-labels/logos/blend.png"
     }
   ]
 }
@@ -176,4 +180,4 @@ The `kind` of a name is `exchange`, `foundation`, `issuer`, `protocol` (a contra
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE), except for the logos: they belong to the projects and are here only so that people recognize them.

@@ -1,6 +1,6 @@
 """Puts the files of the list together to the one that programs read.
 
-  python3 tools/build.py FOLDER    writes labels.json into this folder
+  python3 tools/build.py FOLDER    writes labels.json and the logos into this folder
 """
 
 import json
@@ -8,6 +8,8 @@ import sys
 from pathlib import Path
 
 import check
+
+SITE = "https://soroscan-io.github.io/address-labels"
 
 
 def kind_of(entry, project):
@@ -19,7 +21,7 @@ def kind_of(entry, project):
   return "protocol" if entry["address"].startswith("C") else "service"
 
 
-def build(files):
+def build(files, logos=()):
   names, reports, projects = [], [], []
   for name, content in files.items():
     folder, _, id = name.removesuffix(".json").rpartition("/")
@@ -39,12 +41,22 @@ def build(files):
         }
       )
     if folder == "projects":
-      projects.append({"id": id, **{field: value for field, value in content.items() if field != "addresses"}})
+      logo = f"logos/{id}.png"
+      projects.append(
+        {
+          "id": id,
+          **{field: value for field, value in content.items() if field != "addresses"},
+          **({"logo": f"{SITE}/{logo}"} if logo in logos else {}),
+        }
+      )
   return {"names": names, "reports": reports, "projects": projects}
 
 
 if __name__ == "__main__":
   folder = Path(sys.argv[1])
-  folder.mkdir(parents=True, exist_ok=True)
-  (folder / "labels.json").write_text(json.dumps(build(check.read()), indent=2) + "\n")
+  (folder / "logos").mkdir(parents=True, exist_ok=True)
+  logos = check.read_logos()
+  for name, data in logos.items():
+    (folder / name).write_bytes(data)
+  (folder / "labels.json").write_text(json.dumps(build(check.read(), logos), indent=2) + "\n")
   (folder / "index.html").write_text(f'<!doctype html><meta http-equiv="refresh" content="0; url={check.REPO}">\n')

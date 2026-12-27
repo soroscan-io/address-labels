@@ -185,7 +185,7 @@ class TheFiles(unittest.TestCase):
       (damaged("projects/circle.json", kind="bank"), 1),
       ({**GOOD, "reports/13.json": GOOD["reports/12.json"]}, 1),
     ):
-      with patch.object(check, "read", lambda files=files: files), patch("builtins.print"):
+      with patch.object(check, "read", lambda files=files: files), patch.object(check, "read_logos", dict), patch("builtins.print"):
         self.assertEqual(check.main([]), code)
 
   def test_the_readme_explains_every_word(self):
@@ -193,6 +193,41 @@ class TheFiles(unittest.TestCase):
     for words in (check.KINDS, check.TAGS):
       explained = [word for word in re.findall(r"^\| `([a-z-]+)` \|", readme, re.MULTILINE) if word in words]
       self.assertEqual(sorted(set(explained)), words)
+
+
+def png(width=256, height=256, color=2, more=b""):
+  size = width.to_bytes(4, "big") + height.to_bytes(4, "big")
+  return b"\x89PNG\r\n\x1a\n" + b"\0\0\0\x0dIHDR" + size + bytes([8, color, 0, 0, 0]) + more
+
+
+class TheLogos(unittest.TestCase):
+  def test_the_logos_are_right(self):
+    files = check.read()
+    logos = check.read_logos()
+    self.assertEqual({name: check.problems_with_logo(name, data, files) for name, data in logos.items()}, dict.fromkeys(logos, []))
+
+  def test_a_logo_is_a_square_with_a_background(self):
+    for data, expected in (
+      (png(), []),
+      (png(color=3), []),
+      (png(width=512), ["has 512 x 256 pixels and not 256 x 256"]),
+      (png(color=6), ["has transparent parts and needs a background of its own"]),
+      (png(color=3, more=b"\0\0\0\x01tRNS\0"), ["has transparent parts and needs a background of its own"]),
+      (png(more=bytes(100_000)), ["has 100029 bytes, more than 100000"]),
+      (b"\xff\xd8\xff\xe0", ["is not a PNG"]),
+      (b"", ["is not a PNG"]),
+    ):
+      self.assertEqual(check.problems_with_logo("logos/circle.png", data, GOOD), expected)
+
+  def test_a_logo_belongs_to_a_project(self):
+    for name in ("logos/kraken.png", "logos/circle.jpg", "logos/circle"):
+      self.assertEqual(check.problems_with_logo(name, png(), GOOD), ["has to be logos/ID.png with the ID of a project"])
+
+  def test_a_wrong_logo_fails_the_run(self):
+    for data, code in ((png(), 0), (png(color=6), 1)):
+      with patch.object(check, "read", lambda: GOOD), patch("builtins.print"):
+        with patch.object(check, "read_logos", lambda data=data: {"logos/circle.png": data}):
+          self.assertEqual(check.main([]), code)
 
 
 class TheProof(unittest.TestCase):
@@ -274,7 +309,7 @@ class TheProof(unittest.TestCase):
   def test_a_missing_proof_fails_the_run(self):
     for page, code in ((ACCOUNT + CONTRACT + OTHER, 0), ("Moved", 1)):
       answers = {**self.pages, PAGE: page, "https://stellar.org/xlm": page, ISSUE: page}
-      with patch.object(check, "read", lambda: GOOD), patch("builtins.print"):
+      with patch.object(check, "read", lambda: GOOD), patch.object(check, "read_logos", dict), patch("builtins.print"):
         with patch.object(check, "look_up", lambda name, content, look_up=check.look_up: look_up(name, content, lambda url: answers[url].encode())):
           self.assertEqual(check.main(["sources"]), code)
           self.assertEqual(check.main(["sources", "reports/12.json"]), code)
@@ -310,6 +345,12 @@ class ThePublishedFile(unittest.TestCase):
         ],
       },
     )
+
+  def test_a_project_leads_to_its_logo(self):
+    [project] = build.build(GOOD, {"logos/circle.png": png()})["projects"]
+    self.assertEqual(project["logo"], "https://soroscan-io.github.io/address-labels/logos/circle.png")
+    [project] = build.build(GOOD, {"logos/kraken.png": png()})["projects"]
+    self.assertNotIn("logo", project)
 
   def test_the_kind_of_a_name(self):
     account, contract = {"address": ACCOUNT}, {"address": CONTRACT}
