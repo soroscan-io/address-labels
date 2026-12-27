@@ -1,0 +1,21 @@
+{
+  "name": "KB Trading",
+  "kind": "bridge",
+  "about": "Turns bitcoin into BTCLN, a token on Stellar, and back.",
+  "website": "https://kbtrading.org/",
+  "tokens": ["BTCLN-GDPKQ2TSNJOFSEE7XSUXPWRP27H6GFGLWD7JCHNEYYWQVGFA543EVBVT"],
+  "addresses": [
+    {
+      "address": "GDPKQ2TSNJOFSEE7XSUXPWRP27H6GFGLWD7JCHNEYYWQVGFA543EVBVT",
+      "name": "KB Trading",
+      "tags": ["issuer"],
+      "source": "https://kbtrading.org/.well-known/stellar.toml"
+    },
+    {
+      "address": "CBHIQPUXLFLC5O44ZJVUTCL5LMZFLVGU5DEIGSYKBSAPFMOGTKOQEPFM",
+      "name": "KB Trading BTCLN token",
+      "tags": ["token"],
+      "source": "https://kbtrading.org/.well-known/stellar.toml"
+    }
+  ]
+}
