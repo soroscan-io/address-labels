@@ -1,0 +1,28 @@
+{
+  "name": "TENET",
+  "kind": "stablecoin",
+  "about": "Brings USDT, the dollar token of Tether, to Stellar and other networks as USDT0.",
+  "website": "https://tenet.network/",
+  "docs": "https://docs.tenet.network/",
+  "tokens": ["USDT0-GATISXX6BZ6NC7IKQBY37CJD4SOZL3CYZJWXEDG6JVIY4WBS6KXJHN6Q"],
+  "addresses": [
+    {
+      "address": "CBSJZEIO5C7KC2SF3MKSNXXJSW5G3VTNBX4ATMKUI3B2MR4JKM4R26YF",
+      "name": "TENET USDT0 token",
+      "tags": ["token"],
+      "source": "https://docs.tenet.network/technical-documentation/deployments"
+    },
+    {
+      "address": "CBOWOLFSDM5PZXNFIVDMP5NZ7U2GSIHED6H6R446QOHF266XINKUMMF6",
+      "name": "TENET USDT0 bridge",
+      "tags": ["bridge"],
+      "source": "https://docs.tenet.network/technical-documentation/deployments"
+    },
+    {
+      "address": "GATISXX6BZ6NC7IKQBY37CJD4SOZL3CYZJWXEDG6JVIY4WBS6KXJHN6Q",
+      "name": "TENET",
+      "tags": ["issuer"],
+      "source": "https://docs.tenet.network/technical-documentation/deployments"
+    }
+  ]
+}
