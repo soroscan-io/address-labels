@@ -1,0 +1,69 @@
+{
+  "name": "XLM Domains",
+  "kind": "tool",
+  "about": "People register a short name ending in .xlm that stands for their long address.",
+  "website": "https://xlm.domains/",
+  "docs": "https://xlm.domains/docs",
+  "source_code": "https://github.com/xlmdomains",
+  "tokens": ["XLD-GBE6IZPK5MPLVPMD3NZ2YW5BY4GBB5IDYDXTIERGA3A5S2XANCUCTXLD"],
+  "addresses": [
+    {
+      "address": "CCHHGIOBKTFUS4XFJ3VGPOHT3ZWT3NYMFBPA6RFXFHM62Y6R4SG7CK2U",
+      "name": "XLM Domains registry",
+      "source": "https://raw.githubusercontent.com/xlmdomains/docs/main/mainnet-addresses.json"
+    },
+    {
+      "address": "CB4KWCP7NTJ67PDRYHCYVUWWEF4TW5GZVTX4W52YANZLLJSJUZQX3ANT",
+      "name": "XLM Domains deposit router",
+      "tags": ["router"],
+      "source": "https://raw.githubusercontent.com/xlmdomains/docs/main/mainnet-addresses.json"
+    },
+    {
+      "address": "CCQUMILPJQK3OB2R5MR2QSF7UUSWWJL34LPLMOVYIBSHAEYCIFWGZXW4",
+      "name": "XLM Domains marketplace",
+      "tags": ["market"],
+      "source": "https://raw.githubusercontent.com/xlmdomains/docs/main/mainnet-addresses.json"
+    },
+    {
+      "address": "CDSXSGDXUSMKBQCVOJGJN6ZPUWW5UIDMUG324OMTJ2XJWTRHZOIQNZ6N",
+      "name": "XLM Domains marketplace router",
+      "tags": ["router"],
+      "source": "https://raw.githubusercontent.com/xlmdomains/docs/main/mainnet-addresses.json"
+    },
+    {
+      "address": "CC2RSPG42RRIX6M24NEFI6KIWCTT5NZPXRFYKHV5MBV6CPFMSP3CWTVV",
+      "name": "XLM Domains avatar NFT",
+      "source": "https://raw.githubusercontent.com/xlmdomains/docs/main/mainnet-addresses.json"
+    },
+    {
+      "address": "CBMUXOGMG724UVTP54JGR447IDGA47NSRASBXQIWSEFEYB45YC4BIRIT",
+      "name": "XLM Domains yield vault",
+      "tags": ["vault"],
+      "source": "https://raw.githubusercontent.com/xlmdomains/docs/main/mainnet-addresses.json"
+    },
+    {
+      "address": "CDNDPEI4X6NYKEVAIOH2T3AIVYOWY6LDT7RITBTT3XXTIETTUSATZQ7A",
+      "name": "XLM Domains XLD token",
+      "tags": ["token"],
+      "source": "https://raw.githubusercontent.com/xlmdomains/docs/main/mainnet-addresses.json"
+    },
+    {
+      "address": "CBS44EMLUR32F7AU3J4M6AOCMQYARXB4RI5PLQH56NDWS6S3LCTTCSKN",
+      "name": "XLM Domains swap router",
+      "tags": ["router"],
+      "source": "https://raw.githubusercontent.com/xlmdomains/docs/main/mainnet-addresses.json"
+    },
+    {
+      "address": "CCQHR2UUZJIKGNNMKZZIE4ZUO257WPXUUB6GG3V45FKDXEVMNMDSOLPE",
+      "name": "XLM Domains agent factory",
+      "tags": ["factory"],
+      "source": "https://raw.githubusercontent.com/xlmdomains/docs/main/mainnet-addresses.json"
+    },
+    {
+      "address": "GBE6IZPK5MPLVPMD3NZ2YW5BY4GBB5IDYDXTIERGA3A5S2XANCUCTXLD",
+      "name": "XLM Domains",
+      "tags": ["issuer"],
+      "source": "https://xlm.domains/.well-known/stellar.toml"
+    }
+  ]
+}
