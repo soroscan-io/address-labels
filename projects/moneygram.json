@@ -1,0 +1,37 @@
+{
+  "name": "MoneyGram",
+  "kind": "payments",
+  "about": "People pay in cash at its shops to get dollar tokens, or turn such tokens back into cash.",
+  "website": "https://www.moneygram.com/",
+  "docs": "https://xramps.moneygram.com/ops/developer/chains/stellar",
+  "tokens": ["MGUSD-GAIUGZZZSL47BKH27SUDZESZELFJDPE2UM52RACOSFJ7BIVBGKUEJSUZ"],
+  "addresses": [
+    {
+      "address": "GAIUGZZZSL47BKH27SUDZESZELFJDPE2UM52RACOSFJ7BIVBGKUEJSUZ",
+      "name": "MoneyGram",
+      "tags": ["issuer"],
+      "source": "https://mgusd.moneygram.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "CDK2LDSYUKPEFN3HNE7K7ETUT3VIOBHSOXAK5CTO4A4RKKZQUCAIWCJA",
+      "name": "MoneyGram MGUSD token",
+      "tags": ["token"],
+      "source": "https://mgusd.moneygram.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "GAVEOQE4O53I7OLY43HIUVKLLMALHSCNPVBKXB46FBDVRTDXRBIPHTFP",
+      "name": "MoneyGram validator 1",
+      "source": "https://moneygram.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "GBPBEOYMDXXBP2IG7LDM64YMLVTU3G567HWOKMMDOOCFFDFKAFVRDYM7",
+      "name": "MoneyGram validator 2",
+      "source": "https://moneygram.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "GAW3OEQRVXR3XFVLTUPZMLDQHKUSXECDCJYCR3MEAATC2QJ2ELLPXORD",
+      "name": "MoneyGram validator 3",
+      "source": "https://moneygram.com/.well-known/stellar.toml"
+    }
+  ]
+}
