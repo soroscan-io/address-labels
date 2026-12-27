@@ -1,0 +1,36 @@
+{
+  "name": "Soroban Domains",
+  "kind": "tool",
+  "about": "People register a short name that ends in .xlm and use it in place of their long address.",
+  "website": "https://sorobandomains.org/",
+  "source_code": "https://github.com/Creit-Tech/sorobandomains-sc",
+  "addresses": [
+    {
+      "address": "CC75Z72OCE667WVPQOROIWDAGBOXFNJ4VQONQEURL74EYIDLWA4F7FEN",
+      "name": "Soroban Domains registry",
+      "source": "https://raw.githubusercontent.com/Creit-Tech/sorobandomains-sdk-js/ba51d1f451c0f04bd5a3159857029c2a0745e6e9/src/types.ts"
+    },
+    {
+      "address": "CADCRH6BW3MIZBBE7JOVKROR2GBEG64TJDT5Y3EX3OOIWRDZOOT5XUHD",
+      "name": "Soroban Domains NFT",
+      "tags": ["token"],
+      "source": "https://raw.githubusercontent.com/Creit-Tech/sorobandomains-sdk-js/ba51d1f451c0f04bd5a3159857029c2a0745e6e9/src/types.ts"
+    },
+    {
+      "address": "CDH2T2CBGFPFNVRWFK4XJIRP6VOWSVTSDCRBCJ2TEIO22GADQP6RG3Y6",
+      "name": "Soroban Domains key-value records",
+      "source": "https://raw.githubusercontent.com/Creit-Tech/sorobandomains-sdk-js/ba51d1f451c0f04bd5a3159857029c2a0745e6e9/src/types.ts"
+    },
+    {
+      "address": "CCAU556HKCUXF4LBPUV2KROU5FYGC6227G2LD3SVQ6GR6654IVTO2GBO",
+      "name": "Soroban Domains reverse registrar",
+      "source": "https://raw.githubusercontent.com/Creit-Tech/sorobandomains-sdk-js/ba51d1f451c0f04bd5a3159857029c2a0745e6e9/src/types.ts"
+    },
+    {
+      "address": "CATRNPHYKNXAPNLHEYH55REB6YSAJLGCPA4YM6L3WUKSZOPI77M2UMKI",
+      "name": "Soroban Domains old registry",
+      "tags": ["old"],
+      "source": "https://raw.githubusercontent.com/Creit-Tech/Stellar-Router-SDK/1ef320ca51f6e8f144351c04f53e848cbcdd8b7c/README.md"
+    }
+  ]
+}

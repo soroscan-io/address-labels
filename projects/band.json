@@ -1,0 +1,16 @@
+{
+  "name": "Band",
+  "kind": "oracle",
+  "about": "Brings prices of tokens such as XLM and USDC onto Stellar for other apps to use.",
+  "website": "https://www.bandprotocol.com/",
+  "docs": "https://docs.bandchain.org/",
+  "source_code": "https://github.com/bandprotocol",
+  "addresses": [
+    {
+      "address": "CCQXWMZVM3KRTXTUPTN53YHL272QGKF32L7XEDNZ2S6OSUFK3NFBGG5M",
+      "name": "Band price feeds",
+      "tags": ["oracle"],
+      "source": "https://laozi1.bandchain.org/api/tunnel/v1beta1/tunnels/19"
+    }
+  ]
+}

@@ -1,11 +1,22 @@
 {
   "name": "Creit Tech",
   "kind": "tool",
-  "about": "A software company whose free tools connect Stellar apps with wallets.",
+  "about": "Makes the wallet xBull, a swap service and free tools that connect Stellar apps with wallets.",
   "website": "https://creit.tech/",
   "docs": "https://stellarwalletskit.dev/",
   "source_code": "https://github.com/Creit-Tech",
   "addresses": [
+    {
+      "address": "CCM23MFAJHDWUMF3IM3UPUI4ZUFFKX6OWJNJRUKO2W6MUTQNQWWFH7DC",
+      "name": "Creit Tech Stellar Router v1",
+      "source": "https://raw.githubusercontent.com/Creit-Tech/Stellar-Router-SDK/main/src/types.ts"
+    },
+    {
+      "address": "CCKXBE5GKJOCE7IKL64HLYKW3IJSUPVOLC4CS77GQT5QQHDZLDYV3DFT",
+      "name": "xBull Swap router",
+      "tags": ["router"],
+      "source": "https://raw.githubusercontent.com/Creit-Tech/Stellar-Indexer-SDK/9eb01f03decd350ab19fa560a5cf135f0c1d7e1f/src/protocols/xbull-swap/schemas.ts"
+    },
     {
       "address": "CBZV3HBP672BV7FF3ZILVT4CNPW3N5V2WTJ2LAGOAYW5R7L2D5SLUDFZ",
       "name": "Creit Tech Stellar Router v0",
@@ -13,9 +24,10 @@
       "source": "https://raw.githubusercontent.com/Creit-Tech/Stellar-Router-SDK/main/src/types.ts"
     },
     {
-      "address": "CCM23MFAJHDWUMF3IM3UPUI4ZUFFKX6OWJNJRUKO2W6MUTQNQWWFH7DC",
-      "name": "Creit Tech Stellar Router v1",
-      "source": "https://raw.githubusercontent.com/Creit-Tech/Stellar-Router-SDK/main/src/types.ts"
+      "address": "CB3JAPDEIMA3OOSALUHLYRGM2QTXGVD3EASALPFMVEU2POLLULJBT2XN",
+      "name": "xBull Swap old router",
+      "tags": ["router", "old"],
+      "source": "https://raw.githubusercontent.com/Creit-Tech/Stellar-Router-SDK/1ef320ca51f6e8f144351c04f53e848cbcdd8b7c/README.md"
     }
   ]
 }

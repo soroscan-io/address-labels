@@ -1,0 +1,48 @@
+{
+  "name": "Coopstable",
+  "kind": "stablecoin",
+  "about": "A dollar token whose interest goes to projects that build on Stellar.",
+  "website": "https://coopstable.app/",
+  "source_code": "https://github.com/BreadchainCoop/coopstable-contracts",
+  "tokens": ["CUSD-GB4E4EA26SXUJSFJTMFCVGVNEKWGNQ44MLFRHHXWQHQ54RD7KQTYBNSR"],
+  "addresses": [
+    {
+      "address": "GB4E4EA26SXUJSFJTMFCVGVNEKWGNQ44MLFRHHXWQHQ54RD7KQTYBNSR",
+      "name": "Coopstable",
+      "tags": ["issuer"],
+      "source": "https://coopstable.app/.well-known/stellar.toml"
+    },
+    {
+      "address": "CAIYIGHOUS5CG5MYNW4TPOW635ZLXIBEFFXJ6J4Z5ZBO3UC344VZRP3N",
+      "name": "Coopstable lending yield controller",
+      "source": "https://raw.githubusercontent.com/BreadchainCoop/coopstable-contracts/8d571dd5b6c4cddae87938c2ea48e6b4719608dd/mainnet.contracts.json"
+    },
+    {
+      "address": "CBVNC2YKRNPNZSIXMRVMPUODT2A4ORUSSYLUXXEUEAXO6QZHHZKXRZ74",
+      "name": "Coopstable CUSD manager",
+      "source": "https://raw.githubusercontent.com/BreadchainCoop/coopstable-contracts/8d571dd5b6c4cddae87938c2ea48e6b4719608dd/mainnet.contracts.json"
+    },
+    {
+      "address": "CA2BNJFVCRJWCWLLOMJ3E3A62XMZ43U4K7RC6WVBOFC7RPYOJAH5BJVH",
+      "name": "Coopstable yield distributor",
+      "source": "https://raw.githubusercontent.com/BreadchainCoop/coopstable-contracts/8d571dd5b6c4cddae87938c2ea48e6b4719608dd/mainnet.contracts.json"
+    },
+    {
+      "address": "CAKIIOTQG6F5EVV4D2DUNZV766WCFO3ADUYBIN43UKEBWALXS362MHSG",
+      "name": "Coopstable yield adapter registry",
+      "source": "https://raw.githubusercontent.com/BreadchainCoop/coopstable-contracts/8d571dd5b6c4cddae87938c2ea48e6b4719608dd/mainnet.contracts.json"
+    },
+    {
+      "address": "CCHL7T3ZC22PHEFATHHEA6TUWNCAZBFCQUV3FJNBCZAQMZQMUN424YWN",
+      "name": "Coopstable Blend adapter",
+      "tags": ["strategy"],
+      "source": "https://raw.githubusercontent.com/BreadchainCoop/coopstable-contracts/8d571dd5b6c4cddae87938c2ea48e6b4719608dd/mainnet.contracts.json"
+    },
+    {
+      "address": "CA7JSNCTAGTVXJJX65YIN53XAXK72NZPD5Q62YUQXV7R7V45ELKONCJ5",
+      "name": "Coopstable CUSD token",
+      "tags": ["token"],
+      "source": "https://raw.githubusercontent.com/BreadchainCoop/coopstable-contracts/8d571dd5b6c4cddae87938c2ea48e6b4719608dd/mainnet.contracts.json"
+    }
+  ]
+}

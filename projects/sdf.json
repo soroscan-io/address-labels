@@ -77,6 +77,21 @@
       "name": "SDF Assets and Liquidity Hot",
       "tags": ["treasury"],
       "source": "https://stellar.org/foundation/mandate"
+    },
+    {
+      "address": "GCGB2S2KGYARPVIA37HYZXVRM2YZUEXA6S33ZU5BUDC6THSB62LZSTYH",
+      "name": "SDF validator 1",
+      "source": "https://www.stellar.org/.well-known/stellar.toml"
+    },
+    {
+      "address": "GCM6QMP3DLRPTAZW2UZPCPX2LF3SXWXKPMP3GKFZBDSF3QZGV2G5QSTK",
+      "name": "SDF validator 2",
+      "source": "https://www.stellar.org/.well-known/stellar.toml"
+    },
+    {
+      "address": "GABMKJM6I25XI4K7U6XWMULOUQIQ27BCTMLS6BYYSOWKTBUXVRJSXHYQ",
+      "name": "SDF validator 3",
+      "source": "https://www.stellar.org/.well-known/stellar.toml"
     }
   ]
 }

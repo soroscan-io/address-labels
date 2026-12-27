@@ -1,0 +1,30 @@
+{
+  "name": "Lightsail Network",
+  "kind": "tool",
+  "about": "Makes open source software for Stellar and runs nodes that keep the network going.",
+  "website": "https://lightsail.network/",
+  "source_code": "https://github.com/lightsail-network",
+  "addresses": [
+    {
+      "address": "GCAT2DUDAW7FSNEX4O2TKH3X2UN6RM6LJGBS4FVV6UN62ROBPWYDMYY5",
+      "name": "Lightsail Network validator 1",
+      "source": "https://lightsail.network/.well-known/stellar.toml"
+    },
+    {
+      "address": "GBZSLUW7NHPXCJN7SIDUGDH754VFYDPXZII6S74EGV6I5Y34BHE7E2PJ",
+      "name": "Lightsail Network validator 2",
+      "source": "https://lightsail.network/.well-known/stellar.toml"
+    },
+    {
+      "address": "GA3FLRTZLNMBXCQ2GG4W2CO2WXWGDDROCD3KVD5QYMYB5NXBUYMO2QXT",
+      "name": "Lightsail Network validator 3",
+      "source": "https://lightsail.network/.well-known/stellar.toml"
+    },
+    {
+      "address": "CDRZZ3Y5QBMIQ73FBYW6KDWDNDR2LHBGFHTGSEVH5LT4GG4EG4GFMRHS",
+      "name": "Manatee Wallet deployer",
+      "tags": ["factory"],
+      "source": "https://raw.githubusercontent.com/lightsail-network/manatee-wallet/4659a96ffdc9541e4828edd7fb65b1f5c912d5ab/contracts/deployments/mainnet.json"
+    }
+  ]
+}

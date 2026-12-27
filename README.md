@@ -178,6 +178,10 @@ The name of the file is the number of the issue with the evidence.
 
 The `kind` of a name is `exchange`, `foundation`, `issuer`, `protocol` (a contract) or `service` (another account).
 
+## Thanks
+
+The open data of [Lumen Loop](https://github.com/lumenloop/stellar-ecosystem-db) (CC BY 4.0) helps to find projects that are missing here. What the list says about them comes from the projects themselves.
+
 ## License
 
 [MIT](LICENSE), except for the logos: they belong to the projects and are here only so that people recognize them.

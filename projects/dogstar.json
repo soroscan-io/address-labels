@@ -1,0 +1,52 @@
+{
+  "name": "Dogstar",
+  "kind": "game",
+  "about": "People learn to trade in a game here, and can also swap their tokens.",
+  "website": "https://www.dogstarcoin.com/",
+  "docs": "https://dogstar.gitbook.io/dogstar-coin/",
+  "source_code": "https://github.com/dogstarapps",
+  "tokens": ["XTAR-GAORYJ3KBDGIM7FFSKVUJHJ5NEFWIRDIAGGBJBJS7TY6ECZS53257IG4"],
+  "addresses": [
+    {
+      "address": "GAORYJ3KBDGIM7FFSKVUJHJ5NEFWIRDIAGGBJBJS7TY6ECZS53257IG4",
+      "name": "Dogstar",
+      "tags": ["issuer"],
+      "source": "https://dogstarcoin.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "CCVNCR7AQGYQJQ7XCV62HXU7QV7H3KIZBAZFYUORWWQW7KQY65KDHZ3D",
+      "name": "Dogstar MyLab",
+      "source": "https://app.dogstarcoin.com/mylab/311.js"
+    },
+    {
+      "address": "GAM2YKE5GU574ZNSVKKKFRBXOKYPJGWSZ4R4QMXCCBQNWULAHQ7N3YQ6",
+      "name": "Dogstar Terry Ecosystem",
+      "tags": ["treasury"],
+      "source": "https://dogstar.gitbook.io/dogstar-coin/whitepaper/token-distribution"
+    },
+    {
+      "address": "GDDQYGIIZ2M3QDGSFOQIUHTSBIZG5HV3YLIUFXDUFWC2XIW6VIZB624H",
+      "name": "Dogstar tokens to burn",
+      "tags": ["treasury"],
+      "source": "https://dogstar.gitbook.io/dogstar-coin/whitepaper/token-distribution"
+    },
+    {
+      "address": "GA62A5NYON4S2PASXCRHAAKV4DHE3AW23A25ISCUQSFLM2OLR7T7U4EB",
+      "name": "Dogstar tokens for investors",
+      "tags": ["treasury"],
+      "source": "https://dogstar.gitbook.io/dogstar-coin/whitepaper/token-distribution"
+    },
+    {
+      "address": "GA3JPYYVVO3APM4MWC7UCMHLZAGQKQFEG5Q3RO6ZO5WVUNMTMJQC25ZF",
+      "name": "Dogstar tokens for the team",
+      "tags": ["treasury"],
+      "source": "https://dogstar.gitbook.io/dogstar-coin/whitepaper/token-distribution"
+    },
+    {
+      "address": "CA77IWVGAL5CPMWZWODK7OKM5QLJPXGGBZBIC3J2RRHG4JJCLD5MJ2GV",
+      "name": "Dogstar old MyLab",
+      "tags": ["old"],
+      "source": "https://raw.githubusercontent.com/dogstarapps/dogstar-mylab-contracts/ff67cb5333d0bcfb787ddd5497f7a72d5a600fbd/deployments.publicnet.json"
+    }
+  ]
+}

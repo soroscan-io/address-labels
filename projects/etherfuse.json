@@ -20,6 +20,18 @@
       "name": "Etherfuse",
       "tags": ["issuer"],
       "source": "https://etherfuse.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "CBWUSO5XZICR4FPKAQ4YDIYNZ2T26QMKUHWOSMPMWTXHFP3SJTAXGNCK",
+      "name": "Etherfuse oracle",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/etherfuse/reflector-contract/f9e23620fd565ba3e82fb8e26814c56ddd982e63/mise.toml"
+    },
+    {
+      "address": "CAVRP26CWW6IUEXBRA3Q2T2SHBUVBC2DF43M4E23LEZGW5ZEIB62HALS",
+      "name": "Etherfuse oracle aggregator",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/etherfuse/oracle-aggregator/59f22824bfbf3fd7fa38c345d57517367d18a832/README.md"
     }
   ]
 }
