@@ -133,6 +133,114 @@
       "source": "https://amm-api.aqua.network/pools/CCNXGPE4AQCSNEBZO3XJDKKDI3CRLYMVS6UWBBTVDLALLWMJEXBORQ2A/"
     },
     {
+      "address": "CBBMQBNHB2FYVZYV7VNHOJHUMTFJLR4PUMRVQYNW6RHIKZO2NQMIBUCV",
+      "name": "Aquarius XLM/USDC concentrated pool",
+      "kind": "protocol",
+      "source": "https://amm-api.aqua.network/pools/CBBMQBNHB2FYVZYV7VNHOJHUMTFJLR4PUMRVQYNW6RHIKZO2NQMIBUCV/"
+    },
+    {
+      "address": "CD2O2B6PWKXDVFXMHXHQMF25C4TWOSQAENA7DNFR5G27F5CHJ7AJP5F6",
+      "name": "Aquarius XLM/SolvBTC pool",
+      "kind": "protocol",
+      "source": "https://amm-api.aqua.network/pools/CD2O2B6PWKXDVFXMHXHQMF25C4TWOSQAENA7DNFR5G27F5CHJ7AJP5F6/"
+    },
+    {
+      "address": "CDL5H2BZTIPBPIKJ2NOILZQYZRZE553H3SZX47DDBYEBXSWXIHZLGA2C",
+      "name": "Aquarius XLM/SolvBTC concentrated pool",
+      "kind": "protocol",
+      "source": "https://amm-api.aqua.network/pools/CDL5H2BZTIPBPIKJ2NOILZQYZRZE553H3SZX47DDBYEBXSWXIHZLGA2C/"
+    },
+    {
+      "address": "CCFGZJTHQZGDZP5PK6WMLKHKJ72ACSVMJGCI2NFR7Q6EAVSKWLJB3ZH3",
+      "name": "Aquarius XLM/yXLM pool",
+      "kind": "protocol",
+      "source": "https://amm-api.aqua.network/pools/CCFGZJTHQZGDZP5PK6WMLKHKJ72ACSVMJGCI2NFR7Q6EAVSKWLJB3ZH3/"
+    },
+    {
+      "address": "CADMDTCQHSC2GCYPDCYQ7FBYVOXED3E3WGCYJHHT524ZBALM7VYHFS7F",
+      "name": "Aquarius XLM/yXLM concentrated pool",
+      "kind": "protocol",
+      "source": "https://amm-api.aqua.network/pools/CADMDTCQHSC2GCYPDCYQ7FBYVOXED3E3WGCYJHHT524ZBALM7VYHFS7F/"
+    },
+    {
+      "address": "CDE57N6XTUPBKYYDGQMXX7E7SLNOLFY3JEQB4MULSMR2AKTSAENGX2HC",
+      "name": "Aquarius XLM/AQUA pool",
+      "kind": "protocol",
+      "source": "https://amm-api.aqua.network/pools/CDE57N6XTUPBKYYDGQMXX7E7SLNOLFY3JEQB4MULSMR2AKTSAENGX2HC/"
+    },
+    {
+      "address": "CA4HTZNY2RBZWEQE5GBMNREZMFRPAZSVJ6OGPC7T3VM7NHRJYFAVID2S",
+      "name": "Aquarius XLM/AQUA concentrated pool",
+      "kind": "protocol",
+      "source": "https://amm-api.aqua.network/pools/CA4HTZNY2RBZWEQE5GBMNREZMFRPAZSVJ6OGPC7T3VM7NHRJYFAVID2S/"
+    },
+    {
+      "address": "CBDDA5YNDGQA4RB5WCAZLUA6FCZA2RPCOYXIRKP6TBCQCE5SQDXQJQ2D",
+      "name": "Aquarius XLM/EURC concentrated pool",
+      "kind": "protocol",
+      "source": "https://amm-api.aqua.network/pools/CBDDA5YNDGQA4RB5WCAZLUA6FCZA2RPCOYXIRKP6TBCQCE5SQDXQJQ2D/"
+    },
+    {
+      "address": "CC642QYWXXR2HUZDNJ6KYN5LV5JFPFPT4Q6YNKLZLYEFWZZZ5SJYLA5G",
+      "name": "Aquarius XLM/SHX concentrated pool",
+      "kind": "protocol",
+      "source": "https://amm-api.aqua.network/pools/CC642QYWXXR2HUZDNJ6KYN5LV5JFPFPT4Q6YNKLZLYEFWZZZ5SJYLA5G/"
+    },
+    {
+      "address": "CA6GAFOJCW4MGQQBUCQUSA3CLIH25G4SNKB2JHYKZCVWZTNW5VXMSC4O",
+      "name": "Aquarius AQUA/USDC pool",
+      "kind": "protocol",
+      "source": "https://amm-api.aqua.network/pools/CA6GAFOJCW4MGQQBUCQUSA3CLIH25G4SNKB2JHYKZCVWZTNW5VXMSC4O/"
+    },
+    {
+      "address": "CCZC4HGM2BW7TIIS4KBDQEZX67DFZLOL6TZXGUGD6SJZS6IJ5JUAEZZR",
+      "name": "Aquarius ETH/USDC pool",
+      "kind": "protocol",
+      "source": "https://amm-api.aqua.network/pools/CCZC4HGM2BW7TIIS4KBDQEZX67DFZLOL6TZXGUGD6SJZS6IJ5JUAEZZR/"
+    },
+    {
+      "address": "CDOGKTAHIINHYDL3BUYDVKIQDDJI35IBMLOUHC3AZC6FNJFT5ZC7BYDJ",
+      "name": "Aquarius BTC/ETH pool",
+      "kind": "protocol",
+      "source": "https://amm-api.aqua.network/pools/CDOGKTAHIINHYDL3BUYDVKIQDDJI35IBMLOUHC3AZC6FNJFT5ZC7BYDJ/"
+    },
+    {
+      "address": "CAC56QNJ2CX456TPC5S4MSOU3DBULG4TGN7AZ2SAYGBLD3GICFMZBIT2",
+      "name": "Aquarius USDGLO/USDC pool",
+      "kind": "protocol",
+      "source": "https://amm-api.aqua.network/pools/CAC56QNJ2CX456TPC5S4MSOU3DBULG4TGN7AZ2SAYGBLD3GICFMZBIT2/"
+    },
+    {
+      "address": "CB7FKGSTHP75ORTIZGGMVUTQLEMVTSEOI4QORQPCABJSGTAATDFCE2YV",
+      "name": "Aquarius XRF/USDC pool",
+      "kind": "protocol",
+      "source": "https://amm-api.aqua.network/pools/CB7FKGSTHP75ORTIZGGMVUTQLEMVTSEOI4QORQPCABJSGTAATDFCE2YV/"
+    },
+    {
+      "address": "CCF3BZBCEMCOXJITDPF73QAUFYMXD5DSGWIUFZW4U7Q3DLKD3K3CLZ7N",
+      "name": "Aquarius ICE locker",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/AquariusDeFi/aquarius-sdk/main/python/aquarius/networks.py"
+    },
+    {
+      "address": "CCRSZNKO4F3H45B6NPZE2ILXTUP3UAM7PSCNAKLAJO63OYGE2U557UCU",
+      "name": "Aquarius Upvote ICE",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/AquariusDeFi/aquarius-sdk/main/python/aquarius/networks.py"
+    },
+    {
+      "address": "CDSOORDHX7T4O7MN2OYUFH2ISZC2QJF7WM3KPG7VYVXUD4A5V2STV6ST",
+      "name": "Aquarius Govern ICE",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/AquariusDeFi/aquarius-sdk/main/python/aquarius/networks.py"
+    },
+    {
+      "address": "CAUIKL3IYGMERDRUN6YSCLWVAKIFG5Q4YJHUKM4S4NJZQIA3BAS6OJPK",
+      "name": "AQUA token",
+      "kind": "protocol",
+      "source": "https://amm-api.aqua.network/pools/CDE57N6XTUPBKYYDGQMXX7E7SLNOLFY3JEQB4MULSMR2AKTSAENGX2HC/"
+    },
+    {
       "address": "GDJEHTBE6ZHUXSWFI642DCGLUOECLHPF3KSXHPXTSTJ7E3JF6MQ5EZYY",
       "name": "Blend",
       "kind": "issuer",
@@ -181,6 +289,24 @@
       "source": "https://docs.blend.capital/mainnet-deployments"
     },
     {
+      "address": "CAJJZSGMMM3PD7N33TAPHGBUGTB43OC73HVIK2L2G6BNGGGYOSSYBXBD",
+      "name": "Blend v2 Fixed pool",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/blend-capital/blend-utils/main/mainnet.contracts.json"
+    },
+    {
+      "address": "CCCCIQSDILITHMM7PBSLVDT5MISSY7R26MNZXCX4H7J5JQ5FPIYOGYFS",
+      "name": "Blend v2 YieldBlox pool",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/blend-capital/blend-utils/main/mainnet.contracts.json"
+    },
+    {
+      "address": "CDMAVJPFXPADND3YRL4BSM3AKZWCTFMX27GLLXCML3PD62HEQS5FPVAI",
+      "name": "Blend v2 Etherfuse pool",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/blend-capital/blend-ui/main/src/utils/version.ts"
+    },
+    {
       "address": "CAG5LRYQ5JVEUI5TEID72EYOVX44TTUJT5BQR2J6J77FH65PCCFAJDDH",
       "name": "Soroswap router",
       "kind": "protocol",
@@ -193,10 +319,46 @@
       "source": "https://raw.githubusercontent.com/soroswap/core/main/public/mainnet.contracts.json"
     },
     {
+      "address": "CARVQXFP4JF5ELLXUMQ6DALR346YVGBMQOHB4ENA7SSVXAYABXLBDDC4",
+      "name": "Soroswap Aggregator v3",
+      "kind": "protocol",
+      "source": "https://docs.soroswap.finance/aggregator/technical-reference/contracts/aggregator-v3"
+    },
+    {
       "address": "CDKFHFJIET3A73A2YN4KV7NSV32S6YGQMUFH3DNJXLBWL4SKEGVRNFKI",
       "name": "DeFindex factory",
       "kind": "protocol",
       "source": "https://raw.githubusercontent.com/paltalabs/defindex/main/public/mainnet.contracts.json"
+    },
+    {
+      "address": "CB2THYH3SMWJQJUIDTZ6IJU5GJHIIBVBI4SI5NCNBG6BPQJL6UJSWGKE",
+      "name": "DeFindex Meru Earn USDC vault",
+      "kind": "protocol",
+      "source": "https://api.defindex.io/vault/discover?network=mainnet"
+    },
+    {
+      "address": "CCA2ZJP5BVRXYTQH4FAGHCAUMRYCXVC4CRYC2NXHWMR7TIVX36U7F5HR",
+      "name": "DeFindex Meru vault",
+      "kind": "protocol",
+      "source": "https://api.defindex.io/vault/discover?network=mainnet"
+    },
+    {
+      "address": "CBUJZL5QAD5TOPD7JMCBQ3RHR6RZWY34A4QF7UHILTDH2JF2Z3VJGY2Y",
+      "name": "DeFindex Hana USDC vault",
+      "kind": "protocol",
+      "source": "https://api.defindex.io/vault/discover?network=mainnet"
+    },
+    {
+      "address": "CBNKCU3HGFKHFOF7JTGXQCNKE3G3DXS5RDBQUKQMIIECYKXPIOUGB2S3",
+      "name": "DeFindex Beans USDC vault",
+      "kind": "protocol",
+      "source": "https://api.defindex.io/vault/discover?network=mainnet"
+    },
+    {
+      "address": "CC767WIU5QGJMXYHDDYJAJEF2YWPHOXOZDWD3UUAZVS4KQPRXCKPT2YZ",
+      "name": "DeFindex Seev vault",
+      "kind": "protocol",
+      "source": "https://api.defindex.io/vault/discover?network=mainnet"
     },
     {
       "address": "CDL74RF5BLYR2YBLCCI7F5FB6TPSCLKEJUBSD2RSVWZ4YHF3VMFAIGWA",
@@ -233,6 +395,270 @@
       "name": "Circle CCTP forwarder",
       "kind": "protocol",
       "source": "https://developers.circle.com/cctp/references/stellar-contracts"
+    },
+    {
+      "address": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+      "name": "XLM token",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/stellar/stellar-mpp-sdk/main/README.md"
+    },
+    {
+      "address": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+      "name": "USDC token",
+      "kind": "protocol",
+      "source": "https://developers.stellar.org/docs/tokens/cross-chain-transfers"
+    },
+    {
+      "address": "CAFJZQWSED6YAWZU3GWRTOCNPPCGBN32L7QV43XX5LZLFTK6JLN34DLN",
+      "name": "Reflector CEX & DEX oracle",
+      "kind": "protocol",
+      "source": "https://orchestrator.reflector.network/config"
+    },
+    {
+      "address": "CALI2BYU2JE6WVRUFYTS6MSBNEHGJ35P4AVCZYF3B6QOE3QKOB2PLE6M",
+      "name": "Reflector mainnet assets oracle",
+      "kind": "protocol",
+      "source": "https://orchestrator.reflector.network/config"
+    },
+    {
+      "address": "CBKGPWGKSKZF52CFHMTRR23TBWTPMRDIYZ4O2P5VS65BMHYH4DXMCJZC",
+      "name": "Reflector foreign exchange oracle",
+      "kind": "protocol",
+      "source": "https://orchestrator.reflector.network/config"
+    },
+    {
+      "address": "CCRVIC2R4W5XZTVBPQR4UNGZAFSVIFDLD64B6RPX2262F36P4ISEE2F7",
+      "name": "Reflector Beam mainnet assets oracle",
+      "kind": "protocol",
+      "source": "https://orchestrator.reflector.network/config"
+    },
+    {
+      "address": "CDW44DSP5EQBFC2IC5ZIRFC5WIZDMKL34IUFI6FZ6TIE446C6YAT5YTS",
+      "name": "LayerZero price feed",
+      "kind": "protocol",
+      "source": "https://metadata.layerzero-api.com/v1/metadata/deployments"
+    },
+    {
+      "address": "CDMIM23WOUL5CZBKX3GOA3V5R5AMVIMTCP52KCDQORWELAPLJ27WZCHL",
+      "name": "SushiSwap V3 router",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/sushi-labs/sushiswap/master/apps/web/src/app/%28networks%29/%28non-evm%29/stellar/_common/lib/soroban/contracts/index.ts"
+    },
+    {
+      "address": "CCR2CH4GQVCZHG7CHFVMNANCK45CU5DVKXZIIITDZQAU3CEJZ7RQH2MQ",
+      "name": "SushiSwap V3 XLM/USDC pool",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/sushi-labs/sushiswap/master/packages/stellar/contract-bindings/pool/README.md"
+    },
+    {
+      "address": "CCLZRD4E72T7JCZCN3P7KNPYNXFYKQCL64ECLX7WP5GNVYPYJGU2IO2G",
+      "name": "Phoenix multihop",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/Phoenix-Protocol-Group/phoenix-contracts/main/scripts/upgrade_mainnet.sh"
+    },
+    {
+      "address": "CBCZGGNOEUZG4CAAE7TGTQQHETZMKUT4OIPFHHPKEUX46U4KXBBZ3GLH",
+      "name": "Phoenix XLM/PHO pool",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/Phoenix-Protocol-Group/phoenix-contracts/main/scripts/upgrade_mainnet.sh"
+    },
+    {
+      "address": "CD6VSKXB4HY2DWU7EP2PUIYTBJBJ36LDJXEZN4NSXFYF5YP37DDFX6NF",
+      "name": "Axelar gateway",
+      "kind": "protocol",
+      "source": "https://docs.axelar.dev/gmp/integrations/stellar/intro"
+    },
+    {
+      "address": "CBDBMIOFHGWUFRYH3D3STI2DHBOWGDDBCRKQEUB4RGQEBVG74SEED6C6",
+      "name": "Axelar Interchain Token Service",
+      "kind": "protocol",
+      "source": "https://docs.axelar.dev/its/integrations/stellar/intro"
+    },
+    {
+      "address": "CCO23C66LAPU5YO66VNXB75T7SDVZ5UZ2GHAU3M7T2YGRKHJI3B2LZPQ",
+      "name": "Axelar operators",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/axelarnetwork/axelar-contract-deployments/main/axelar-chains-config/info/mainnet.json"
+    },
+    {
+      "address": "CBGV2QFQBBGEQRUKUMCPO3SZOHDDYO6SCP5CH6TW7EALKVHCXTMWDDOF",
+      "name": "Spiko EUTBL token",
+      "kind": "protocol",
+      "source": "https://docs.spiko.io/documentation/tokenization/addresses/"
+    },
+    {
+      "address": "CBOOCGZSVRSZFRE4U2NWR2B4RXYVJWRCBTGOUD2JPI2TDJPWMTJX7FZP",
+      "name": "Spiko eurSAFO token",
+      "kind": "protocol",
+      "source": "https://docs.spiko.io/documentation/tokenization/addresses/"
+    },
+    {
+      "address": "CDT3KU6TQZNOHKNOHNAFFDQZDURVC3MSTL4ML7TUTZGNOPBZCLABP4FR",
+      "name": "Spiko UKTBL token",
+      "kind": "protocol",
+      "source": "https://docs.spiko.io/documentation/tokenization/addresses/"
+    },
+    {
+      "address": "CARUUX2FZNPH6DGJOEUFSIUQWYHNL5AVDV7PMVSHWL7OBYIBFC76F4TO",
+      "name": "Spiko USTBL token",
+      "kind": "protocol",
+      "source": "https://docs.spiko.io/documentation/tokenization/addresses/"
+    },
+    {
+      "address": "CBGHLRSX5D5YMBPNK4ZGMUTJUHFIT7YGXGJURM5LFNZ7B6WNSXLGS26M",
+      "name": "Spiko permission manager",
+      "kind": "protocol",
+      "source": "https://docs.spiko.io/documentation/tokenization/addresses/"
+    },
+    {
+      "address": "CAVZK26ERVGKGXLQGEOKPAQGIZS2YKN4BSXOYDMUY365EV66ZNSFEDBS",
+      "name": "Spiko redemption manager",
+      "kind": "protocol",
+      "source": "https://docs.spiko.io/documentation/tokenization/addresses/"
+    },
+    {
+      "address": "CCLWL5NYSV2WJQ3VBU44AMDHEVKEPA45N2QP2LL62O3JVKPGWWAQUVAG",
+      "name": "HOT Bridge",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/hot-dao/omni-sdk/main/src/bridge-stellar/index.ts"
+    },
+    {
+      "address": "CCGF33A4CO6D3BXFEKPXVCFCZBK76I3AQOZK6KIKRPAWAZR3632WHCJ3",
+      "name": "SODAX asset manager",
+      "kind": "protocol",
+      "source": "https://docs.sodax.com/developers/deployments/mainnet"
+    },
+    {
+      "address": "CDEXKHTLZ24O7OIKNCUMA6I4KFINHOQQAHZ3RNYUH3THVKAFDLOGAXIS",
+      "name": "AXIS orderbook",
+      "kind": "protocol",
+      "source": "https://axis.markets/docs/developers/networks/"
+    },
+    {
+      "address": "CAUCMIN5KSXEVZ7NMXR3LZATGD5EFIEUI5XWTFLYRO2R5OTXI22WE5JX",
+      "name": "XOXNO lending controller",
+      "kind": "protocol",
+      "source": "https://xoxno.com/docs/stellar-lending/dev/addresses"
+    },
+    {
+      "address": "CDA3XS2HETVCW5GSRN3FH4X3YJ45IA6DNVSZTEOYDFGOCXQK4ZJG22JM",
+      "name": "XOXNO oracle adapter",
+      "kind": "protocol",
+      "source": "https://xoxno.com/docs/stellar-lending/dev/addresses"
+    },
+    {
+      "address": "CCFAGINF6GMNNPIHXDIUM6KOSDMTKIU5J67O5Y75MGOJAYVOVHYUP5ZB",
+      "name": "Zenex XLM-USD market",
+      "kind": "protocol",
+      "source": "https://docs.zenex.trade/deployments"
+    },
+    {
+      "address": "CAHCUKBPTW5DR5RNXOHCTJD5U76A6EEZXYZAQFRQEEQRXQ3CRUZ6Z3MO",
+      "name": "BLNT backstop",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/BLNT-Protocol/blnt-contracts-v3/main/README.md"
+    },
+    {
+      "address": "CAUTPSQDAJEUV5XEU3EXFVYRGDJLEJGVTFJCFZCSPTDCREAMZ573VF4D",
+      "name": "BLNT YieldBlent pool",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/BLNT-Protocol/blnt-contracts-v3/main/README.md"
+    },
+    {
+      "address": "CCVUFGXKFVPAHWMMDDL6HXKUN2B2G73Z27VRM3WXZBBSQEUTNLI6YPEX",
+      "name": "Peridot controller",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/main/peridot-contracts/addresses.md"
+    },
+    {
+      "address": "CALFCZ4TY2CLHDHNJWCZX6JKYGUPV7P3GNQ3UVABXNE5JCV2E774APUM",
+      "name": "Upshift Sentora USDC vault",
+      "kind": "protocol",
+      "source": "https://docs.upshift.finance/contracts/addresses"
+    },
+    {
+      "address": "CBI7UCH5KGSVQRO5H4SUCZUTZABCITZLRHQQZTWL2TK4RZ72TAR6IHRV",
+      "name": "Centrifuge deJTRSY token",
+      "kind": "protocol",
+      "source": "https://docs.centrifuge.io/llms-full.txt"
+    },
+    {
+      "address": "CBZV3HBP672BV7FF3ZILVT4CNPW3N5V2WTJ2LAGOAYW5R7L2D5SLUDFZ",
+      "name": "Creit Tech Stellar Router v0",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/Creit-Tech/Stellar-Router-SDK/main/src/types.ts"
+    },
+    {
+      "address": "CCM23MFAJHDWUMF3IM3UPUI4ZUFFKX6OWJNJRUKO2W6MUTQNQWWFH7DC",
+      "name": "Creit Tech Stellar Router v1",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/Creit-Tech/Stellar-Router-SDK/main/src/types.ts"
+    },
+    {
+      "address": "CA2CFAV4US5TF3MMO6OE3BFTVYNV4G7PIQDCU43CENAGTY36MEQEPHTI",
+      "name": "win-trader oracle router",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/win-trader/contracts/main/deployments/mainnet.json"
+    },
+    {
+      "address": "CCCM35AHYSTDGGDBHJTOOZD7Y4KDJJNVKEGPQXPJMFKLAXMTVQENCCVF",
+      "name": "win-trader config manager",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/win-trader/contracts/main/deployments/mainnet.json"
+    },
+    {
+      "address": "CDDAYXNY6MMA47Q54VSHG2WV445ZUOJ354NOLSFRC7ZUDTD6OTS4A7PE",
+      "name": "Kalien score contract",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/kalepail/kalien/main/cli/README.md"
+    },
+    {
+      "address": "CB5OTV4GV24T5USEZHFVYGC3F4A4MPUQ3LN56E76UK2IT7MJ6QXW4TFS",
+      "name": "FxDAO oracle",
+      "kind": "protocol",
+      "source": "https://fxdao.io/docs/addresses/"
+    },
+    {
+      "address": "CDXSG7JNJXZGZURVXDXYM7L2F52JCI7PA6FEQ3LJTLSRBV65MXYPNJML",
+      "name": "Bizantine Labs curator proxy",
+      "kind": "protocol",
+      "source": "https://docs.bizantinelabs.xyz/vaults/tbizusdc-core/overview"
+    },
+    {
+      "address": "CABEXGWJKJIGOLZVEUIY5PCDFQJMAHGQHK3E3B37PJDVGCPED6NYQVZK",
+      "name": "Spield USTRY Series 2",
+      "kind": "protocol",
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CDJRQ3V27HTSNTRJYRUKAPO5HDYLKCQVHBGQYJ5MOSXSZBYE2ZDHUX4D",
+      "name": "Spield USTRY Series 1",
+      "kind": "protocol",
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CBJJQ3SLH2EOZ5EEZYVWBRLA5SBE7XSILIFYKP5PS3ENBOHSIJESZDYY",
+      "name": "Nido account factory",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/nidohq/nido/main/packages/passkey-sdk/src/perch/factory.mainnet.json"
+    },
+    {
+      "address": "CD2AZ7QNAV77GANJMOO2PGNZORFOZZ7BUKBAXOXDGBO6TJTOI2K5ZLE4",
+      "name": "Agama USD vault",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/agamafinance/agama-stellar-vaults/main/docs/MAINNET.md"
+    },
+    {
+      "address": "CBDJUOSMMHXS3XK4SXNGVHF6V3FKITLAHWWDRVXKQM4ALFBYYK4HP2EG",
+      "name": "Agama allocation engine",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/agamafinance/agama-stellar-vaults/main/docs/MAINNET.md"
+    },
+    {
+      "address": "CBZEYENET5OUY2UV4EYGFNDTKUG2BPAWC25EYKDGYOSAIZE4O7GNC2M7",
+      "name": "Agama oracle",
+      "kind": "protocol",
+      "source": "https://raw.githubusercontent.com/agamafinance/agama-stellar-vaults/main/docs/MAINNET.md"
     },
     {
       "address": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
