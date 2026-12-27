@@ -1,0 +1,16 @@
+{
+  "name": "Pyth",
+  "kind": "oracle",
+  "about": "Apps get live prices of currencies, stocks, metals and tokens here.",
+  "website": "https://www.pyth.network/",
+  "docs": "https://docs.pyth.network/",
+  "source_code": "https://github.com/pyth-network",
+  "addresses": [
+    {
+      "address": "CACZ3GBAKUPIAFRILUFO27J5RUH5GJ2VSJ46LP6GJYSKGDRTQ5MS3HCH",
+      "name": "Pyth Pro price verifier",
+      "tags": ["oracle"],
+      "source": "https://docs.pyth.network/pro/contract-addresses"
+    }
+  ]
+}
