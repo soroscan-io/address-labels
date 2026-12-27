@@ -1,0 +1,22 @@
+{
+  "name": "Solv",
+  "kind": "bridge",
+  "about": "Turns bitcoin into SolvBTC, a token that can be used on many networks.",
+  "website": "https://solv.finance/",
+  "docs": "https://docs.solv.finance/",
+  "source_code": "https://github.com/solv-finance",
+  "addresses": [
+    {
+      "address": "CBIJBDNZNF4X35BJ4FFZWCDBSCKOP5NB4PLG4SNENRMLAPYG4P5FM6VN",
+      "name": "SolvBTC token",
+      "tags": ["token"],
+      "source": "https://solv.finance/.well-known/stellar.toml"
+    },
+    {
+      "address": "CAUP7NFABXE5TJRL3FKTPMWRLC7IAXYDCTHQRFSCLR5TMGKHOOQO772J",
+      "name": "xSolvBTC token",
+      "tags": ["token"],
+      "source": "https://solv.finance/.well-known/stellar.toml"
+    }
+  ]
+}
