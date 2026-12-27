@@ -17,7 +17,7 @@ TOKEN = f"USDC-{ACCOUNT}"
 COPY = "circle-bonus.example"
 TOML = "https://circle.com/.well-known/stellar.toml"
 PAGE = "https://circle.com/contracts"
-ISSUE = "https://github.com/soroscan-io/address-labels/issues/12"
+ISSUE = "https://github.com/soroscan-io/directory/issues/12"
 GOOD = {
   "projects/circle.json": {
     "name": "Circle",
@@ -522,16 +522,16 @@ class ThePublishedFile(unittest.TestCase):
 
   def test_a_project_leads_to_its_logo(self):
     [project] = build.build(GOOD, {"logos/circle.png": png()})["projects"]
-    self.assertEqual(project["logo"], "https://soroscan-io.github.io/address-labels/logos/circle.png")
+    self.assertEqual(project["logo"], "https://soroscan-io.github.io/directory/logos/circle.png")
     [project] = build.build(GOOD, {"logos/kraken.png": png()})["projects"]
     self.assertNotIn("logo", project)
     self.assertNotIn("token_logos", project)
 
   def test_a_token_leads_to_its_own_logo(self):
     [project] = build.build(GOOD, {"logos/circle.png": png(), f"logos/{TOKEN}.png": png()})["projects"]
-    self.assertEqual(project["logo"], "https://soroscan-io.github.io/address-labels/logos/circle.png")
+    self.assertEqual(project["logo"], "https://soroscan-io.github.io/directory/logos/circle.png")
     self.assertEqual(
-      project["token_logos"], {TOKEN: f"https://soroscan-io.github.io/address-labels/logos/{TOKEN}.png"}
+      project["token_logos"], {TOKEN: f"https://soroscan-io.github.io/directory/logos/{TOKEN}.png"}
     )
 
   def test_the_kind_of_a_name(self):

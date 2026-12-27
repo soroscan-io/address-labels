@@ -20,7 +20,7 @@ from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).parents[1]
-REPO = "https://github.com/soroscan-io/address-labels"
+REPO = "https://github.com/soroscan-io/directory"
 HORIZON = "https://horizon.stellar.org"
 NETWORK_ID = hashlib.sha256(b"Public Global Stellar Network ; September 2015").digest()
 
@@ -312,7 +312,7 @@ def issue_of(name):
 
 @cache
 def fetch(url):
-  request = Request(url, headers={"User-Agent": "Mozilla/5.0 (soroscan-io/address-labels)"})
+  request = Request(url, headers={"User-Agent": "Mozilla/5.0 (soroscan-io/directory)"})
   with urlopen(request, timeout=20) as response:
     return response.read(5_000_000)
 
