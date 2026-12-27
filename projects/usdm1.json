@@ -1,0 +1,36 @@
+{
+  "name": "USDM1",
+  "kind": "rwa",
+  "about": "A dollar bond of the Marshall Islands, backed by US government debt, that people hold as a token.",
+  "website": "https://usdm1.com/",
+  "docs": "https://docs.usdm1.com/",
+  "tokens": [
+    "USDM1-GDM5QWWXCMDTQMZAKMYTCI52LA7FWBHAZMU5NJLMIFHDJISJRP2ZWPKC",
+    "USDM0-GDM5QWWXCMDTQMZAKMYTCI52LA7FWBHAZMU5NJLMIFHDJISJRP2ZWPKC"
+  ],
+  "addresses": [
+    {
+      "address": "GDM5QWWXCMDTQMZAKMYTCI52LA7FWBHAZMU5NJLMIFHDJISJRP2ZWPKC",
+      "name": "USDM1",
+      "tags": ["issuer"],
+      "source": "https://usdm1.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "CAYDBAJBA6G2HOZF5IH4MVIXG27FABWYV3UDO5Q2CPOCFUKLXSQAL66S",
+      "name": "USDM1 broker",
+      "source": "https://docs.usdm1.com/technical-specifications/smart-contracts"
+    },
+    {
+      "address": "CAC743NYRBMS76L2DCPAXZTOEF6EJPKPVEC5OX2SXY7HOWNXISSLUE2C",
+      "name": "USDM1 token",
+      "tags": ["token"],
+      "source": "https://docs.usdm1.com/technical-specifications/smart-contracts"
+    },
+    {
+      "address": "CDCH3BWALDMCFHYFUB6ILXFAJNQIM3HBH2YBS3QEXMKPMNDYJWODGCHK",
+      "name": "USDM0 token",
+      "tags": ["token"],
+      "source": "https://docs.usdm1.com/technical-specifications/smart-contracts"
+    }
+  ]
+}

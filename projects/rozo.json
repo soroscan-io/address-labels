@@ -1,0 +1,21 @@
+{
+  "name": "Rozo",
+  "kind": "payments",
+  "about": "People pay with digital dollars on one network, and the receiver gets them on another.",
+  "website": "https://rozo.ai/",
+  "docs": "https://docs.rozo.ai/",
+  "source_code": "https://github.com/RozoAI",
+  "addresses": [
+    {
+      "address": "CAQPKW5AUPEA4C7OERZRUCBWT5RZDSETO4PR5REVRC5MT4CF3PBSKXQC",
+      "name": "Rozo payments",
+      "source": "https://docs.rozo.ai/integration/api-doc/bridge-api/stellar-contract-payments"
+    },
+    {
+      "address": "CAC5SKP5FJT2ZZ7YLV4UCOM6Z5SQCCVPZWHLLLVQNQG2RWWOOSP3IYRL",
+      "name": "Rozo old payments",
+      "tags": ["old"],
+      "source": "https://raw.githubusercontent.com/RozoAI/rozo-intents-contracts/28496c064e94de79f021b68005f2caa31d5546ee/README.md"
+    }
+  ]
+}

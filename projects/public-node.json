@@ -1,0 +1,36 @@
+{
+  "name": "Public Node",
+  "kind": "foundation",
+  "about": "A nonprofit that runs nodes which keep Stellar going, paid for by its members.",
+  "website": "https://publicnode.org/",
+  "tokens": ["NODE-GA7G44QLBUFKR36BWZN3ZC2IOFE4YAVU7DUOTFUKDDVMHG6VFA4SX4AJ"],
+  "addresses": [
+    {
+      "address": "GCVJ4Z6TI6Z2SOGENSPXDQ2U4RKH3CNQKYUHNSSPYFPNWTLGS6EBH7I2",
+      "name": "Public Node validator (Bootes)",
+      "source": "https://publicnode.org/.well-known/stellar.toml"
+    },
+    {
+      "address": "GBLJNN3AVZZPG2FYAYTYQKECNWTQYYUUY2KVFN2OUKZKBULXIXBZ4FCT",
+      "name": "Public Node validator (Hercules)",
+      "source": "https://publicnode.org/.well-known/stellar.toml"
+    },
+    {
+      "address": "GCIXVKNFPKWVMKJKVK2V4NK7D4TC6W3BUMXSIJ365QUAXWBRPPJXIR2Z",
+      "name": "Public Node validator (Lyra)",
+      "source": "https://publicnode.org/.well-known/stellar.toml"
+    },
+    {
+      "address": "GA7G44QLBUFKR36BWZN3ZC2IOFE4YAVU7DUOTFUKDDVMHG6VFA4SX4AJ",
+      "name": "Public Node",
+      "tags": ["issuer"],
+      "source": "https://publicnode.org/.well-known/stellar.toml"
+    },
+    {
+      "address": "GAVF6ZB7Z7FKCWM5HEY2OV4ENPK3OSSHMFTVR4HHSBFHKW36U3FUH2CB",
+      "name": "Public Node donations",
+      "tags": ["treasury"],
+      "source": "https://publicnode.org/"
+    }
+  ]
+}

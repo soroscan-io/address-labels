@@ -1,0 +1,16 @@
+{
+  "name": "LI.FI",
+  "kind": "bridge",
+  "about": "Wallets and apps use it to swap tokens and move them between Stellar and other networks.",
+  "website": "https://li.fi/",
+  "docs": "https://docs.li.fi/",
+  "source_code": "https://github.com/lifinance",
+  "addresses": [
+    {
+      "address": "CDCNXZHYWRDHNAQEY5EX3WCF7BCWVJBS64ZBVUGRTQBFTHUKG6NAXFTR",
+      "name": "LI.FI router",
+      "tags": ["router", "bridge"],
+      "source": "https://docs.li.fi/introduction/lifi-architecture/smart-contract-addresses"
+    }
+  ]
+}

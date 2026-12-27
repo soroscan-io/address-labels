@@ -1,0 +1,22 @@
+{
+  "name": "Tansu",
+  "kind": "tool",
+  "about": "Open source projects register here, vote on decisions and record their versions.",
+  "website": "https://tansu.dev/",
+  "docs": "https://tansu.dev/docs/intro",
+  "source_code": "https://github.com/Consulting-Manao/tansu",
+  "addresses": [
+    {
+      "address": "CDXINK2T3P46M4LWK35FVIXXHJ2XHAS4FOVCGVPJ63YV5OVTM24IY5BI",
+      "name": "Tansu",
+      "tags": ["governance"],
+      "source": "https://tansu.dev/docs/developers/dapps_and_contracts"
+    },
+    {
+      "address": "CBNKIZKOOECHN5MZI4MXIAFMQZADAP5VZU6YUX4TSKVYXUPFAE23ATVU",
+      "name": "Tansu executor",
+      "tags": ["governance"],
+      "source": "https://raw.githubusercontent.com/Consulting-Manao/tansu/14d1f66e0a25357c37a64733cf8e39774ea66c40/deployments/tansu-executor-mainnet"
+    }
+  ]
+}

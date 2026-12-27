@@ -1,0 +1,35 @@
+{
+  "name": "Cyberbrawl",
+  "kind": "game",
+  "about": "A card battle game in which players own their cards and coins and can trade them.",
+  "website": "https://cyberbrawl.io/",
+  "source_code": "https://github.com/litemint/cyberbrawl-contracts",
+  "tokens": [
+    "CREDIT-GBAKUWF2HTJ325PH6VATZQ3UNTK2AGTATR43U52WQCYJ25JNSCF5OFUN",
+    "ION-GBAKUWF2HTJ325PH6VATZQ3UNTK2AGTATR43U52WQCYJ25JNSCF5OFUN",
+    "SHARD-GBAKUWF2HTJ325PH6VATZQ3UNTK2AGTATR43U52WQCYJ25JNSCF5OFUN"
+  ],
+  "addresses": [
+    {
+      "address": "GBAKUWF2HTJ325PH6VATZQ3UNTK2AGTATR43U52WQCYJ25JNSCF5OFUN",
+      "name": "Cyberbrawl",
+      "tags": ["issuer"],
+      "source": "https://cyberbrawl.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "CDJZCLXBQ6QRRQIPOV73HXOL5HWZBDUWHRESMD23PORSFAGZD3ELZQMH",
+      "name": "Cyberbrawl Forge",
+      "source": "https://raw.githubusercontent.com/litemint/cyberbrawl-contracts/7f19969a3893a36aebdb0e9073854af828385048/README.md"
+    },
+    {
+      "address": "CDQNFEV6NNDEF2PEDI3MBBKZ4G6XBXNZTRB55KUZUDYLA42PI4ZK2XJS",
+      "name": "Cyberbrawl Beam",
+      "source": "https://raw.githubusercontent.com/litemint/cyberbrawl-contracts/7f19969a3893a36aebdb0e9073854af828385048/README.md"
+    },
+    {
+      "address": "CCAAPCGWDKS3STD37OPEN42BG7EV2E7KPWMCZZIZDIJ4CO2TP3H22H2H",
+      "name": "Cyberbrawl Codex",
+      "source": "https://raw.githubusercontent.com/litemint/cyberbrawl-contracts/7f19969a3893a36aebdb0e9073854af828385048/README.md"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Stellarcarbon",
+  "kind": "rwa",
+  "about": "People pay for the protection of rainforest here and get a public proof of it.",
+  "website": "https://www.stellarcarbon.io/",
+  "source_code": "https://github.com/stellarcarbon",
+  "tokens": [
+    "CARBON-GCBOATLWKXACOWKRRWORARDI2HFDSYPALMTS23YBZKHOB6XLW6CARBON",
+    "CarbonSINK-GC7CDWMCWNCY7JYUW5UBEOLNBSTNDKKZSFTHKGZNPPSOXLFYFX3CSINK"
+  ],
+  "addresses": [
+    {
+      "address": "GCBOATLWKXACOWKRRWORARDI2HFDSYPALMTS23YBZKHOB6XLW6CARBON",
+      "name": "Stellarcarbon",
+      "tags": ["issuer"],
+      "source": "https://stellarcarbon.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "GC7CDWMCWNCY7JYUW5UBEOLNBSTNDKKZSFTHKGZNPPSOXLFYFX3CSINK",
+      "name": "Stellarcarbon",
+      "tags": ["issuer"],
+      "source": "https://stellarcarbon.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "GABXJLJDNWRIGCVQPPC2FJ2NORUJBGLNOBYXKW7WQD3CUZS6YTFCS4ZP",
+      "name": "Stellarcarbon distribution",
+      "source": "https://stellarcarbon.io/.well-known/stellar.toml"
+    }
+  ]
+}

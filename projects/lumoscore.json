@@ -1,0 +1,16 @@
+{
+  "name": "LumosCore",
+  "kind": "defi",
+  "about": "People swap tokens, move them to other networks and create their own, all from their own wallet.",
+  "website": "https://lumoscore.com/",
+  "docs": "https://lumoscore.com/docs",
+  "tokens": ["LUMOS-GB5T2EQC2VDG2XEYQ5C2CQJ2SCB5RFPPWALUU2GQ3R5HUEGOZST55B6S"],
+  "addresses": [
+    {
+      "address": "GB5T2EQC2VDG2XEYQ5C2CQJ2SCB5RFPPWALUU2GQ3R5HUEGOZST55B6S",
+      "name": "LumosCore",
+      "tags": ["issuer"],
+      "source": "https://lumosdao.io/.well-known/stellar.toml"
+    }
+  ]
+}

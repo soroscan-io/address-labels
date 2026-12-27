@@ -11,6 +11,48 @@
       "name": "Centrifuge deJTRSY token",
       "tags": ["token"],
       "source": "https://docs.centrifuge.io/llms-full.txt"
+    },
+    {
+      "address": "CBHOEKLWTB6HR2A3IXHIIMQG5FOXWXS6EG4Q5YJDRPMXPCX7M24CYR2O",
+      "name": "Centrifuge JTRSY token",
+      "tags": ["token"],
+      "source": "https://docs.centrifuge.io/llms-full.txt"
+    },
+    {
+      "address": "CC64WBDGS6QQP22QTTIACYIXT3WF7BBQEYOQPLTP7GTKYY7PZ74QYGSL",
+      "name": "Centrifuge deJAAA token",
+      "tags": ["token"],
+      "source": "https://docs.centrifuge.io/llms-full.txt"
+    },
+    {
+      "address": "CDV6U7OEVY6KUEJ4WNS63AYB6RFU3BAE7AZJOQ7LPH447C6NWUXEZZSO",
+      "name": "Centrifuge JAAA token",
+      "tags": ["token"],
+      "source": "https://docs.centrifuge.io/llms-full.txt"
+    },
+    {
+      "address": "CCRTH4IJKVIBU6VQLRHFKDQYWXBEBJJXKDFNWVETLKUJJ7U62HBAZOIH",
+      "name": "Centrifuge deHYB token",
+      "tags": ["token"],
+      "source": "https://docs.centrifuge.io/llms-full.txt"
+    },
+    {
+      "address": "CBNT35PZXQBXKCNKPA6AL6TXHANGLAZMPE35TJUPI2BCO7OGHVKW3WYA",
+      "name": "Centrifuge HYB token",
+      "tags": ["token"],
+      "source": "https://docs.centrifuge.io/llms-full.txt"
+    },
+    {
+      "address": "CDCUIB6AD6LEXI7CG52GMLDSRTDY2JSKHTQBDY26NGGBPIZFZJPSTJBZ",
+      "name": "Centrifuge deJQQQ token",
+      "tags": ["token"],
+      "source": "https://centrifuge.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "CAQYPRTX2E6H6BM57QRBYZWP667FPDYDUHMOQXGXM2HA64KO6AISRFEK",
+      "name": "Centrifuge JQQQ token",
+      "tags": ["token"],
+      "source": "https://centrifuge.io/.well-known/stellar.toml"
     }
   ]
 }
