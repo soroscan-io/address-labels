@@ -1,0 +1,21 @@
+{
+  "name": "Creit Tech",
+  "kind": "tool",
+  "about": "A software company whose free tools connect Stellar apps with wallets.",
+  "website": "https://creit.tech/",
+  "docs": "https://stellarwalletskit.dev/",
+  "source_code": "https://github.com/Creit-Tech",
+  "addresses": [
+    {
+      "address": "CBZV3HBP672BV7FF3ZILVT4CNPW3N5V2WTJ2LAGOAYW5R7L2D5SLUDFZ",
+      "name": "Creit Tech Stellar Router v0",
+      "tags": ["old"],
+      "source": "https://raw.githubusercontent.com/Creit-Tech/Stellar-Router-SDK/main/src/types.ts"
+    },
+    {
+      "address": "CCM23MFAJHDWUMF3IM3UPUI4ZUFFKX6OWJNJRUKO2W6MUTQNQWWFH7DC",
+      "name": "Creit Tech Stellar Router v1",
+      "source": "https://raw.githubusercontent.com/Creit-Tech/Stellar-Router-SDK/main/src/types.ts"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Axelar",
+  "kind": "bridge",
+  "about": "Connects Stellar with other networks, so that tokens and messages can move between them.",
+  "website": "https://www.axelar.network/",
+  "docs": "https://docs.axelar.dev/",
+  "source_code": "https://github.com/axelarnetwork",
+  "addresses": [
+    {
+      "address": "CD6VSKXB4HY2DWU7EP2PUIYTBJBJ36LDJXEZN4NSXFYF5YP37DDFX6NF",
+      "name": "Axelar gateway",
+      "tags": ["bridge"],
+      "source": "https://docs.axelar.dev/gmp/integrations/stellar/intro"
+    },
+    {
+      "address": "CBDBMIOFHGWUFRYH3D3STI2DHBOWGDDBCRKQEUB4RGQEBVG74SEED6C6",
+      "name": "Axelar Interchain Token Service",
+      "tags": ["bridge"],
+      "source": "https://docs.axelar.dev/its/integrations/stellar/intro"
+    },
+    {
+      "address": "CCO23C66LAPU5YO66VNXB75T7SDVZ5UZ2GHAU3M7T2YGRKHJI3B2LZPQ",
+      "name": "Axelar operators",
+      "source": "https://raw.githubusercontent.com/axelarnetwork/axelar-contract-deployments/main/axelar-chains-config/info/mainnet.json"
+    },
+    {
+      "address": "CDZNIEA5FLJY2L4BWFW3P6WPFYWQNZTNP6ED2K5UHD5PNYTIMNFZDD3W",
+      "name": "Axelar gas service",
+      "source": "https://docs.axelar.dev/gmp/integrations/stellar/intro"
+    }
+  ]
+}

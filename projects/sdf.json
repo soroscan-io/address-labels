@@ -1,0 +1,82 @@
+{
+  "name": "Stellar Development Foundation",
+  "kind": "foundation",
+  "about": "A nonprofit that looks after the Stellar network and funds people who build on it.",
+  "website": "https://stellar.org/",
+  "docs": "https://developers.stellar.org/",
+  "source_code": "https://github.com/stellar",
+  "addresses": [
+    {
+      "address": "GB6NVEN5HSUBKMYCE5ZOWSK5K23TBWRUQLZY3KNMXUZ3AQ2ESC4MY4AQ",
+      "name": "SDF Direct Development",
+      "tags": ["treasury"],
+      "source": "https://stellar.org/foundation/mandate"
+    },
+    {
+      "address": "GATL3ETTZ3XDGFXX2ELPIKCZL7S5D2HY3VK4T7LRPD6DW5JOLAEZSZBA",
+      "name": "SDF Direct Development Hot 1",
+      "tags": ["treasury"],
+      "source": "https://stellar.org/foundation/mandate"
+    },
+    {
+      "address": "GAKGC35HMNB7A3Q2V5SQU6VJC2JFTZB6I7ZW77SJSMRCOX2ZFBGJOCHH",
+      "name": "SDF Direct Development Hot 2",
+      "tags": ["treasury"],
+      "source": "https://stellar.org/foundation/mandate"
+    },
+    {
+      "address": "GAPV2C4BTHXPL2IVYDXJ5PUU7Q3LAXU7OAQDP7KVYHLCNM2JTAJNOQQI",
+      "name": "SDF Direct Development Hot 3",
+      "tags": ["treasury"],
+      "source": "https://stellar.org/foundation/mandate"
+    },
+    {
+      "address": "GDUY7J7A33TQWOSOQGDO776GGLM3UQERL4J3SPT56F6YS4ID7MLDERI4",
+      "name": "SDF Growth 1",
+      "tags": ["treasury"],
+      "source": "https://stellar.org/foundation/mandate"
+    },
+    {
+      "address": "GC3ITNZSVVPOWZ5BU7S64XKNI5VPTRSBEXXLS67V4K6LEUETWBMTE7IH",
+      "name": "SDF Growth Hot 1",
+      "tags": ["treasury"],
+      "source": "https://stellar.org/foundation/mandate"
+    },
+    {
+      "address": "GBEVKAYIPWC5AQT6D4N7FC3XGKRRBMPCAMTO3QZWMHHACLHTMAHAM2TP",
+      "name": "SDF Growth 2",
+      "tags": ["treasury"],
+      "source": "https://stellar.org/foundation/mandate"
+    },
+    {
+      "address": "GCPWKVQNLDPD4RNP5CAXME4BEDTKSSYRR4MMEL4KG65NEGCOGNJW7QI2",
+      "name": "SDF Product and Innovation 1",
+      "tags": ["treasury"],
+      "source": "https://stellar.org/foundation/mandate"
+    },
+    {
+      "address": "GDKIJJIKXLOM2NRMPNQZUUYK24ZPVFC6426GZAEP3KUK6KEJLACCWNMX",
+      "name": "SDF Product and Innovation 2",
+      "tags": ["treasury"],
+      "source": "https://stellar.org/foundation/mandate"
+    },
+    {
+      "address": "GDWXQOTIIDO2EUK4DIGIBLEHLME2IAJRNU6JDFS5B2ZTND65P7J36WQZ",
+      "name": "SDF Product and Innovation Hot 2",
+      "tags": ["treasury"],
+      "source": "https://stellar.org/foundation/mandate"
+    },
+    {
+      "address": "GAMGGUQKKJ637ILVDOSCT5X7HYSZDUPGXSUW67B2UKMG2HEN5TPWN3LQ",
+      "name": "SDF Assets and Liquidity",
+      "tags": ["treasury"],
+      "source": "https://stellar.org/foundation/mandate"
+    },
+    {
+      "address": "GANII5Y2LABEBK74NWNKS4NREX2T52YTBGQDRDKVBFRIIF5VE4ORYOVY",
+      "name": "SDF Assets and Liquidity Hot",
+      "tags": ["treasury"],
+      "source": "https://stellar.org/foundation/mandate"
+    }
+  ]
+}

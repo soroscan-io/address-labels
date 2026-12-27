@@ -1,0 +1,16 @@
+{
+  "name": "Glo Dollar",
+  "kind": "stablecoin",
+  "about": "A token worth one dollar; its makers give all their profits to charity.",
+  "website": "https://www.glodollar.org/",
+  "source_code": "https://github.com/Glo-Foundation",
+  "tokens": ["USDGLO-GBBS25EGYQPGEZCGCFBKG4OAGFXU6DSOQBGTHELLJT3HZXZJ34HWS6XV"],
+  "addresses": [
+    {
+      "address": "GBBS25EGYQPGEZCGCFBKG4OAGFXU6DSOQBGTHELLJT3HZXZJ34HWS6XV",
+      "name": "Glo Dollar",
+      "tags": ["issuer"],
+      "source": "https://app.glodollar.org/.well-known/stellar.toml"
+    }
+  ]
+}

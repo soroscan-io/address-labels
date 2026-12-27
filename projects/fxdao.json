@@ -1,0 +1,70 @@
+{
+  "name": "FxDAO",
+  "kind": "stablecoin",
+  "about": "Tokens that aim to follow the dollar, the euro and the pound; no new ones can be made at the moment.",
+  "website": "https://fxdao.io/",
+  "docs": "https://fxdao.io/docs/",
+  "source_code": "https://github.com/FxDAO",
+  "tokens": [
+    "USDx-GAVH5ZWACAY2PHPUG4FL3LHHJIYIHOFPSIUGM2KHK25CJWXHAV6QKDMN",
+    "EURx-GAVH5ZWACAY2PHPUG4FL3LHHJIYIHOFPSIUGM2KHK25CJWXHAV6QKDMN",
+    "GBPx-GAVH5ZWACAY2PHPUG4FL3LHHJIYIHOFPSIUGM2KHK25CJWXHAV6QKDMN",
+    "FXG-GAVH5ZWACAY2PHPUG4FL3LHHJIYIHOFPSIUGM2KHK25CJWXHAV6QKDMN"
+  ],
+  "addresses": [
+    {
+      "address": "CB5OTV4GV24T5USEZHFVYGC3F4A4MPUQ3LN56E76UK2IT7MJ6QXW4TFS",
+      "name": "FxDAO oracle",
+      "tags": ["oracle"],
+      "source": "https://fxdao.io/docs/addresses/"
+    },
+    {
+      "address": "GAVH5ZWACAY2PHPUG4FL3LHHJIYIHOFPSIUGM2KHK25CJWXHAV6QKDMN",
+      "name": "FxDAO",
+      "tags": ["issuer"],
+      "source": "https://assets.fxdao.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "CCUN4RXU5VNDHSF4S4RKV4ZJYMX2YWKOH6L4AKEKVNVDQ7HY5QIAO4UB",
+      "name": "FxDAO vaults",
+      "tags": ["vault"],
+      "source": "https://fxdao.io/docs/addresses/"
+    },
+    {
+      "address": "CDCART6WRSM2K4CKOAOB5YKUVBSJ6KLOVS7ZEJHA4OAQ2FXX7JOHLXIP",
+      "name": "FxDAO locking pool",
+      "tags": ["staking"],
+      "source": "https://fxdao.io/docs/addresses/"
+    },
+    {
+      "address": "CDIKURWHYS4FFTR5KOQK6MBFZA2K3E26WGBQI6PXBYWZ4XIOPJHDFJKP",
+      "name": "USDx token",
+      "tags": ["token"],
+      "source": "https://fxdao.io/docs/addresses/"
+    },
+    {
+      "address": "CBN3NCJSMOQTC6SPEYK3A44NU4VS3IPKTARJLI3Y77OH27EWBY36TP7U",
+      "name": "EURx token",
+      "tags": ["token"],
+      "source": "https://fxdao.io/docs/addresses/"
+    },
+    {
+      "address": "CBCO65UOWXY2GR66GOCMCN6IU3Y45TXCPBY3FLUNL4AOUMOCKVIVV6JC",
+      "name": "GBPx token",
+      "tags": ["token"],
+      "source": "https://fxdao.io/docs/addresses/"
+    },
+    {
+      "address": "CDBR4FMYL5WPUDBIXTBEBU2AFEYTDLXVOTRZHXS3JC575C7ZQRKYZQ55",
+      "name": "FXG token",
+      "tags": ["token"],
+      "source": "https://fxdao.io/docs/addresses/"
+    },
+    {
+      "address": "GB4KOTOYRZA32BRBJUOYDCAUJNPG6RPNOZ7QYDC2WLPNM4KML4475CIV",
+      "name": "FxDAO treasury",
+      "tags": ["treasury"],
+      "source": "https://fxdao.io/docs/addresses/"
+    }
+  ]
+}

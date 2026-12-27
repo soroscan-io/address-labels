@@ -1,0 +1,295 @@
+"""Checks the files of the list.
+
+  python3 tools/check.py                    all of them, without the network
+  python3 tools/check.py sources            also whether every proof still holds
+  python3 tools/check.py sources FILE ...   the same, only for the proofs in these files
+"""
+
+import base64
+import binascii
+import hashlib
+import json
+import re
+import sys
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
+from functools import cache
+from pathlib import Path
+from urllib.error import HTTPError
+from urllib.parse import urlsplit
+from urllib.request import Request, urlopen
+
+ROOT = Path(__file__).parents[1]
+REPO = "https://github.com/soroscan-io/address-labels"
+HORIZON = "https://horizon.stellar.org"
+NETWORK_ID = hashlib.sha256(b"Public Global Stellar Network ; September 2015").digest()
+
+KINDS = [
+  "bridge",
+  "defi",
+  "exchange",
+  "foundation",
+  "game",
+  "oracle",
+  "payments",
+  "rwa",
+  "stablecoin",
+  "tool",
+  "wallet",
+]
+TAGS = [
+  "bridge",
+  "factory",
+  "governance",
+  "issuer",
+  "market",
+  "memo-required",
+  "old",
+  "oracle",
+  "pool",
+  "router",
+  "staking",
+  "strategy",
+  "token",
+  "treasury",
+  "vault",
+]
+
+VERSION_BYTES = {"G": 6 << 3, "C": 2 << 3}
+
+
+def is_address(text):
+  """True for an account (G...) or a contract (C...) with a right checksum."""
+  if not isinstance(text, str) or not re.fullmatch(r"[GC][A-Z2-7]{55}", text):
+    return False
+  raw = base64.b32decode(text)
+  checksum = int.from_bytes(raw[-2:], "little")
+  return raw[0] == VERSION_BYTES[text[0]] and binascii.crc_hqx(raw[:-2], 0) == checksum
+
+
+def is_token(text):
+  code, _, issuer = str(text).partition("-")
+  return re.fullmatch(r"[A-Za-z0-9]{1,12}", code) is not None and issuer[:1] == "G" and is_address(issuer)
+
+
+def contract_of(token):
+  """The address of the contract that the network keeps for a token."""
+  code, _, issuer = token.partition("-")
+  kind, size = (1, 4) if len(code) <= 4 else (2, 12)
+  asset = bytes([0, 0, 0, kind]) + code.encode().ljust(size, b"\0") + bytes(4) + base64.b32decode(issuer)[1:33]
+  digest = hashlib.sha256(b"\0\0\0\x08" + NETWORK_ID + b"\0\0\0\x01" + asset).digest()
+  raw = bytes([VERSION_BYTES["C"]]) + digest
+  return base64.b32encode(raw + binascii.crc_hqx(raw, 0).to_bytes(2, "little")).decode()
+
+
+def matches(pattern):
+  return lambda value: isinstance(value, str) and re.fullmatch(pattern, value) is not None
+
+
+def one_of(words):
+  return words.__contains__, f"has to be one of: {', '.join(words)}"
+
+
+def each_once(is_right):
+  def is_right_list(value):
+    return isinstance(value, list) and value != [] and all(map(is_right, value)) and len(set(value)) == len(value)
+
+  return is_right_list
+
+
+ADDRESS = (is_address, "is not a Stellar address, or has a typo in it")
+ADDRESSES = (lambda value: isinstance(value, list) and value != [], "has to be a list with at least one address")
+NAME = (
+  matches(r"[A-Za-z0-9][A-Za-z0-9 .,&()+:'/-]{1,39}"),
+  "has to be 2 to 40 plain characters",
+)
+LINK = (matches(r"https://[a-z0-9.-]+\.[a-z]{2,}(/[!-~]*)?"), "has to be an https link")
+
+# for each field, what makes it right and what to say when it is not
+PROJECT = {
+  "name": NAME,
+  "kind": one_of(KINDS),
+  "about": (
+    matches(r"[A-Z0-9][ -~]{9,108}\."),
+    "has to say what it offers in one plain sentence, at most 110 characters, and end with a period",
+  ),
+  "website": LINK,
+  "docs": LINK,
+  "source_code": LINK,
+  "tokens": (each_once(is_token), "has to be a list of tokens such as USDC-G..., each one once"),
+  "addresses": ADDRESSES,
+}
+NAMED = {
+  "address": ADDRESS,
+  "name": NAME,
+  "tags": (each_once(TAGS.__contains__), f"has to be a list of these, each one once: {', '.join(TAGS)}"),
+  "source": (
+    matches(r"https://[a-z0-9.-]+\.[a-z]{2,}/[!-~]*"),
+    "has to be an https link to the page that proves the name",
+  ),
+}
+REPORTED = {
+  "address": ADDRESS,
+  "note": (
+    matches(r"[A-Z][ -~]{9,198}\."),
+    "has to say what happened in plain words, at most 200 characters, and end with a period",
+  ),
+}
+OPTIONAL = {"website", "docs", "source_code", "tokens", "tags"}
+
+# for each file, the fields it has and the fields of its addresses
+SHAPES = {
+  r"projects/(?=[^/]{2,40}\.json$)[a-z0-9]+(-[a-z0-9]+)*\.json": (PROJECT, NAMED),
+  r"network\.json": ({"addresses": ADDRESSES}, NAMED),
+  r"reports/[1-9][0-9]*\.json": ({"addresses": ADDRESSES}, REPORTED),
+}
+
+
+def read(folder=ROOT):
+  """What stands in each file of the list, or the error of a file that is not JSON."""
+  projects = sorted(folder.glob("projects/[!.]*"))
+  reports = sorted(folder.glob("reports/[!.]*"), key=lambda path: (len(path.name), path.name))
+  files = {}
+  for path in [*projects, folder / "network.json", *reports]:
+    name = path.relative_to(folder).as_posix()
+    try:
+      files[name] = json.loads(path.read_text())
+    except ValueError as error:
+      files[name] = error
+  return files
+
+
+def problems_with(entry, rules):
+  """What is wrong with the fields of one entry."""
+  needed = [field for field in rules if field not in OPTIONAL]
+  if not isinstance(entry, dict) or not set(needed) <= set(entry) <= set(rules):
+    more = [field for field in rules if field in OPTIONAL]
+    return [f"needs exactly these fields: {', '.join(needed)}{', and can have: ' + ', '.join(more) if more else ''}"]
+  return [
+    f"{field} {entry[field]!r} {advice}"
+    for field, (is_right, advice) in rules.items()
+    if field in entry and not is_right(entry[field])
+  ]
+
+
+def problems_in(name, content):
+  """Everything that is wrong with one file, in words for whoever wrote it."""
+  shape = next((shape for pattern, shape in SHAPES.items() if re.fullmatch(pattern, name)), None)
+  if shape is None:
+    return ["has to be projects/ID.json with small letters, digits and single hyphens, or reports/ISSUE.json"]
+  if isinstance(content, ValueError):
+    return [f"is not JSON: {content}"]
+  rules, rules_of_addresses = shape
+  problems = problems_with(content, rules)
+  if problems:
+    return problems
+  for position, entry in enumerate(content["addresses"], start=1):
+    problems += [f"addresses, entry {position}: {problem}" for problem in problems_with(entry, rules_of_addresses)]
+  if problems:
+    return problems
+  issuers = {entry["address"] for entry in content["addresses"] if "issuer" in entry.get("tags", [])}
+  return [
+    f"tokens: the issuer of {token} is not one of the addresses with the tag issuer"
+    for token in content.get("tokens", [])
+    if token.partition("-")[2] not in issuers
+  ]
+
+
+def problems_between(files):
+  """The addresses that have two names or two reports."""
+  seen = {}
+  problems = []
+  for name, content in files.items():
+    for entry in content["addresses"]:
+      place = (name.startswith("reports/"), entry["address"])
+      if place in seen:
+        problems.append((name, f"{entry['address']} already stands in {seen[place]}"))
+      seen[place] = name
+  return problems
+
+
+def issue_of(name):
+  """The page with the evidence for a file of reports."""
+  return f"{REPO}/issues/{Path(name).stem}"
+
+
+@cache
+def fetch(url):
+  request = Request(url, headers={"User-Agent": "Mozilla/5.0 (soroscan-io/address-labels)"})
+  with urlopen(request, timeout=20) as response:
+    return response.read(5_000_000)
+
+
+def why_unproven(entry, get=fetch):
+  """
+  What is missing from the proof of a name, or None when it holds. A website
+  has to show the address. A stellar.toml can also list somebody else's token,
+  so there the account has to name the domain as well.
+  """
+  address, source = entry["address"], entry["source"]
+  if address.encode() not in get(source):
+    return f"{source} does not show the address"
+  if not source.endswith("/.well-known/stellar.toml"):
+    return None
+  domain = urlsplit(source).hostname
+  named = json.loads(get(f"{HORIZON}/accounts/{address}")).get("home_domain")
+  return None if named == domain else f"the account names the domain {named} and not {domain}"
+
+
+def why_not_listed(token, addresses, get=fetch):
+  """
+  Why a token is not proven to be one of the project, or None when it is. Its
+  contract is one of the proven addresses, or the domain of its issuer lists it.
+  """
+  if contract_of(token) in addresses:
+    return None
+  code, _, issuer = token.partition("-")
+  domain = json.loads(get(f"{HORIZON}/accounts/{issuer}")).get("home_domain")
+  if domain is None:
+    return "its issuer names no domain, and its contract is not one of the addresses"
+  page = f"https://{domain}/.well-known/stellar.toml"
+  listed = get(page).decode(errors="replace").split("[[CURRENCIES]]")[1:]
+  is_listed = any(issuer in entry and re.search(rf"""["']{code}["']""", entry) for entry in listed)
+  return None if is_listed else f"{page} does not list it"
+
+
+def look_up(name, content, get=fetch):
+  """
+  What the network says about the proofs of a file: an error when one is gone,
+  a warning when it could not be read, because some websites turn programs away.
+  """
+  entries = content["addresses"]
+  if name.startswith("reports/"):
+    entries = [{"name": entry["address"], "address": entry["address"], "source": issue_of(name)} for entry in entries]
+  addresses = {entry["address"] for entry in entries}
+  claims = [(entry["name"], why_unproven, (entry,)) for entry in entries]
+  claims += [(token, why_not_listed, (token, addresses)) for token in content.get("tokens", [])]
+  for claim, why_wrong, facts in claims:
+    try:
+      reason = why_wrong(*facts, get)
+    except (OSError, ValueError) as error:
+      is_gone = isinstance(error, HTTPError) and error.code in (404, 410)
+      yield "error" if is_gone else "warning", name, f"{claim}: a page could not be read: {error}"
+      continue
+    if reason is not None:
+      yield "error", name, f"{claim}: {reason}"
+
+
+def main(arguments):
+  files = read()
+  problems = [(name, problem) for name, content in files.items() for problem in problems_in(name, content)]
+  problems = [("error", *problem) for problem in problems or problems_between(files)]
+  if not problems and arguments[:1] == ["sources"]:
+    chosen = [name for name in files if name in (arguments[1:] or files)]
+    with ThreadPoolExecutor(8) as pool:
+      found = pool.map(lambda name: list(look_up(name, files[name])), chosen)
+      problems = [problem for problems in found for problem in problems]
+  for level, name, problem in problems:
+    print(f"::{level} file={name}::{problem}")
+  counted = Counter(name.partition("/")[0] for name in files)
+  print(f"{counted['projects']} files of projects, {counted['reports']} of reports")
+  return 1 if any(level == "error" for level, *_ in problems) else 0
+
+
+if __name__ == "__main__":
+  sys.exit(main(sys.argv[1:]))

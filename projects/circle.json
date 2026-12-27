@@ -1,0 +1,50 @@
+{
+  "name": "Circle",
+  "kind": "stablecoin",
+  "about": "Issues USDC and EURC, tokens that can be swapped back for one dollar or one euro.",
+  "website": "https://www.circle.com/",
+  "docs": "https://developers.circle.com/",
+  "source_code": "https://github.com/circlefin",
+  "tokens": [
+    "USDC-GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+    "EURC-GDHU6WRG4IEQXM5NZ4BMPKOXHW76MZM4Y2IEMFDVXBSDP6SJY4ITNPP2"
+  ],
+  "addresses": [
+    {
+      "address": "CAE2G5Z77UP7GYPYGFOWFGW7C7J6I4YP2AFGSADRKQY62SYUFLPNFTXL",
+      "name": "Circle CCTP token messenger",
+      "tags": ["bridge"],
+      "source": "https://developers.circle.com/cctp/references/stellar-contracts"
+    },
+    {
+      "address": "CACMENFFJPJMSDAJQLX4R7K3SFZIW2LJSE3R2UMLGSWHFHS353FVXAZV",
+      "name": "Circle CCTP message transmitter",
+      "tags": ["bridge"],
+      "source": "https://developers.circle.com/cctp/references/stellar-contracts"
+    },
+    {
+      "address": "CBZL2IH7F6BIDAA3WBNXYKIXSATJGMSW7K5P5MJ6STX5RXN47TZJDF5T",
+      "name": "Circle CCTP forwarder",
+      "tags": ["bridge"],
+      "source": "https://developers.circle.com/cctp/references/stellar-contracts"
+    },
+    {
+      "address": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+      "name": "USDC token",
+      "tags": ["token"],
+      "source": "https://developers.stellar.org/docs/tokens/cross-chain-transfers"
+    },
+    {
+      "address": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+      "name": "Circle",
+      "tags": ["issuer"],
+      "source": "https://circle.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "GDHU6WRG4IEQXM5NZ4BMPKOXHW76MZM4Y2IEMFDVXBSDP6SJY4ITNPP2",
+      "name": "Circle",
+      "tags": ["issuer"],
+      "source": "https://circle.com/.well-known/stellar.toml"
+    }
+  ]
+}

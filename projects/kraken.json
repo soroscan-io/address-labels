@@ -1,0 +1,15 @@
+{
+  "name": "Kraken",
+  "kind": "exchange",
+  "about": "A company where people buy, sell and hold crypto and other investments, running since 2011.",
+  "website": "https://www.kraken.com/",
+  "docs": "https://docs.kraken.com/",
+  "addresses": [
+    {
+      "address": "GA5XIGA5C7QTPTWXQHY6MCJRMTRZDOSHR6EFIBNDQTCQHG262N4GGKTM",
+      "name": "Kraken",
+      "tags": ["memo-required"],
+      "source": "https://support.kraken.com/articles/360000184543-memo-for-stellar-lumens-xlm-deposits"
+    }
+  ]
+}

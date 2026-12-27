@@ -1,0 +1,325 @@
+import copy
+import json
+import re
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+from urllib.error import HTTPError
+
+import build
+import check
+
+ACCOUNT = "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN"
+CONTRACT = "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75"
+OTHER = "CBQDHNBFBZYE4MKPWBSJOPIYLW4SFSXAXUTSXJN76GNKYVYPCKWC6QUK"
+TOKEN = f"USDC-{ACCOUNT}"
+TOML = "https://circle.com/.well-known/stellar.toml"
+PAGE = "https://circle.com/contracts"
+ISSUE = "https://github.com/soroscan-io/address-labels/issues/12"
+GOOD = {
+  "projects/circle.json": {
+    "name": "Circle",
+    "kind": "stablecoin",
+    "about": "Makes USDC, a token that follows the price of the US dollar.",
+    "website": "https://www.circle.com",
+    "tokens": [TOKEN],
+    "addresses": [
+      {"address": ACCOUNT, "name": "Circle", "tags": ["issuer"], "source": TOML},
+      {"address": CONTRACT, "name": "USDC token", "tags": ["token"], "source": PAGE},
+    ],
+  },
+  "network.json": {"addresses": [{"address": OTHER, "name": "XLM token", "source": "https://stellar.org/xlm"}]},
+  "reports/12.json": {
+    "addresses": [{"address": OTHER, "note": "Asked visitors of a copied website to sign away their money."}]
+  },
+}
+
+
+def problems(files):
+  return [(name, problem) for name, content in files.items() for problem in check.problems_in(name, content)]
+
+
+def damaged(file, /, **changes):
+  files = copy.deepcopy(GOOD)
+  files[file].update(changes)
+  return files
+
+
+def damaged_address(file, /, **changes):
+  files = copy.deepcopy(GOOD)
+  files[file]["addresses"][0].update(changes)
+  return files
+
+
+class TheFiles(unittest.TestCase):
+  def test_the_list_is_right(self):
+    files = check.read()
+    self.assertEqual(problems(files), [])
+    self.assertEqual(check.problems_between(files), [])
+
+  def test_an_address_needs_a_right_checksum(self):
+    for address in (ACCOUNT, CONTRACT):
+      self.assertTrue(check.is_address(address))
+      # one other letter anywhere is a typo
+      for position in range(56):
+        other = "A" if address[position] != "A" else "B"
+        typo = address[:position] + other + address[position + 1 :]
+        self.assertFalse(check.is_address(typo), typo)
+    for text in ("", ACCOUNT[:-1], ACCOUNT.lower(), f"{ACCOUNT}\n", "C" + ACCOUNT[1:], None, 7):
+      self.assertFalse(check.is_address(text), text)
+
+  def test_every_field_of_a_project_is_checked(self):
+    self.assertEqual(problems(GOOD), [])
+    wrong = {
+      "name": ["", "X", "Circle\u202e", "Circle\n", "<b>Circle</b>", "C" * 41, 7],
+      "kind": ["DeFi", "issuer", None, ["defi"]],
+      "about": ["USDC.", "Makes USDC, a digital dollar", "makes USDC, a digital dollar.", "A" * 110 + "."],
+      "website": ["circle.com", "http://circle.com", "javascript:alert(1)", None],
+      "docs": ["https://circle"],
+      "source_code": ["https://github.com/circle fin"],
+      "tokens": [
+        [],
+        TOKEN,
+        ["USDC"],
+        [f"USDC-{CONTRACT}"],
+        [f"USDC-{ACCOUNT[:-1]}"],
+        [f"US DC-{ACCOUNT}"],
+        [TOKEN] * 2,
+        [["USDC"]],
+      ],
+      "addresses": [[], ACCOUNT, None],
+    }
+    self.assertEqual(set(wrong), set(check.PROJECT))
+    for field, values in wrong.items():
+      for value in values:
+        with self.subTest(field=field, value=value):
+          [(name, problem)] = problems(damaged("projects/circle.json", **{field: value}))
+          self.assertEqual(name, "projects/circle.json")
+          self.assertTrue(problem.startswith(f"{field} "), problem)
+
+  def test_every_field_of_an_address_is_checked(self):
+    wrong = {
+      "projects/circle.json": {
+        "address": [ACCOUNT[:-1], "circle.com"],
+        "name": ["", "Circle\u202e"],
+        "tags": [[], "issuer", ["Issuer"], ["issuer", "issuer"], [["issuer"]], None],
+        "source": ["circle.com", "http://circle.com/", "https://circle.com", "javascript:alert(1)"],
+      },
+      "reports/12.json": {
+        "address": [CONTRACT + "A"],
+        "note": ["Scam.", "It took the money of its visitors", "Took \u20ac5 from every visitor.", "A" * 201 + "."],
+      },
+    }
+    self.assertEqual(set(wrong["projects/circle.json"]), set(check.NAMED))
+    self.assertEqual(set(wrong["reports/12.json"]), set(check.REPORTED))
+    for name, fields in wrong.items():
+      for field, values in fields.items():
+        for value in values:
+          with self.subTest(name=name, field=field, value=value):
+            [(where, problem)] = problems(damaged_address(name, **{field: value}))
+            self.assertEqual(where, name)
+            self.assertTrue(problem.startswith(f"addresses, entry 1: {field} "), problem)
+
+  def test_only_some_fields_can_be_left_out(self):
+    for rules, name, take in (
+      (check.PROJECT, "projects/circle.json", lambda file: file),
+      (check.NAMED, "network.json", lambda file: file["addresses"][0]),
+      (check.REPORTED, "reports/12.json", lambda file: file["addresses"][0]),
+    ):
+      for field in rules:
+        files = copy.deepcopy(GOOD)
+        take(files[name]).pop(field, None)
+        with self.subTest(name=name, field=field):
+          self.assertEqual(len(problems(files)), 0 if field in check.OPTIONAL else 1)
+
+  def test_an_unknown_field_is_a_problem(self):
+    self.assertEqual(len(problems(damaged("projects/circle.json", logo="circle.svg"))), 1)
+    self.assertEqual(len(problems(damaged("reports/12.json", source="https://example.com/"))), 1)
+    self.assertEqual(len(problems(damaged_address("network.json", project="circle"))), 1)
+    self.assertEqual(len(check.problems_in("network.json", [ACCOUNT])), 1)
+    self.assertEqual(len(check.problems_in("network.json", {"addresses": [ACCOUNT, {}]})), 2)
+
+  def test_a_file_needs_a_right_name(self):
+    project, report = GOOD["projects/circle.json"], GOOD["reports/12.json"]
+    for name in ("circle", "blend-2", "a1", "c" * 40):
+      self.assertEqual(check.problems_in(f"projects/{name}.json", project), [])
+    for name in ("c", "Circle", "circle-", "-circle", "cir--cle", "circle/usdc", "circle.txt", "c" * 41, "circle inc"):
+      self.assertEqual(len(check.problems_in(f"projects/{name}.json", project)), 1, name)
+    for name in ("0", "012", "circle", "-1"):
+      self.assertEqual(len(check.problems_in(f"reports/{name}.json", report)), 1, name)
+    self.assertEqual(len(check.problems_in("projects/circle.yml", project)), 1)
+
+  def test_a_token_needs_its_issuer(self):
+    files = damaged_address("projects/circle.json", tags=["old"])
+    self.assertEqual(
+      problems(files),
+      [("projects/circle.json", f"tokens: the issuer of {TOKEN} is not one of the addresses with the tag issuer")],
+    )
+
+  def test_an_address_has_one_name_and_one_report(self):
+    self.assertEqual(check.problems_between(GOOD), [])
+    for name in ("network.json", "reports/12.json"):
+      other = {"network.json": "projects/stellar.json", "reports/12.json": "reports/13.json"}[name]
+      files = {**GOOD, other: GOOD[name]}
+      self.assertEqual(check.problems_between(files), [(other, f"{OTHER} already stands in {name}")])
+
+  def test_the_files_are_read_in_a_fixed_order(self):
+    with tempfile.TemporaryDirectory() as folder:
+      for name in ("reports/10.json", "reports/9.json", "network.json", "projects/zeam.json", "projects/aquarius.json"):
+        path = Path(folder) / name
+        path.parent.mkdir(exist_ok=True)
+        path.write_text("{}" if name != "reports/9.json" else "{,}")
+      (Path(folder) / "projects/.DS_Store").write_bytes(b"\0")
+      files = check.read(Path(folder))
+    self.assertEqual(
+      list(files),
+      ["projects/aquarius.json", "projects/zeam.json", "network.json", "reports/9.json", "reports/10.json"],
+    )
+    [problem] = check.problems_in("reports/9.json", files["reports/9.json"])
+    self.assertIn("is not JSON: ", problem)
+
+  def test_a_wrong_file_fails_the_run(self):
+    for files, code in (
+      (GOOD, 0),
+      (damaged("projects/circle.json", kind="bank"), 1),
+      ({**GOOD, "reports/13.json": GOOD["reports/12.json"]}, 1),
+    ):
+      with patch.object(check, "read", lambda files=files: files), patch("builtins.print"):
+        self.assertEqual(check.main([]), code)
+
+  def test_the_readme_explains_every_word(self):
+    readme = (check.ROOT / "README.md").read_text()
+    for words in (check.KINDS, check.TAGS):
+      explained = [word for word in re.findall(r"^\| `([a-z-]+)` \|", readme, re.MULTILINE) if word in words]
+      self.assertEqual(sorted(set(explained)), words)
+
+
+class TheProof(unittest.TestCase):
+  pages = {
+    TOML: f'ACCOUNTS=["{ACCOUNT}"]\n[[CURRENCIES]]\ncode="USDC"\nissuer="{ACCOUNT}"\n',
+    PAGE: f"<p>{CONTRACT}</p>",
+    f"{check.HORIZON}/accounts/{ACCOUNT}": '{"home_domain": "circle.com"}',
+    ISSUE: f"<p>{OTHER}</p>",
+  }
+
+  def found(self, name="projects/circle.json", files=GOOD, **pages):
+    known = {**self.pages, **pages.get("pages", {})}
+
+    def get(url):
+      if isinstance(known[url], Exception):
+        raise known[url]
+      return known[url].encode()
+
+    return [(level, problem) for level, _, problem in check.look_up(name, files[name], get)]
+
+  def test_files_with_their_proofs(self):
+    self.assertEqual(self.found(), [])
+    self.assertEqual(self.found("reports/12.json"), [])
+
+  def test_a_page_shows_the_address(self):
+    [(level, problem)] = self.found(pages={PAGE: "<p>Moved</p>"})
+    self.assertEqual((level, problem), ("error", f"USDC token: {PAGE} does not show the address"))
+
+  def test_an_issue_shows_the_reported_address(self):
+    [(level, problem)] = self.found("reports/12.json", pages={ISSUE: "<p>Edited</p>"})
+    self.assertEqual((level, problem), ("error", f"{OTHER}: {ISSUE} does not show the address"))
+
+  def test_a_page_that_is_gone_is_an_error_and_one_that_turns_programs_away_a_warning(self):
+    for code, expected in ((404, "error"), (410, "error"), (403, "warning"), (503, "warning")):
+      [(level, problem)] = self.found(pages={PAGE: HTTPError(PAGE, code, "No", {}, None)})
+      self.assertEqual(level, expected)
+      self.assertIn(f"USDC token: a page could not be read: HTTP Error {code}", problem)
+    [(level, _)] = self.found(pages={PAGE: OSError("timed out")})
+    self.assertEqual(level, "warning")
+
+  def test_a_domain_and_its_account_name_each_other(self):
+    account = f"{check.HORIZON}/accounts/{ACCOUNT}"
+    for answer, named in (('{"home_domain": "lobstr.co"}', "lobstr.co"), ("{}", "None")):
+      [(level, problem)] = self.found(pages={account: answer})
+      self.assertEqual((level, problem), ("error", f"Circle: the account names the domain {named} and not circle.com"))
+    [(level, _)] = self.found(pages={account: "<html>"})
+    self.assertEqual(level, "warning")
+
+  def test_a_token_has_a_proof_of_its_own(self):
+    files = copy.deepcopy(GOOD)
+    del files["projects/circle.json"]["addresses"][1]
+    self.assertEqual(self.found(files=files), [])
+    listed = self.pages[TOML]
+    other = listed.replace("USDC", "EURC")
+    for toml in (f'ACCOUNTS=["{ACCOUNT}"]\ncode="USDC"', other, listed.replace("USDC", "USDC2")):
+      [(level, problem)] = self.found(files=files, pages={TOML: toml})
+      self.assertEqual((level, problem), ("error", f"{TOKEN}: {TOML} does not list it"))
+    self.assertEqual(self.found(files=files, pages={TOML: other + listed}), [])
+    self.assertEqual(self.found(files=files, pages={TOML: listed.replace('"', "'")}), [])
+
+  def test_a_contract_among_the_addresses_proves_its_token(self):
+    self.assertEqual(check.contract_of(TOKEN), CONTRACT)
+    self.assertEqual(
+      check.contract_of("yUSDC-GDGTVWSM4MGS4T7Z6W4RPWOCHE2I6RDFCIFZGS3DOA63LWQTRNZNTTFF"),
+      "CDOFW7HNKLUZRLFZST4EW7V3AV4JI5IHMT6BPXXSY2IEFZ4NE5TWU2P4",
+    )
+    self.assertEqual(self.found(pages={TOML: f'ACCOUNTS=["{ACCOUNT}"]'}), [])
+
+  def test_a_token_whose_issuer_names_no_domain(self):
+    files = copy.deepcopy(GOOD)
+    files["projects/circle.json"]["addresses"][:] = [
+      {"address": ACCOUNT, "name": "Circle", "tags": ["issuer"], "source": "https://circle.com/usdc"}
+    ]
+    pages = {"https://circle.com/usdc": ACCOUNT, f"{check.HORIZON}/accounts/{ACCOUNT}": "{}"}
+    [(level, problem)] = self.found(files=files, pages=pages)
+    self.assertEqual(level, "error")
+    self.assertIn("its issuer names no domain", problem)
+
+  def test_a_missing_proof_fails_the_run(self):
+    for page, code in ((ACCOUNT + CONTRACT + OTHER, 0), ("Moved", 1)):
+      answers = {**self.pages, PAGE: page, "https://stellar.org/xlm": page, ISSUE: page}
+      with patch.object(check, "read", lambda: GOOD), patch("builtins.print"):
+        with patch.object(check, "look_up", lambda name, content, look_up=check.look_up: look_up(name, content, lambda url: answers[url].encode())):
+          self.assertEqual(check.main(["sources"]), code)
+          self.assertEqual(check.main(["sources", "reports/12.json"]), code)
+          self.assertEqual(check.main(["sources", "network.json"]), code)
+
+
+class ThePublishedFile(unittest.TestCase):
+  def test_it_holds_what_the_files_say(self):
+    self.assertEqual(
+      build.build(GOOD),
+      {
+        "names": [
+          {"address": ACCOUNT, "name": "Circle", "kind": "issuer", "source": TOML, "project": "circle", "tags": ["issuer"]},
+          {"address": CONTRACT, "name": "USDC token", "kind": "protocol", "source": PAGE, "project": "circle", "tags": ["token"]},
+          {"address": OTHER, "name": "XLM token", "kind": "protocol", "source": "https://stellar.org/xlm"},
+        ],
+        "reports": [
+          {
+            "address": OTHER,
+            "note": "Asked visitors of a copied website to sign away their money.",
+            "source": ISSUE,
+          }
+        ],
+        "projects": [
+          {
+            "id": "circle",
+            "name": "Circle",
+            "kind": "stablecoin",
+            "about": "Makes USDC, a token that follows the price of the US dollar.",
+            "website": "https://www.circle.com",
+            "tokens": [TOKEN],
+          }
+        ],
+      },
+    )
+
+  def test_the_kind_of_a_name(self):
+    account, contract = {"address": ACCOUNT}, {"address": CONTRACT}
+    self.assertEqual(build.kind_of(account, {"kind": "exchange"}), "exchange")
+    self.assertEqual(build.kind_of(account, {"kind": "foundation"}), "foundation")
+    self.assertEqual(build.kind_of({**account, "tags": ["issuer"]}, {"kind": "wallet"}), "issuer")
+    self.assertEqual(build.kind_of(account, {"kind": "wallet"}), "service")
+    self.assertEqual(build.kind_of(contract, {"kind": "defi"}), "protocol")
+    self.assertEqual(build.kind_of(contract, {}), "protocol")
+
+
+if __name__ == "__main__":
+  unittest.main()

@@ -1,0 +1,16 @@
+{
+  "name": "AXIS",
+  "kind": "defi",
+  "about": "People place orders to buy and sell tokens here at the price they choose.",
+  "website": "https://axis.markets/",
+  "docs": "https://axis.markets/docs/",
+  "source_code": "https://github.com/axis-markets",
+  "addresses": [
+    {
+      "address": "CDEXKHTLZ24O7OIKNCUMA6I4KFINHOQQAHZ3RNYUH3THVKAFDLOGAXIS",
+      "name": "AXIS orderbook",
+      "tags": ["market"],
+      "source": "https://axis.markets/docs/developers/networks/"
+    }
+  ]
+}

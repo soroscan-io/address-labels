@@ -1,0 +1,22 @@
+{
+  "name": "Realio",
+  "kind": "rwa",
+  "about": "Turns shares of funds, property and companies into tokens that investors can buy.",
+  "website": "https://realio.fund/",
+  "docs": "https://docs.realio.network/",
+  "source_code": "https://github.com/realiotech",
+  "tokens": ["RIO-GBNLJIYH34UWO5YZFA3A3HD3N76R6DOI33N4JONUOHEEYZYCAYTEJ5AK"],
+  "addresses": [
+    {
+      "address": "GBNLJIYH34UWO5YZFA3A3HD3N76R6DOI33N4JONUOHEEYZYCAYTEJ5AK",
+      "name": "Realio",
+      "tags": ["issuer"],
+      "source": "https://realio.fund/.well-known/stellar.toml"
+    },
+    {
+      "address": "GBRKMQ4IO5UURRRFLGLDIWBOWEF7ENC2BU5PB26ATAQRSWIZALE5EW2L",
+      "name": "Realio",
+      "source": "https://realio.fund/.well-known/stellar.toml"
+    }
+  ]
+}

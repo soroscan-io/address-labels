@@ -1,0 +1,61 @@
+name: Suggest a project
+description: Tell what an organization or a service offers on Stellar, and which addresses are its own
+title: "project: "
+labels: ["project"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: The project. People are not named here.
+      placeholder: "e.g. Kraken"
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Website
+      description: Its own one, not a page about it
+      placeholder: "https://"
+    validations:
+      required: true
+  - type: input
+    id: about
+    attributes:
+      label: What it offers
+      description: One plain sentence that somebody understands who has never heard of it. No praise.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - DeFi, such as swapping, lending or saving
+        - Real-world assets, such as shares of funds
+        - Stablecoin
+        - Payments
+        - Wallet
+        - Exchange
+        - Bridge to other networks
+        - Oracle, brings prices to the network
+        - Tool for developers
+        - Game
+        - Foundation
+    validations:
+      required: true
+  - type: textarea
+    id: addresses
+    attributes:
+      label: Contracts, issuers and accounts
+      description: |
+        Each address with a proof, which is one of these:
+        - a link to a page of the project that shows the address
+        - the domain, when its stellar.toml lists the account and the account has it as home domain
+    validations:
+      required: true
+  - type: textarea
+    id: links
+    attributes:
+      label: More links
+      description: Documentation and source code, when they are public

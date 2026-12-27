@@ -1,0 +1,184 @@
+{
+  "name": "Aquarius",
+  "kind": "defi",
+  "about": "People swap tokens here, add to shared pools for rewards, and vote on where the rewards go.",
+  "website": "https://aqua.network/",
+  "docs": "https://docs.aqua.network/",
+  "source_code": "https://github.com/AquariusDeFi",
+  "tokens": [
+    "AQUA-GBNZILSTVQZ4R7IKQDGHYGY2QXL5QOFJYQMXPKWRRM5PAV7Y4M67AQUA",
+    "ICE-GAXSGZ2JM3LNWOO4WRGADISNMWO4HQLG4QBGUZRKH5ZHL3EQBGX73ICE",
+    "governICE-GAXSGZ2JM3LNWOO4WRGADISNMWO4HQLG4QBGUZRKH5ZHL3EQBGX73ICE",
+    "upvoteICE-GAXSGZ2JM3LNWOO4WRGADISNMWO4HQLG4QBGUZRKH5ZHL3EQBGX73ICE",
+    "dICE-GAXSGZ2JM3LNWOO4WRGADISNMWO4HQLG4QBGUZRKH5ZHL3EQBGX73ICE",
+    "gdICE-GAXSGZ2JM3LNWOO4WRGADISNMWO4HQLG4QBGUZRKH5ZHL3EQBGX73ICE"
+  ],
+  "addresses": [
+    {
+      "address": "CBQDHNBFBZYE4MKPWBSJOPIYLW4SFSXAXUTSXJN76GNKYVYPCKWC6QUK",
+      "name": "Aquarius AMM router",
+      "tags": ["router"],
+      "source": "https://docs.aqua.network/developers/reference/addresses-and-networks"
+    },
+    {
+      "address": "CA4Q2T6FRAFYJYSMDJV7F6B7RL5PS6QS2UOZHBMCT2KSMGQRAAKP2MKO",
+      "name": "Aquarius fee collector factory",
+      "tags": ["factory"],
+      "source": "https://docs.aqua.network/developers/reference/addresses-and-networks"
+    },
+    {
+      "address": "CCAYXH442P45YB2SEJ4Y52HUTNOHNWN3JSGIG7RQ4K5ZB4TUT3KGGUPT",
+      "name": "Aquarius limit orders",
+      "tags": ["market"],
+      "source": "https://docs.aqua.network/developers/reference/addresses-and-networks"
+    },
+    {
+      "address": "CBZX5A64HWVYXGGXSSWGYZZTUYFNGVKLAESK3XOZDJXYKLOY7MTCFAEV",
+      "name": "Aquarius batcher",
+      "source": "https://docs.aqua.network/developers/reference/addresses-and-networks"
+    },
+    {
+      "address": "CAKF7RUCUB2UMES3NVIJ5IPCXBBIY3JEDKXZ4WIOZRPBSHIO6AKDETO6",
+      "name": "Aquarius guard",
+      "source": "https://docs.aqua.network/developers/reference/addresses-and-networks"
+    },
+    {
+      "address": "CA6PUJLBYKZKUEKLZJMKBZLEKP2OTHANDEOWSFF44FTSYLKQPIICCJBE",
+      "name": "Aquarius XLM/USDC pool",
+      "tags": ["pool"],
+      "source": "https://amm-api.aqua.network/pools/CA6PUJLBYKZKUEKLZJMKBZLEKP2OTHANDEOWSFF44FTSYLKQPIICCJBE/"
+    },
+    {
+      "address": "CCNXGPE4AQCSNEBZO3XJDKKDI3CRLYMVS6UWBBTVDLALLWMJEXBORQ2A",
+      "name": "Aquarius xSolvBTC/SolvBTC pool",
+      "tags": ["pool"],
+      "source": "https://amm-api.aqua.network/pools/CCNXGPE4AQCSNEBZO3XJDKKDI3CRLYMVS6UWBBTVDLALLWMJEXBORQ2A/"
+    },
+    {
+      "address": "CBBMQBNHB2FYVZYV7VNHOJHUMTFJLR4PUMRVQYNW6RHIKZO2NQMIBUCV",
+      "name": "Aquarius XLM/USDC concentrated pool",
+      "tags": ["pool"],
+      "source": "https://amm-api.aqua.network/pools/CBBMQBNHB2FYVZYV7VNHOJHUMTFJLR4PUMRVQYNW6RHIKZO2NQMIBUCV/"
+    },
+    {
+      "address": "CD2O2B6PWKXDVFXMHXHQMF25C4TWOSQAENA7DNFR5G27F5CHJ7AJP5F6",
+      "name": "Aquarius XLM/SolvBTC pool",
+      "tags": ["pool"],
+      "source": "https://amm-api.aqua.network/pools/CD2O2B6PWKXDVFXMHXHQMF25C4TWOSQAENA7DNFR5G27F5CHJ7AJP5F6/"
+    },
+    {
+      "address": "CDL5H2BZTIPBPIKJ2NOILZQYZRZE553H3SZX47DDBYEBXSWXIHZLGA2C",
+      "name": "Aquarius XLM/SolvBTC concentrated pool",
+      "tags": ["pool"],
+      "source": "https://amm-api.aqua.network/pools/CDL5H2BZTIPBPIKJ2NOILZQYZRZE553H3SZX47DDBYEBXSWXIHZLGA2C/"
+    },
+    {
+      "address": "CCFGZJTHQZGDZP5PK6WMLKHKJ72ACSVMJGCI2NFR7Q6EAVSKWLJB3ZH3",
+      "name": "Aquarius XLM/yXLM pool",
+      "tags": ["pool"],
+      "source": "https://amm-api.aqua.network/pools/CCFGZJTHQZGDZP5PK6WMLKHKJ72ACSVMJGCI2NFR7Q6EAVSKWLJB3ZH3/"
+    },
+    {
+      "address": "CADMDTCQHSC2GCYPDCYQ7FBYVOXED3E3WGCYJHHT524ZBALM7VYHFS7F",
+      "name": "Aquarius XLM/yXLM concentrated pool",
+      "tags": ["pool"],
+      "source": "https://amm-api.aqua.network/pools/CADMDTCQHSC2GCYPDCYQ7FBYVOXED3E3WGCYJHHT524ZBALM7VYHFS7F/"
+    },
+    {
+      "address": "CDE57N6XTUPBKYYDGQMXX7E7SLNOLFY3JEQB4MULSMR2AKTSAENGX2HC",
+      "name": "Aquarius XLM/AQUA pool",
+      "tags": ["pool"],
+      "source": "https://amm-api.aqua.network/pools/CDE57N6XTUPBKYYDGQMXX7E7SLNOLFY3JEQB4MULSMR2AKTSAENGX2HC/"
+    },
+    {
+      "address": "CA4HTZNY2RBZWEQE5GBMNREZMFRPAZSVJ6OGPC7T3VM7NHRJYFAVID2S",
+      "name": "Aquarius XLM/AQUA concentrated pool",
+      "tags": ["pool"],
+      "source": "https://amm-api.aqua.network/pools/CA4HTZNY2RBZWEQE5GBMNREZMFRPAZSVJ6OGPC7T3VM7NHRJYFAVID2S/"
+    },
+    {
+      "address": "CBDDA5YNDGQA4RB5WCAZLUA6FCZA2RPCOYXIRKP6TBCQCE5SQDXQJQ2D",
+      "name": "Aquarius XLM/EURC concentrated pool",
+      "tags": ["pool"],
+      "source": "https://amm-api.aqua.network/pools/CBDDA5YNDGQA4RB5WCAZLUA6FCZA2RPCOYXIRKP6TBCQCE5SQDXQJQ2D/"
+    },
+    {
+      "address": "CC642QYWXXR2HUZDNJ6KYN5LV5JFPFPT4Q6YNKLZLYEFWZZZ5SJYLA5G",
+      "name": "Aquarius XLM/SHX concentrated pool",
+      "tags": ["pool"],
+      "source": "https://amm-api.aqua.network/pools/CC642QYWXXR2HUZDNJ6KYN5LV5JFPFPT4Q6YNKLZLYEFWZZZ5SJYLA5G/"
+    },
+    {
+      "address": "CA6GAFOJCW4MGQQBUCQUSA3CLIH25G4SNKB2JHYKZCVWZTNW5VXMSC4O",
+      "name": "Aquarius AQUA/USDC pool",
+      "tags": ["pool"],
+      "source": "https://amm-api.aqua.network/pools/CA6GAFOJCW4MGQQBUCQUSA3CLIH25G4SNKB2JHYKZCVWZTNW5VXMSC4O/"
+    },
+    {
+      "address": "CCZC4HGM2BW7TIIS4KBDQEZX67DFZLOL6TZXGUGD6SJZS6IJ5JUAEZZR",
+      "name": "Aquarius ETH/USDC pool",
+      "tags": ["pool"],
+      "source": "https://amm-api.aqua.network/pools/CCZC4HGM2BW7TIIS4KBDQEZX67DFZLOL6TZXGUGD6SJZS6IJ5JUAEZZR/"
+    },
+    {
+      "address": "CDOGKTAHIINHYDL3BUYDVKIQDDJI35IBMLOUHC3AZC6FNJFT5ZC7BYDJ",
+      "name": "Aquarius BTC/ETH pool",
+      "tags": ["pool"],
+      "source": "https://amm-api.aqua.network/pools/CDOGKTAHIINHYDL3BUYDVKIQDDJI35IBMLOUHC3AZC6FNJFT5ZC7BYDJ/"
+    },
+    {
+      "address": "CAC56QNJ2CX456TPC5S4MSOU3DBULG4TGN7AZ2SAYGBLD3GICFMZBIT2",
+      "name": "Aquarius USDGLO/USDC pool",
+      "tags": ["pool"],
+      "source": "https://amm-api.aqua.network/pools/CAC56QNJ2CX456TPC5S4MSOU3DBULG4TGN7AZ2SAYGBLD3GICFMZBIT2/"
+    },
+    {
+      "address": "CB7FKGSTHP75ORTIZGGMVUTQLEMVTSEOI4QORQPCABJSGTAATDFCE2YV",
+      "name": "Aquarius XRF/USDC pool",
+      "tags": ["pool"],
+      "source": "https://amm-api.aqua.network/pools/CB7FKGSTHP75ORTIZGGMVUTQLEMVTSEOI4QORQPCABJSGTAATDFCE2YV/"
+    },
+    {
+      "address": "CCF3BZBCEMCOXJITDPF73QAUFYMXD5DSGWIUFZW4U7Q3DLKD3K3CLZ7N",
+      "name": "Aquarius ICE locker",
+      "tags": ["staking"],
+      "source": "https://raw.githubusercontent.com/AquariusDeFi/aquarius-sdk/main/python/aquarius/networks.py"
+    },
+    {
+      "address": "CCRSZNKO4F3H45B6NPZE2ILXTUP3UAM7PSCNAKLAJO63OYGE2U557UCU",
+      "name": "Aquarius Upvote ICE",
+      "tags": ["token"],
+      "source": "https://raw.githubusercontent.com/AquariusDeFi/aquarius-sdk/main/python/aquarius/networks.py"
+    },
+    {
+      "address": "CDSOORDHX7T4O7MN2OYUFH2ISZC2QJF7WM3KPG7VYVXUD4A5V2STV6ST",
+      "name": "Aquarius Govern ICE",
+      "tags": ["token"],
+      "source": "https://raw.githubusercontent.com/AquariusDeFi/aquarius-sdk/main/python/aquarius/networks.py"
+    },
+    {
+      "address": "CAUIKL3IYGMERDRUN6YSCLWVAKIFG5Q4YJHUKM4S4NJZQIA3BAS6OJPK",
+      "name": "AQUA token",
+      "tags": ["token"],
+      "source": "https://amm-api.aqua.network/pools/CDE57N6XTUPBKYYDGQMXX7E7SLNOLFY3JEQB4MULSMR2AKTSAENGX2HC/"
+    },
+    {
+      "address": "GAXSGZ2JM3LNWOO4WRGADISNMWO4HQLG4QBGUZRKH5ZHL3EQBGX73ICE",
+      "name": "Aquarius",
+      "tags": ["issuer"],
+      "source": "https://aqua.network/.well-known/stellar.toml"
+    },
+    {
+      "address": "GBNZILSTVQZ4R7IKQDGHYGY2QXL5QOFJYQMXPKWRRM5PAV7Y4M67AQUA",
+      "name": "Aquarius",
+      "tags": ["issuer"],
+      "source": "https://aqua.network/.well-known/stellar.toml"
+    },
+    {
+      "address": "CCVNQAKX6JTJVQKOMSEYPW5RAZRWDKSFWEAWCCV5IFPOUQ4VVL2GPDZS",
+      "name": "Aquarius ICE",
+      "tags": ["token"],
+      "source": "https://raw.githubusercontent.com/AquariusDeFi/aquarius-sdk/main/python/aquarius/networks.py"
+    }
+  ]
+}

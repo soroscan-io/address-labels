@@ -1,0 +1,205 @@
+{
+  "name": "Spield",
+  "kind": "defi",
+  "about": "People put in USDC here and know beforehand what they get back on a fixed date.",
+  "website": "https://www.spield.live/",
+  "docs": "https://docs.spield.live/",
+  "addresses": [
+    {
+      "address": "CABEXGWJKJIGOLZVEUIY5PCDFQJMAHGQHK3E3B37PJDVGCPED6NYQVZK",
+      "name": "Spield USTRY Series 2",
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CDJRQ3V27HTSNTRJYRUKAPO5HDYLKCQVHBGQYJ5MOSXSZBYE2ZDHUX4D",
+      "name": "Spield USTRY Series 1",
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CCZVKHKUHHRTAGD6CF5ZSTXNVE657RNUBYXZ5B76S473RIT454EBFCAN",
+      "name": "Spield USTRY Series 2 market",
+      "tags": ["pool"],
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CCDZ4EYDLRO7QJ2RX6WXGX6RZYJ3XYITFXWGWQL37FJNFVB6ACOA45VA",
+      "name": "Spield USTRY Series 2 receipt token",
+      "tags": ["token"],
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CCVL3RJFARKHQJ4RJYFTDVKP4DY3UAJ5A5OIVZDAUDFK2V3OSGRTLFSB",
+      "name": "Spield USTRY Series 2 PT token",
+      "tags": ["token"],
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CCU5B3HFFW2X43DRVTNFCPMYQAONLP2KEG3CJZ7O4RZI7RRR2KHUKQZE",
+      "name": "Spield USTRY Series 2 YT token",
+      "tags": ["token"],
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CBJ34RNSDLZHKTSLMLJ3WLG5R3PZ5U353PWAXK7SVILNDO64PQ5CCTML",
+      "name": "Spield USTRY Series 1 market",
+      "tags": ["pool"],
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CAPA4FAVOO2A4IZMXB7BZGKLPEFVCBNYF4WFIVPNTNVKCHQVPGL7WH6W",
+      "name": "Spield USTRY Series 1 receipt token",
+      "tags": ["token"],
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CCT4HFARRXRRPDF4JJOCJM2Q7MCRJBV4CIDBCNKEQNBNKTA77FV5BKNE",
+      "name": "Spield USTRY Series 1 PT token",
+      "tags": ["token"],
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CASUKGHYC4AZSUOKUKYNRSRVMUG26SIYYZG5QQTUHHXE2K2X5RMAT6FP",
+      "name": "Spield USTRY Series 1 YT token",
+      "tags": ["token"],
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CDAYFUITKOEVBHBRFOVEVFARYBNW3DRUS2WVKUD25ATQ4MZKNBFMEUTD",
+      "name": "Spield Blend USDC Series 3 SR",
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CD3KTKCMQ6OZ6H7T66TDUGCFJZJQMPQFB7ESZGX6ULJONXDFOGUXF2ZR",
+      "name": "Spield Blend USDC Series 3 yield",
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CCPZ64XUKZ43PE2ZYKZTNU6C22NTOYAXEG5C2X277LOXNUAX4MNJO4HM",
+      "name": "Spield Blend USDC Series 3 SR market",
+      "tags": ["pool"],
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CDIBJVASMQJJG6QE4FZO6GWPKRQPYIXCA2MBTBLW6OS7EC5DXNMWVGED",
+      "name": "Spield Blend USDC Series 3 vault",
+      "tags": ["vault"],
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CCQKAYTRIKB6FUI5FLVZZ3SD3ZNFNSWUKLGL2YVODJPOSS2KJFG5XGPJ",
+      "name": "Spield Blend USDC Series 3 router",
+      "tags": ["router"],
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CA5O6ZTY4DN5FSQ3HOZCTHSS35DU3NTVJIGNTGIGQXR5ZZ2ZWTX2IORP",
+      "name": "Spield Blend USDC Series 3 strategy",
+      "tags": ["strategy"],
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CDYL4VN6ZCBOTAOZV4IV2ZMNADY4RKKRCIIVSLS56SWU4Y5Q6RY6Q23P",
+      "name": "Spield Blend USDC Series 3 PT token",
+      "tags": ["token"],
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CDTAPBUE2JWXT4F3PTAFQRYTLC6IF4K736ISGIFNLJQBC7AWAHPU6HWM",
+      "name": "Spield Blend USDC Series 2 SR",
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CAALMLLE4COVQE33RTZOKKFJ3FYEAOONOAGKOUST26P23FE4HX5Q7XZB",
+      "name": "Spield Blend USDC Series 2 yield",
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CC7UQOKGYQLYZY4RALIAPBA4IH2TOMEJENQ6OWWIOSTTUDRZ5VYUERIW",
+      "name": "Spield Blend USDC Series 2 SR market",
+      "tags": ["pool"],
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CA6TSYNLREIBJP37MD6LUPXKXHC6WB5ZK6YD3PTCQUDZ7XDJUD7AN66C",
+      "name": "Spield Blend USDC Series 2 vault",
+      "tags": ["vault"],
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CASPAY3DKWQQSZORJVEF44576OK3DODYOZQ74R4NLZT2YTVBNTO7RQNW",
+      "name": "Spield Blend USDC Series 2 router",
+      "tags": ["router"],
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CDD2HYLUHT2HWI2L2ZMYM4NYPFDZMYDDMYH2V6ZOE32G6KFZMQKKKA24",
+      "name": "Spield Blend USDC Series 2 strategy",
+      "tags": ["strategy"],
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CALAMDCCXSBWPJWOKUH6CHVVQMBPLJBUU4GVPETHY2FLNZGXFI2FNYUB",
+      "name": "Spield Blend USDC Series 2 PT token",
+      "tags": ["token"],
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CCOZ2JGQAPLUOG5RVU3TLPGSS7WA356BWCOEWFBJU44DKHDRZTQPABBS",
+      "name": "Spield Blend USDC Series 1 SR",
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CDILIYN4IXUL5H7PJ4TW3GLZ2U6LIZYX35SNN4BGYZWPIXFLJZEFMRLP",
+      "name": "Spield Blend USDC Series 1 yield",
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CDRQJ7EYKTJV3W4BE2U4HIAWSVZB675MHTCBDGCXMKVR5VCURMNSEZ7O",
+      "name": "Spield Blend USDC Series 1 SR market",
+      "tags": ["pool"],
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CDNRQ4YLW4RA4LB4J4M5S3X4SEXXR3Z6TR7336VKOG3FPX3PBFAMVZ6P",
+      "name": "Spield Blend USDC Series 1 vault",
+      "tags": ["vault"],
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CB7O72TTK7OISNS53HXTLCZ2EAY2F5KKYBPGI7ADSIX5KMPGVVDXAALN",
+      "name": "Spield Blend USDC Series 1 router",
+      "tags": ["router"],
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CAJKHGY3J2XSZHI3TFDFMXJ2GDFFUPUPPTUOP6UOBHSY6FW66J6YYBP7",
+      "name": "Spield Blend USDC Series 1 strategy",
+      "tags": ["strategy"],
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "CBGA2TFTSF236VYPI5TVYQ2Z53DKD6LQHIR5DCGKSNIUJ4NAPNBI6VJM",
+      "name": "Spield Blend USDC Series 1 PT token",
+      "tags": ["token"],
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "GDGTA5KJEWWLI6DR746WOMMCL7L76F5AAKFYG5YIYQ7VPY5WOB4CIOL2",
+      "name": "Spield",
+      "tags": ["issuer"],
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "GBBRKYFRHSDUQ3YQRIFR42GZ4OKFMVKCZN7JYFPESVNSRU3WEE4JPI7Q",
+      "name": "Spield",
+      "tags": ["issuer"],
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    },
+    {
+      "address": "GDNSUOHJIWYXX6HC6ZVDJNLSIBLZMLJYBG7NAN2CRUSXOG4FIDAOH5KN",
+      "name": "Spield",
+      "tags": ["issuer"],
+      "source": "https://docs.spield.live/docs/developers/addresses"
+    }
+  ]
+}

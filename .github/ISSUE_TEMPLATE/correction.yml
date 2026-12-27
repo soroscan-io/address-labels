@@ -6,8 +6,8 @@ body:
   - type: input
     id: address
     attributes:
-      label: Address
-      description: The address of the entry
+      label: Address or project
+      description: Whose entry it is
     validations:
       required: true
   - type: textarea

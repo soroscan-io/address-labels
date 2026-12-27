@@ -1,0 +1,19 @@
+{
+  "name": "Bitfinex",
+  "kind": "exchange",
+  "about": "A company where people buy, sell and lend crypto, running since 2012.",
+  "website": "https://www.bitfinex.com/",
+  "docs": "https://docs.bitfinex.com/docs/introduction",
+  "addresses": [
+    {
+      "address": "GAWPTHY6233GRWZZ7JXDMVXDUDCVQVVQ2SXCSTG3R3CNP5LQPDAHNBKL",
+      "name": "Bitfinex hot wallet",
+      "source": "https://raw.githubusercontent.com/bitfinexcom/pub/main/wallets.txt"
+    },
+    {
+      "address": "GD2TRYZSEGDYSBD65KWLTDWAZEJBT5OBJWBHMBSZAERMOCOJWP7DKJWH",
+      "name": "Bitfinex cold wallet",
+      "source": "https://raw.githubusercontent.com/bitfinexcom/pub/main/wallets.txt"
+    }
+  ]
+}

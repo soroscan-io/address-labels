@@ -1,0 +1,50 @@
+{
+  "name": "XOXNO",
+  "kind": "defi",
+  "about": "People lend tokens to earn interest here, or borrow against what they own.",
+  "website": "https://xoxno.com/",
+  "docs": "https://xoxno.com/docs",
+  "source_code": "https://github.com/XOXNO",
+  "addresses": [
+    {
+      "address": "CAUCMIN5KSXEVZ7NMXR3LZATGD5EFIEUI5XWTFLYRO2R5OTXI22WE5JX",
+      "name": "XOXNO lending controller",
+      "source": "https://xoxno.com/docs/stellar-lending/dev/addresses"
+    },
+    {
+      "address": "CDA3XS2HETVCW5GSRN3FH4X3YJ45IA6DNVSZTEOYDFGOCXQK4ZJG22JM",
+      "name": "XOXNO oracle adapter",
+      "tags": ["oracle"],
+      "source": "https://xoxno.com/docs/stellar-lending/dev/addresses"
+    },
+    {
+      "address": "CBXRNDQMAJFG4VUKMKFEMFS75UUXE2SPSNV4LEEFCSNBCN66PYRWBKXO",
+      "name": "XOXNO central pool",
+      "tags": ["pool"],
+      "source": "https://xoxno.com/docs/stellar-lending/dev/addresses"
+    },
+    {
+      "address": "CC44PEQW7HSEPKAZ5ZRPH2JS5M5KVJXCUBLJ2ZX4E3WCDKMNFILHC2AD",
+      "name": "XOXNO governance",
+      "tags": ["governance"],
+      "source": "https://xoxno.com/docs/stellar-lending/dev/addresses"
+    },
+    {
+      "address": "CAWCSG77AY2W24QZ6ZXLHZU4UXEFHZBM6EI4A4IF7JB5CTY4XND3TI6C",
+      "name": "XOXNO position NFT",
+      "source": "https://xoxno.com/docs/stellar-lending/dev/addresses"
+    },
+    {
+      "address": "CBGUF2G2Q7HCVCWYISDXBHPVBGMYNXA7PG2VET66YBZX6IKOOV27NSMV",
+      "name": "XOXNO price aggregator",
+      "tags": ["oracle"],
+      "source": "https://xoxno.com/docs/stellar-lending/dev/addresses"
+    },
+    {
+      "address": "CCVENFSVCBYDHVOACFZXMNNYVOZ3LKXPZYU5LUI4N7KTXOKRVYD7F3TR",
+      "name": "XOXNO swap aggregator",
+      "tags": ["router"],
+      "source": "https://xoxno.com/docs/stellar-lending/dev/addresses"
+    }
+  ]
+}

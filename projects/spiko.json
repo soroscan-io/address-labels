@@ -1,0 +1,74 @@
+{
+  "name": "Spiko",
+  "kind": "rwa",
+  "about": "Companies and people hold shares of funds of short government bonds here, with interest every day.",
+  "website": "https://www.spiko.io/",
+  "docs": "https://docs.spiko.io/",
+  "source_code": "https://github.com/spiko-tech",
+  "addresses": [
+    {
+      "address": "CBGV2QFQBBGEQRUKUMCPO3SZOHDDYO6SCP5CH6TW7EALKVHCXTMWDDOF",
+      "name": "Spiko EUTBL token",
+      "tags": ["token"],
+      "source": "https://docs.spiko.io/documentation/tokenization/addresses/"
+    },
+    {
+      "address": "CBOOCGZSVRSZFRE4U2NWR2B4RXYVJWRCBTGOUD2JPI2TDJPWMTJX7FZP",
+      "name": "Spiko eurSAFO token",
+      "tags": ["token"],
+      "source": "https://docs.spiko.io/documentation/tokenization/addresses/"
+    },
+    {
+      "address": "CDT3KU6TQZNOHKNOHNAFFDQZDURVC3MSTL4ML7TUTZGNOPBZCLABP4FR",
+      "name": "Spiko UKTBL token",
+      "tags": ["token"],
+      "source": "https://docs.spiko.io/documentation/tokenization/addresses/"
+    },
+    {
+      "address": "CARUUX2FZNPH6DGJOEUFSIUQWYHNL5AVDV7PMVSHWL7OBYIBFC76F4TO",
+      "name": "Spiko USTBL token",
+      "tags": ["token"],
+      "source": "https://docs.spiko.io/documentation/tokenization/addresses/"
+    },
+    {
+      "address": "CBGHLRSX5D5YMBPNK4ZGMUTJUHFIT7YGXGJURM5LFNZ7B6WNSXLGS26M",
+      "name": "Spiko permission manager",
+      "source": "https://docs.spiko.io/documentation/tokenization/addresses/"
+    },
+    {
+      "address": "CAVZK26ERVGKGXLQGEOKPAQGIZS2YKN4BSXOYDMUY365EV66ZNSFEDBS",
+      "name": "Spiko redemption manager",
+      "source": "https://docs.spiko.io/documentation/tokenization/addresses/"
+    },
+    {
+      "address": "CDGSC6BA4TCAOVSFQCUEHDMOIIHYYVNYBT6YEARS4MX3ITAHUINVGQHX",
+      "name": "Spiko SAFO token",
+      "tags": ["token"],
+      "source": "https://docs.spiko.io/documentation/tokenization/addresses/"
+    },
+    {
+      "address": "CAGYRRKPFSWKM6SJOE4QAAVYMOSHMDS5WOQ4T5A2E6XNCU7LZZKUNQKP",
+      "name": "Spiko gbpSAFO token",
+      "tags": ["token"],
+      "source": "https://docs.spiko.io/documentation/tokenization/addresses/"
+    },
+    {
+      "address": "CAJD2IBSP7VO2VYJQUYJSOGPJINTUYV7MQITINXVPTIH3CCLCUENNMW4",
+      "name": "Spiko chfSAFO token",
+      "tags": ["token"],
+      "source": "https://docs.spiko.io/documentation/tokenization/addresses/"
+    },
+    {
+      "address": "CDS2GCAQTNQINSCJUJIVBJXILKBWP5PU7LOBGHMP3X47QCQBFKPMTCNT",
+      "name": "Spiko SPKCC token",
+      "tags": ["token"],
+      "source": "https://docs.spiko.io/documentation/tokenization/addresses/"
+    },
+    {
+      "address": "CDWOB6T7SVSMMQN5V3P2OPTBAXOP7DAZHGVW3PYTZIKHVFKN6TBSXR6A",
+      "name": "Spiko eurSPKCC token",
+      "tags": ["token"],
+      "source": "https://docs.spiko.io/documentation/tokenization/addresses/"
+    }
+  ]
+}

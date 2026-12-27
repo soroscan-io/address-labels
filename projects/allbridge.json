@@ -1,0 +1,22 @@
+{
+  "name": "Allbridge",
+  "kind": "bridge",
+  "about": "Moves USDC and other tokens between Stellar and other networks.",
+  "website": "https://allbridge.io/",
+  "docs": "https://docs-core.allbridge.io/",
+  "source_code": "https://github.com/allbridge-io",
+  "addresses": [
+    {
+      "address": "GALLBRBQHAPW5FOVXXHYWR6J4ZDAQ35BMSNADYGBW25VOUHUYRZM4XIL",
+      "name": "Allbridge",
+      "tags": ["issuer"],
+      "source": "https://allbridge.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "CDV2Z4NVZDZ7UOOIJM6JC75RP3NTQAEBIS2RT7UGGN2OW4JNOZ6XA3IQ",
+      "name": "Allbridge Core CCTP bridge",
+      "tags": ["bridge"],
+      "source": "https://docs-core.allbridge.io/product/allbridge-core-contracts"
+    }
+  ]
+}

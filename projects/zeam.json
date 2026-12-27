@@ -1,0 +1,130 @@
+{
+  "name": "Zeam Money",
+  "kind": "stablecoin",
+  "about": "Issues tokens that follow currencies such as the rand, used to pay and to send money.",
+  "website": "https://www.zeam.money/",
+  "docs": "https://docs.zeam.money/",
+  "tokens": [
+    "ZARZ-GAROH4EV3WVVTRQKEY43GZK3XSRBEYETRVZ7SVG5LHWOAANSMCTJBB3U",
+    "USDZ-GAKTLPC4ZV37SSCITQ5IS5AQ4WPF4CF4VZJQPPAROSGXMYOATF5U6XPR",
+    "XAUZ-GD3MMNHD5U5H732GTLYO7DZVUNGPVP462KVNFO4HALNPP6C7ESQAGOLD",
+    "EURZ-GAM5BKSKTHYS6IE4OUHCISGI6YVH75XIMOCG4RB5TR74KZDJRSNKEURZ",
+    "BTCZ-GAT63G6FINKAES4473ZZZT3SYJVUIXKYBVFBQYQHEZF6EE3VY5AGBTCZ",
+    "GBPZ-GCTG4YT2ZTYRODK5JCXFJ6V7P6HMQ62L27PPG5UGK57VUFDJ7DFDGBPZ",
+    "RCAPS-GAP5YLVKIS5UCT4IPEZASWOHKFSGWCJMWZ3SSIMARADIANT4XBRKGON5",
+    "yZARZ-GDZBAWPUGAJI4CQTO53O6Y33WEZ4IRVDBLDYUY6EKGICP7OK53OYZARZ"
+  ],
+  "addresses": [
+    {
+      "address": "GA2BEREZ5YCSVZ6OWME37DIOFEA7YH4ZLESVER3CMYIQAI24B5HMZMWZ",
+      "name": "Zeam Money",
+      "tags": ["issuer"],
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GA37M2LDWCDWPCHIST3NHF7GTYX55MN7IKXI56LPQ2QRJGSZQV6HCVLI",
+      "name": "Zeam Money",
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GAKTLPC4ZV37SSCITQ5IS5AQ4WPF4CF4VZJQPPAROSGXMYOATF5U6XPR",
+      "name": "Zeam Money",
+      "tags": ["issuer"],
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GAM5BKSKTHYS6IE4OUHCISGI6YVH75XIMOCG4RB5TR74KZDJRSNKEURZ",
+      "name": "Zeam Money",
+      "tags": ["issuer"],
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GAP5YLVKIS5UCT4IPEZASWOHKFSGWCJMWZ3SSIMARADIANT4XBRKGON5",
+      "name": "Zeam Money",
+      "tags": ["issuer"],
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GAROH4EV3WVVTRQKEY43GZK3XSRBEYETRVZ7SVG5LHWOAANSMCTJBB3U",
+      "name": "Zeam Money",
+      "tags": ["issuer"],
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GAT63G6FINKAES4473ZZZT3SYJVUIXKYBVFBQYQHEZF6EE3VY5AGBTCZ",
+      "name": "Zeam Money",
+      "tags": ["issuer"],
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GAVK5PDALDU5JHEOTUSGX3CGYWQ323WLTJHD7NGUSUXWTN74XIYOMURZ",
+      "name": "Zeam Money",
+      "tags": ["issuer"],
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GBBEPUYZBIB6H5WYTJBXXCESNXUBPTQILTCBGCJXJ7SIJ3W52V6IBWPZ",
+      "name": "Zeam Money",
+      "tags": ["issuer"],
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GBD4POYDWBVXJ7YP5KGPIXVNFLBLYCLXXGVX3CIL5CZ7HL2DKSKXTZSZ",
+      "name": "Zeam Money",
+      "tags": ["issuer"],
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GBGS4YM4WVWUGS6T53CIPDFAWCCO66T2RUT5GX6HSNJA2BF76Y33NGNZ",
+      "name": "Zeam Money",
+      "tags": ["issuer"],
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GC6W2P4RBL5IPNVCP2IFRQ7K3PXZ2PMPXVS5E4MIZMAZF64UHSF5KESZ",
+      "name": "Zeam Money",
+      "tags": ["issuer"],
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GCGJOW22JXLVK3DC6YOSENXFEEMMFDNKWNWQYEKKUXSDG7VDIVKAPXPQ",
+      "name": "Zeam Money",
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GCTG4YT2ZTYRODK5JCXFJ6V7P6HMQ62L27PPG5UGK57VUFDJ7DFDGBPZ",
+      "name": "Zeam Money",
+      "tags": ["issuer"],
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GD3MMNHD5U5H732GTLYO7DZVUNGPVP462KVNFO4HALNPP6C7ESQAGOLD",
+      "name": "Zeam Money",
+      "tags": ["issuer"],
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GDK7HJ6ZXDCXB7JFBL7K2PS2YIM76N7WYY6VK7SYO5YXBY7HZJE3MWKZ",
+      "name": "Zeam Money",
+      "tags": ["issuer"],
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GDLTLRHLJBRL2ARGHMGWCKS4FWE3Z6R3KFJNUY44F2AS3ML4USF7GHSZ",
+      "name": "Zeam Money",
+      "tags": ["issuer"],
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GDZBAWPUGAJI4CQTO53O6Y33WEZ4IRVDBLDYUY6EKGICP7OK53OYZARZ",
+      "name": "Zeam Money",
+      "tags": ["issuer"],
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    },
+    {
+      "address": "GDZL62FHKSJCFLX4H5ANAJCQEKOTNSSCLQHHKSSDQSIP23JTUWQVHW7X",
+      "name": "Zeam Money",
+      "source": "https://zeam.money/.well-known/stellar.toml"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Reflector",
+  "kind": "oracle",
+  "about": "Brings prices of currencies and tokens onto Stellar, agreed by several independent operators.",
+  "website": "https://reflector.network/",
+  "docs": "https://reflector.network/docs",
+  "source_code": "https://github.com/reflector-network",
+  "tokens": ["XRF-GCHI6I3X62ND5XUMWINNNKXS2HPYZWKFQBZZYBSMHJ4MIP2XJXSZTXRF"],
+  "addresses": [
+    {
+      "address": "CAFJZQWSED6YAWZU3GWRTOCNPPCGBN32L7QV43XX5LZLFTK6JLN34DLN",
+      "name": "Reflector CEX & DEX oracle",
+      "tags": ["oracle"],
+      "source": "https://orchestrator.reflector.network/config"
+    },
+    {
+      "address": "CALI2BYU2JE6WVRUFYTS6MSBNEHGJ35P4AVCZYF3B6QOE3QKOB2PLE6M",
+      "name": "Reflector mainnet assets oracle",
+      "tags": ["oracle"],
+      "source": "https://orchestrator.reflector.network/config"
+    },
+    {
+      "address": "CBKGPWGKSKZF52CFHMTRR23TBWTPMRDIYZ4O2P5VS65BMHYH4DXMCJZC",
+      "name": "Reflector foreign exchange oracle",
+      "tags": ["oracle"],
+      "source": "https://orchestrator.reflector.network/config"
+    },
+    {
+      "address": "CCRVIC2R4W5XZTVBPQR4UNGZAFSVIFDLD64B6RPX2262F36P4ISEE2F7",
+      "name": "Reflector Beam mainnet assets oracle",
+      "tags": ["oracle"],
+      "source": "https://orchestrator.reflector.network/config"
+    },
+    {
+      "address": "GCHI6I3X62ND5XUMWINNNKXS2HPYZWKFQBZZYBSMHJ4MIP2XJXSZTXRF",
+      "name": "Reflector",
+      "tags": ["issuer"],
+      "source": "https://reflector.network/.well-known/stellar.toml"
+    },
+    {
+      "address": "CBNGTWIVRCD4FOJ24FGAKI6I5SDAXI7A4GWKSQS7E6UYSR4E4OHRI2JX",
+      "name": "Reflector subscriptions",
+      "source": "https://orchestrator.reflector.network/config"
+    },
+    {
+      "address": "CBQSUF57OYX4RIMCZV62DKN6JFOTEKPHIZASMJYOUOCNHGNG2P3XQLSE",
+      "name": "Reflector DAO",
+      "tags": ["governance"],
+      "source": "https://orchestrator.reflector.network/config"
+    },
+    {
+      "address": "CBLLEW7HD2RWATVSMLAGWM4G3WCHSHDJ25ALP4DI6LULV5TU35N2CIZA",
+      "name": "XRF token",
+      "tags": ["token"],
+      "source": "https://orchestrator.reflector.network/config"
+    }
+  ]
+}
