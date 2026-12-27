@@ -1,0 +1,80 @@
+{
+  "name": "K2",
+  "kind": "defi",
+  "about": "People lend tokens for interest here, or borrow against what they put in.",
+  "website": "https://k2lend.com/",
+  "docs": "https://docs.k2lend.com/",
+  "addresses": [
+    {
+      "address": "CCTUJZLYFAW7ZNQD2SXMUZIHBUUJJICYRKWLZJ6SK6TGNAWNXOJIV6J7",
+      "name": "K2 lending router",
+      "source": "https://docs.k2lend.com/contracts"
+    },
+    {
+      "address": "CDHRPTO3NLGQ2CV75LFV6NF6ZMXIPGPID5GTAZTEICBYLMLKJICOMFZK",
+      "name": "K2 kUSDC token",
+      "tags": ["token"],
+      "source": "https://docs.k2lend.com/contracts"
+    },
+    {
+      "address": "CDTHJR27QWKAPCFTZWKP7GTX3RZO7HACVAC2KLCW2RENCMOCI35ORU5K",
+      "name": "K2 kXLM token",
+      "tags": ["token"],
+      "source": "https://docs.k2lend.com/contracts"
+    },
+    {
+      "address": "CA7ELGRS4FNCYJPRZSNLF7NDD6VVOFZKFKMY56VVSG3RMNYTFQNNFUTD",
+      "name": "K2 kPYUSD token",
+      "tags": ["token"],
+      "source": "https://docs.k2lend.com/contracts"
+    },
+    {
+      "address": "CDDTJ7OZU2WZAEZNTUZWIRAE4EMP5CF63M3INFQWTLX4ENMYUFK6RCTX",
+      "name": "K2 kSolvBTC token",
+      "tags": ["token"],
+      "source": "https://docs.k2lend.com/contracts"
+    },
+    {
+      "address": "CBN4GDHRJN7AIARTSTUD3OK7IOCU5V6HTSOTVARFUA5KVE7XSNBZUQG6",
+      "name": "K2 USDC debt ledger",
+      "source": "https://docs.k2lend.com/contracts"
+    },
+    {
+      "address": "CC3OKG4VDLGFBS7V6UTSJVP3YL3A4OLV63EMTNUU3MQ2AOAU4M65H7QG",
+      "name": "K2 XLM debt ledger",
+      "source": "https://docs.k2lend.com/contracts"
+    },
+    {
+      "address": "CAVFE34MWBIXT4AOFXPTI7U7JTLPHKG4YWDDMRXVJOIZKG6HFJW3IHXV",
+      "name": "K2 PYUSD debt ledger",
+      "source": "https://docs.k2lend.com/contracts"
+    },
+    {
+      "address": "CADGKVZKBNLPKFIWDWTRSQAPBWH77H2OPJIF3WGVL7VADVLCXDZ5CSNH",
+      "name": "K2 SolvBTC debt ledger",
+      "source": "https://docs.k2lend.com/contracts"
+    },
+    {
+      "address": "CCHRZE2K5TCERZLDO5IXDUWUKLRPVE72DI3TDF2RP6EQKEW6BNOMQRMU",
+      "name": "K2 price oracle",
+      "tags": ["oracle"],
+      "source": "https://docs.k2lend.com/contracts"
+    },
+    {
+      "address": "CATBSCEN73MFGD4LCCC6SFJHGNEHC2QLSSXFZXFCW3NK45BBPGEYDXOC",
+      "name": "K2 interest model",
+      "source": "https://docs.k2lend.com/contracts"
+    },
+    {
+      "address": "CAAMA46SQXQKHZDWAS2CNZVAX67TOMGBVH3DVSZSMDKKVP25VGTDQIRX",
+      "name": "K2 rewards",
+      "source": "https://docs.k2lend.com/contracts"
+    },
+    {
+      "address": "CCQ4J5VLQHM2ORP4K7GBVAJJPK5SGG23DH4RD7QEHAZDHTN7JNESNXKZ",
+      "name": "K2 treasury",
+      "tags": ["treasury"],
+      "source": "https://docs.k2lend.com/contracts"
+    }
+  ]
+}
