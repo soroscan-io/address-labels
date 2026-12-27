@@ -7,43 +7,93 @@
   "source_code": "https://github.com/PeridotFinance",
   "addresses": [
     {
-      "address": "CCVUFGXKFVPAHWMMDDL6HXKUN2B2G73Z27VRM3WXZBBSQEUTNLI6YPEX",
+      "address": "CBMRS7LK6HIZHHPXZTRJLVWZ4HOKJDMZAZ3FKDNFHZKGHXEGN72IJ7RK",
       "name": "Peridot controller",
-      "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/main/peridot-contracts/addresses.md"
+      "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/14a2aba042552bffe3d01c2d4dbbc338525b60e4/peridot-contracts/research/stellar-redeployment-20261111/fresh-deployment-manifest.json"
+    },
+    {
+      "address": "CDW3GDNKLUEPPJLEUVGLJSKGYLB3YYDQBUY7NBHJILGQWNN55AYFHY3F",
+      "name": "Peridot USDC vault",
+      "tags": ["vault"],
+      "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/14a2aba042552bffe3d01c2d4dbbc338525b60e4/peridot-contracts/research/stellar-redeployment-20261111/fresh-deployment-manifest.json"
+    },
+    {
+      "address": "CBHMG4CNJO2CRGADUMIO3UJ45C5MTWGCBFECMR6QE2TDDCDBB3N24WMS",
+      "name": "Peridot XLM vault",
+      "tags": ["vault"],
+      "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/14a2aba042552bffe3d01c2d4dbbc338525b60e4/peridot-contracts/research/stellar-redeployment-20261111/fresh-deployment-manifest.json"
+    },
+    {
+      "address": "CAXWP5M2SF74DW22EQAYOXR4ZHN2FO2HGL737KQ2WFPEZTA4Z3W5E2M4",
+      "name": "Peridot EURC vault",
+      "tags": ["vault"],
+      "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/14a2aba042552bffe3d01c2d4dbbc338525b60e4/peridot-contracts/research/stellar-redeployment-20261111/fresh-deployment-manifest.json"
+    },
+    {
+      "address": "CD6OTGA6J6UIEKXTXA5CLPLSJA4VQ5HEOYP3CA375CZEHI3KMIL2OYZC",
+      "name": "Peridot PYUSD vault",
+      "tags": ["vault"],
+      "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/14a2aba042552bffe3d01c2d4dbbc338525b60e4/peridot-contracts/research/stellar-redeployment-20261111/fresh-deployment-manifest.json"
+    },
+    {
+      "address": "CCVUFGXKFVPAHWMMDDL6HXKUN2B2G73Z27VRM3WXZBBSQEUTNLI6YPEX",
+      "name": "Peridot old controller (do not use)",
+      "tags": ["old", "do-not-use"],
+      "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/14a2aba042552bffe3d01c2d4dbbc338525b60e4/peridot-contracts/research/stellar-redeployment-20261111/inventory-public.json"
     },
     {
       "address": "CBU4Y7CJFOUZZE3QBOXTKM54UTUYW3SDJWTNMDGJBNCR5HS5UCEKV3BE",
-      "name": "Peridot XLM vault",
-      "tags": ["vault"],
-      "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/main/peridot-contracts/addresses.md"
+      "name": "Peridot old XLM vault (do not use)",
+      "tags": ["vault", "old", "do-not-use"],
+      "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/14a2aba042552bffe3d01c2d4dbbc338525b60e4/peridot-contracts/research/stellar-redeployment-20261111/inventory-public.json"
     },
     {
       "address": "CBVUJJIJTRJNOORPPCVH72DP7YDCOMDHI6WYKP3WOFVEPSCVP3TBXHIN",
-      "name": "Peridot USDC vault",
-      "tags": ["vault"],
-      "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/main/peridot-contracts/addresses.md"
+      "name": "Peridot old USDC vault (do not use)",
+      "tags": ["vault", "old", "do-not-use"],
+      "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/14a2aba042552bffe3d01c2d4dbbc338525b60e4/peridot-contracts/research/stellar-redeployment-20261111/inventory-public.json"
     },
     {
       "address": "CD3WN3PLW63HFZXE56OTRLMBV46WG54TFPGRL4RDQ43HQTTWVB4RPO3G",
-      "name": "Peridot EURC vault",
-      "tags": ["vault"],
-      "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/main/peridot-contracts/addresses.md"
+      "name": "Peridot old EURC vault (do not use)",
+      "tags": ["vault", "old", "do-not-use"],
+      "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/14a2aba042552bffe3d01c2d4dbbc338525b60e4/peridot-contracts/research/stellar-redeployment-20261111/inventory-public.json"
     },
     {
       "address": "CDNJSOJKURHQUDBO7OHK7Z64R2CNMIAWXENHM24ALK7Y3H56EU6PUOKR",
-      "name": "Peridot token",
-      "tags": ["token"],
-      "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/main/peridot-contracts/addresses.md"
+      "name": "Peridot old token (do not use)",
+      "tags": ["token", "old", "do-not-use"],
+      "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/14a2aba042552bffe3d01c2d4dbbc338525b60e4/peridot-contracts/research/stellar-redeployment-20261111/inventory-public.json"
     },
     {
       "address": "CCPJFBH5WSNZVMCUQCBM4X5334L6ZL3W4Q33XJAK45RCDHJ2JGJ5AP6A",
-      "name": "Peridot XLM interest model",
-      "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/main/peridot-contracts/addresses.md"
+      "name": "Peridot old XLM interest model",
+      "tags": ["old"],
+      "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/14a2aba042552bffe3d01c2d4dbbc338525b60e4/peridot-contracts/research/stellar-redeployment-20261111/inventory-public.json"
     },
     {
       "address": "CCI5LBBNYOASPQ62GIRY54PDEYWWURJB75HNRAFOU4LTOU3XBC73IB5I",
-      "name": "Peridot USDC/EURC interest model",
-      "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/main/peridot-contracts/addresses.md"
+      "name": "Peridot old USDC/EURC interest model",
+      "tags": ["old"],
+      "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/14a2aba042552bffe3d01c2d4dbbc338525b60e4/peridot-contracts/research/stellar-redeployment-20261111/inventory-public.json"
+    },
+    {
+      "address": "CB3WLG4QITFRELACDR74N63VEPICMQ35QW3DSAMF4KCFOITKOJSHH6RW",
+      "name": "Peridot old XLM strategy (do not use)",
+      "tags": ["strategy", "old", "do-not-use"],
+      "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/14a2aba042552bffe3d01c2d4dbbc338525b60e4/peridot-contracts/research/stellar-redeployment-20261111/inventory-public.json"
+    },
+    {
+      "address": "CAQZ7XPUSOSBI66A4RPSNPEBI2EADBMBVUBSW6R2DYWC64QHDM3HKGIN",
+      "name": "Peridot old USDC strategy (do not use)",
+      "tags": ["strategy", "old", "do-not-use"],
+      "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/14a2aba042552bffe3d01c2d4dbbc338525b60e4/peridot-contracts/research/stellar-redeployment-20261111/inventory-public.json"
+    },
+    {
+      "address": "CANCOWOI6R2FZBDLZKUL6BUZJN3VONPZSUUSWFL3KF3MPG5INAF25EKY",
+      "name": "Peridot old PYUSD strategy (do not use)",
+      "tags": ["strategy", "old", "do-not-use"],
+      "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/14a2aba042552bffe3d01c2d4dbbc338525b60e4/peridot-contracts/research/stellar-redeployment-20261111/inventory-public.json"
     }
   ]
 }

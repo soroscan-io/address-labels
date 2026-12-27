@@ -39,6 +39,7 @@ KINDS = [
 ]
 TAGS = [
   "bridge",
+  "do-not-use",
   "factory",
   "governance",
   "issuer",
