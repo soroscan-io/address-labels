@@ -1,0 +1,10 @@
+{
+  "name": "Authline",
+  "kind": "tool",
+  "about": "Adds a token that needs approval to a Stellar account in one step.",
+  "website": "https://authline.io/",
+  "source_code": "https://github.com/theahaco/authline",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/authline-stellar-asset-onboarding-yh4" }
+  ]
+}
