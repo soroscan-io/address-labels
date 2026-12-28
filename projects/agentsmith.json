@@ -1,0 +1,18 @@
+{
+  "name": "AgentSmith",
+  "kind": "tool",
+  "about": "Lets AI agents find paid services and pay for them on Stellar.",
+  "website": "https://agentsmith.xyz/",
+  "docs": "https://docs.agentsmith.xyz/",
+  "source_code": "https://github.com/57blocks/agentsmith-oss",
+  "addresses": [
+    {
+      "address": "CCV4RALFBEE2QLKPK6H5ZX24CYMKIFN3723J5J4TMDEFWAFLELGYODNI",
+      "name": "AgentSmith kernel",
+      "source": "https://docs.agentsmith.xyz/llms.txt"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/agentsmith-x402-stellar-facilitator-and-bazaar-discovery-kdw" }
+  ]
+}
