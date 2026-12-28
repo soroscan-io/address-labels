@@ -1,0 +1,9 @@
+{
+  "name": "Fundable",
+  "kind": "payments",
+  "about": "Teams set up payments that repeat or flow steadily, and pay many people at once.",
+  "website": "https://www.fundable.finance/",
+  "funding": [
+    { "program": "scf-build", "round": "#43", "source": "https://communityfund.stellar.org/project/fundable-finance-s16" }
+  ]
+}
