@@ -1,0 +1,24 @@
+{
+  "name": "ACTA",
+  "kind": "app",
+  "about": "Organizations issue digital certificates here that anybody can check.",
+  "website": "https://acta.build/",
+  "docs": "https://docs.acta.build/",
+  "source_code": "https://github.com/ACTA-Team",
+  "addresses": [
+    {
+      "address": "CCWNZ6UMUXCDOVP2TWOPVLI4KP4VY4YF7VKPN6XLYVHNFAT24NDB33CX",
+      "name": "ACTA vault factory",
+      "tags": ["factory"],
+      "source": "https://raw.githubusercontent.com/ACTA-Team/contracts-acta/dev/README.md"
+    },
+    {
+      "address": "CD6LSWW5ZSXOO5WAIHKQLQ262TW7BPI37PNEVMMA273BAPC65NN2AYXQ",
+      "name": "ACTA DID registry",
+      "source": "https://raw.githubusercontent.com/ACTA-Team/contracts-acta/dev/README.md"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#42", "source": "https://communityfund.stellar.org/project/acta-720" }
+  ]
+}
