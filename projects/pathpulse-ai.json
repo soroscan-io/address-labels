@@ -1,0 +1,9 @@
+{
+  "name": "PathPulse.ai",
+  "kind": "app",
+  "about": "Drivers record unsafe roads and traffic offenses with their phones.",
+  "website": "https://pathpulse.ai/",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/pathpulse-ai-77m" }
+  ]
+}
