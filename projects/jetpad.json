@@ -1,0 +1,10 @@
+{
+  "name": "JetPad",
+  "kind": "wallet",
+  "about": "A wallet that people open with an email address, to pay bills, swap and send money.",
+  "website": "https://jetpad.finance/",
+  "funding": [
+    { "program": "scf-build", "round": "#43", "source": "https://communityfund.stellar.org/project/jetpad-l4a" },
+    { "program": "scf-build", "round": "#34", "source": "https://communityfund.stellar.org/project/jetpad-l4a" }
+  ]
+}
