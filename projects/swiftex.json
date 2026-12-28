@@ -1,0 +1,11 @@
+{
+  "name": "SwiftEx",
+  "kind": "wallet",
+  "about": "A wallet and exchange app for Stellar and several other networks.",
+  "website": "https://swiftexchange.io/",
+  "source_code": "https://github.com/SwiftExWallet",
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/swiftex-qxc" },
+    { "program": "scf-build", "round": "#35", "source": "https://communityfund.stellar.org/project/swiftex-0ll" }
+  ]
+}
