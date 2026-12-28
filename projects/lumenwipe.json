@@ -1,0 +1,11 @@
+{
+  "name": "LumenWipe",
+  "kind": "app",
+  "about": "Closes a Stellar account and gives back the XLM that was locked in it.",
+  "website": "https://www.lumenwipe.com/",
+  "docs": "https://docs.lumenwipe.com/",
+  "source_code": "https://github.com/LumenWipe/lumenwipe",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/lumenwipe-u2x" }
+  ]
+}
