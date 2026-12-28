@@ -1,0 +1,34 @@
+{
+  "name": "Alloy",
+  "kind": "defi",
+  "about": "Portfolios of stocks, crypto and other assets in one token that people can redeem.",
+  "website": "https://alloy.neevstack.com/",
+  "source_code": "https://github.com/0xDanomite/alloy-stellar",
+  "addresses": [
+    {
+      "address": "CDV2FJ4J2IIFSUREC5VAHINVCSVZGOMIMXJHA32XD7H2CMY6DNXD6KDM",
+      "name": "Alloy platform",
+      "source": "https://raw.githubusercontent.com/0xDanomite/alloy-stellar/main/README.md"
+    },
+    {
+      "address": "CBO42GCYFZPOM4ITSCKF7DXI7MBL5PMHRL4DBBEZ35HZLOWT76GLZVIC",
+      "name": "Alloy NAV",
+      "source": "https://raw.githubusercontent.com/0xDanomite/alloy-stellar/main/README.md"
+    },
+    {
+      "address": "CAIJVJBRUVJZFCN2TFCV6LTPZNMCJC62IP6ZDIFXFAMHUW5YMYYCC7UB",
+      "name": "Alloy Stellar Treasury aTRSY",
+      "tags": ["token"],
+      "source": "https://raw.githubusercontent.com/0xDanomite/alloy-stellar/main/README.md"
+    },
+    {
+      "address": "CCIQFFLE5X3T3SWWOET2N2LIPQLEUDTGLOGCDCBPDOM67ARH6A26MKG5",
+      "name": "Alloy Treasury + BENJI aBENJI",
+      "tags": ["token"],
+      "source": "https://raw.githubusercontent.com/0xDanomite/alloy-stellar/main/README.md"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#46", "source": "https://communityfund.stellar.org/project/alloy-f1e" }
+  ]
+}
