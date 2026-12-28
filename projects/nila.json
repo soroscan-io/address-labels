@@ -50,5 +50,8 @@
       "tags": ["issuer"],
       "source": "https://nila.land/audit/facts.txt"
     }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/nila-fwc" }
   ]
 }

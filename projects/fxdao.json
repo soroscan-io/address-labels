@@ -66,5 +66,9 @@
       "tags": ["treasury"],
       "source": "https://fxdao.io/docs/addresses/"
     }
+  ],
+  "funding": [
+    { "program": "scf-liquidity", "round": "Q3 2025", "source": "https://communityfund.stellar.org/project/fxdao-xov" },
+    { "program": "scf-legacy", "round": "#13", "source": "https://communityfund.stellar.org/project/fxdao-xov" }
   ]
 }

@@ -180,5 +180,10 @@
       "tags": ["token"],
       "source": "https://raw.githubusercontent.com/AquariusDeFi/aquarius-sdk/main/python/aquarius/networks.py"
     }
+  ],
+  "funding": [
+    { "program": "scf-legacy", "round": "#27", "source": "https://communityfund.stellar.org/project/aquarius-l4a" },
+    { "program": "scf-legacy", "round": "#23", "source": "https://communityfund.stellar.org/project/aquarius-l4a" },
+    { "program": "scf-legacy", "round": "#17", "source": "https://communityfund.stellar.org/project/aquarius-l4a" }
   ]
 }

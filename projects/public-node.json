@@ -32,5 +32,9 @@
       "tags": ["treasury"],
       "source": "https://publicnode.org/"
     }
+  ],
+  "funding": [
+    { "program": "scf-legacy", "round": "#13", "source": "https://communityfund.stellar.org/project/public-node-wsz" },
+    { "program": "scf-legacy", "round": "#3", "source": "https://communityfund.stellar.org/project/public-node-wsz" }
   ]
 }

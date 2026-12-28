@@ -16,5 +16,11 @@
       "tags": ["issuer"],
       "source": "https://mykobo.co/.well-known/stellar.toml"
     }
+  ],
+  "funding": [
+    { "program": "scf-legacy", "round": "#26", "source": "https://communityfund.stellar.org/project/mykobo-jjf" },
+    { "program": "scf-legacy", "round": "#24", "source": "https://communityfund.stellar.org/project/mykobo-jjf" },
+    { "program": "scf-legacy", "round": "#23", "source": "https://communityfund.stellar.org/project/mykobo-jjf" },
+    { "program": "scf-legacy", "round": "#16", "source": "https://communityfund.stellar.org/project/mykobo-jjf" }
   ]
 }

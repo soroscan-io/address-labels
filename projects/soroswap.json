@@ -36,5 +36,11 @@
       "tags": ["router", "old"],
       "source": "https://docs.soroswap.finance/aggregator/technical-reference/contracts/aggregator-v3"
     }
+  ],
+  "funding": [
+    { "program": "scf-liquidity", "round": "Q1 2024", "source": "https://communityfund.stellar.org/project/soroswapfinance-yax" },
+    { "program": "scf-legacy", "round": "#21", "source": "https://communityfund.stellar.org/project/soroswapfinance-yax" },
+    { "program": "scf-legacy", "round": "#17", "source": "https://communityfund.stellar.org/project/soroswapfinance-yax" },
+    { "program": "scf-legacy", "round": "#15", "source": "https://communityfund.stellar.org/project/soroswapfinance-yax" }
   ]
 }

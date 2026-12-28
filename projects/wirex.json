@@ -12,5 +12,8 @@
       "tags": ["issuer"],
       "source": "https://wxt.wirexapp.com/.well-known/stellar.toml"
     }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/wirex-vottun-stellar-sdk-a-scalable-development-framework-icl" }
   ]
 }

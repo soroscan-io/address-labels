@@ -22,9 +22,11 @@ from urllib.request import Request, urlopen
 ROOT = Path(__file__).parents[1]
 REPO = "https://github.com/soroscan-io/directory"
 HORIZON = "https://horizon.stellar.org"
+FUND = "https://communityfund.stellar.org/project/"
 NETWORK_ID = hashlib.sha256(b"Public Global Stellar Network ; September 2015").digest()
 
 KINDS = [
+  "app",
   "bridge",
   "defi",
   "exchange",
@@ -33,6 +35,7 @@ KINDS = [
   "oracle",
   "payments",
   "rwa",
+  "service",
   "stablecoin",
   "tool",
   "wallet",
@@ -55,6 +58,14 @@ TAGS = [
   "treasury",
   "vault",
 ]
+
+# how the Stellar Community Fund itself writes the kinds of its awards
+PROGRAMS = {
+  "scf-build": "Build",
+  "scf-legacy": "Legacy",
+  "scf-liquidity": "Liquidity Award",
+  "scf-public-goods": "Public Goods Award",
+}
 
 # many people have a website below these names, so a report needs the full name of the one
 SHARED_HOSTS = [
@@ -160,6 +171,15 @@ PROJECT = {
   "source_code": LINK,
   "tokens": (is_filled, "has to be a list with at least one token"),
   "addresses": ADDRESSES,
+  "funding": (is_filled, "has to be a list with at least one award"),
+}
+AWARD = {
+  "program": one_of(list(PROGRAMS)),
+  "round": (matches(r"#[1-9][0-9]*|Q[1-4] 20[0-9]{2}"), "has to be a round such as #44 or Q4 2026"),
+  "source": (
+    matches(re.escape(FUND) + r"[a-z0-9]+(-[a-z0-9]+)*"),
+    f"has to be the page of the project at the fund, {FUND}NAME",
+  ),
 }
 TOKEN = {"token": (is_token, "has to be a token such as USDC-G..."), "name": TOKEN_NAME}
 NAMED = {
@@ -175,11 +195,14 @@ NAMED = {
 CASE = {"addresses": ADDRESSES, "domains": DOMAINS}
 REPORTED = {"address": ADDRESS, "note": NOTE}
 REPORTED_DOMAIN = {"domain": DOMAIN, "note": NOTE}
-OPTIONAL = {"website", "docs", "source_code", "tokens", "tags", "transaction"}
+OPTIONAL = {"website", "docs", "source_code", "tokens", "tags", "transaction", "funding"}
 
 # for each file, the fields it has and the fields of the entries in its lists
 SHAPES = {
-  r"projects/(?=[^/]{2,40}\.json$)[a-z0-9]+(-[a-z0-9]+)*\.json": (PROJECT, {"tokens": TOKEN, "addresses": NAMED}),
+  r"projects/(?=[^/]{2,40}\.json$)[a-z0-9]+(-[a-z0-9]+)*\.json": (
+    PROJECT,
+    {"tokens": TOKEN, "addresses": NAMED, "funding": AWARD},
+  ),
   r"network\.json": ({"addresses": ADDRESSES}, {"addresses": NAMED}),
   r"reports/[1-9][0-9]*\.json": (CASE, {"addresses": REPORTED, "domains": REPORTED_DOMAIN}),
 }
@@ -226,7 +249,7 @@ def organization_of(project):
 def problems_with_tokens(project):
   """What is wrong with the tokens of a project together, and with the names that wallets would show."""
   tokens = project["tokens"]
-  issuers = {entry["address"] for entry in project["addresses"] if "issuer" in entry.get("tags", [])}
+  issuers = {entry["address"] for entry in project.get("addresses", []) if "issuer" in entry.get("tags", [])}
   problems = [
     f"tokens: the issuer of {entry['token']} is not one of the addresses with the tag issuer"
     for entry in tokens
@@ -257,15 +280,21 @@ def problems_in(name, content):
     if not given or not given <= set(CASE):
       return ["needs addresses, domains or both, and no other field"]
     rules = {field: rule for field, rule in CASE.items() if field in given}
+  if rules is PROJECT and isinstance(content, dict) and "addresses" not in content:
+    if "funding" not in content:
+      return ["needs addresses, or the funding that shows it is real when none is known"]
+    rules = {field: rule for field, rule in PROJECT.items() if field != "addresses"}
   problems = problems_with(content, rules)
   if problems:
     return problems
   for field, rules_of_entry in lists.items():
     for position, entry in enumerate(content.get(field, []), start=1):
       problems += [f"{field}, entry {position}: {problem}" for problem in problems_with(entry, rules_of_entry)]
-  if problems or "tokens" not in content:
+  if problems:
     return problems
-  return problems_with_tokens(content)
+  awards = Counter((award["program"], award["round"]) for award in content.get("funding", []))
+  problems += [f"funding: {' '.join(award)} stands there {count} times" for award, count in awards.items() if count > 1]
+  return problems + (problems_with_tokens(content) if "tokens" in content else [])
 
 
 def read_logos(folder=ROOT):
@@ -302,7 +331,7 @@ def covers(domain, host):
 def hosts_in(content):
   """The websites that a file of names leads to."""
   links = [content[field] for field in ("website", "docs", "source_code") if field in content]
-  links += [entry["source"] for entry in content["addresses"]]
+  links += [entry["source"] for field in ("addresses", "funding") for entry in content.get(field, [])]
   return [urlsplit(link).hostname for link in links]
 
 
@@ -427,6 +456,36 @@ def why_not_listed(token, sources, get=fetch):
   return f"{reason}, and the project shows neither its contract nor its code with its issuer"
 
 
+def round_of(name):
+  """The round of an award in one form: the fund writes #44, Q4 '26 and '24 Q1."""
+  number, quarter, year = (re.search(pattern, name) for pattern in (r"#[0-9]+", r"Q[1-4]", r"(?<=')[0-9]{2}"))
+  if number:
+    return number[0]
+  return f"{quarter[0]} 20{year[0]}" if quarter and year else None
+
+
+def awards_on(page):
+  """The awards that the page of a project at the fund shows as decided, each as its program and round."""
+  parts = re.findall(r'self\.__next_f\.push\(\[1,("(?:[^"\\]|\\.)*")\]\)', page)
+  text = "".join(map(json.loads, parts))
+  start = text.find('{"project":{"id":')
+  if start == -1:
+    raise ValueError("the page has no project in it")
+  project = json.JSONDecoder().raw_decode(text, start)[0]["project"]
+  return {
+    (program, round_of(award["roundName"] or ""))
+    for award in project["submissions"]
+    for program, words in PROGRAMS.items()
+    if words in award["awardType"] and award["status"].startswith("Awarded")
+  }
+
+
+def why_not_awarded(award, get=fetch):
+  """What is missing when a page of the fund should show an award, or None when nothing is."""
+  is_there = (award["program"], award["round"]) in awards_on(get(award["source"]).decode(errors="replace"))
+  return None if is_there else f"{award['source']} does not show the award"
+
+
 def look_up(name, content, get=fetch):
   """
   What the network says about the proofs of a file: an error when one is gone,
@@ -439,6 +498,7 @@ def look_up(name, content, get=fetch):
   claims = [(entry["name"], why_unproven, (entry, content.get("website"))) for entry in entries]
   claims += [(entry["token"], why_not_listed, (entry["token"], sources)) for entry in content.get("tokens", [])]
   claims += [(entry["domain"], why_unshown, (entry["domain"], issue_of(name))) for entry in content.get("domains", [])]
+  claims += [(f"{award['program']} {award['round']}", why_not_awarded, (award,)) for award in content.get("funding", [])]
   for claim, why_wrong, facts in claims:
     try:
       reason = why_wrong(*facts, get)

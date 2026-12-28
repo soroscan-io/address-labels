@@ -12,5 +12,8 @@
       "tags": ["market"],
       "source": "https://axis.markets/docs/developers/networks/"
     }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#42", "source": "https://communityfund.stellar.org/project/axis-kjd" }
   ]
 }

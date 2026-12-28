@@ -54,5 +54,11 @@
       "tags": ["token"],
       "source": "https://orchestrator.reflector.network/config"
     }
+  ],
+  "funding": [
+    { "program": "scf-legacy", "round": "#29", "source": "https://communityfund.stellar.org/project/reflector-5w2" },
+    { "program": "scf-legacy", "round": "#26", "source": "https://communityfund.stellar.org/project/reflector-5w2" },
+    { "program": "scf-legacy", "round": "#20", "source": "https://communityfund.stellar.org/project/reflector-5w2" },
+    { "program": "scf-legacy", "round": "#15", "source": "https://communityfund.stellar.org/project/reflector-5w2" }
   ]
 }

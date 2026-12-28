@@ -18,5 +18,11 @@
       "tags": ["governance"],
       "source": "https://raw.githubusercontent.com/Consulting-Manao/tansu/14d1f66e0a25357c37a64733cf8e39774ea66c40/deployments/tansu-executor-mainnet"
     }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#30", "source": "https://communityfund.stellar.org/project/tansu-soroban-versioning-duk" },
+    { "program": "scf-public-goods", "round": "Q4 2026", "source": "https://communityfund.stellar.org/project/tansu-soroban-versioning-duk" },
+    { "program": "scf-public-goods", "round": "Q3 2026", "source": "https://communityfund.stellar.org/project/tansu-soroban-versioning-duk" },
+    { "program": "scf-legacy", "round": "#28", "source": "https://communityfund.stellar.org/project/tansu-soroban-versioning-duk" }
   ]
 }

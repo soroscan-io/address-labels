@@ -12,5 +12,8 @@
       "tags": ["issuer"],
       "source": "https://app.glodollar.org/.well-known/stellar.toml"
     }
+  ],
+  "funding": [
+    { "program": "scf-legacy", "round": "#21", "source": "https://communityfund.stellar.org/project/glo-dollar-nkh" }
   ]
 }

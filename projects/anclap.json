@@ -19,5 +19,10 @@
       "tags": ["issuer"],
       "source": "https://api.anclap.com/.well-known/stellar.toml"
     }
+  ],
+  "funding": [
+    { "program": "scf-legacy", "round": "#26", "source": "https://communityfund.stellar.org/project/anclap-r4u" },
+    { "program": "scf-legacy", "round": "#17", "source": "https://communityfund.stellar.org/project/anclap-r4u" },
+    { "program": "scf-legacy", "round": "#7", "source": "https://communityfund.stellar.org/project/anclap-r4u" }
   ]
 }
