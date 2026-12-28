@@ -1,0 +1,11 @@
+{
+  "name": "Upesa",
+  "kind": "wallet",
+  "about": "A wallet for payments in several currencies, with bills and other services.",
+  "website": "https://upesa.app/",
+  "funding": [
+    { "program": "scf-build", "round": "#42", "source": "https://communityfund.stellar.org/project/liquid-by-upesa-dvq" },
+    { "program": "scf-build", "round": "#35", "source": "https://communityfund.stellar.org/project/upesa-formerly-utoken-pbs" },
+    { "program": "scf-legacy", "round": "#28", "source": "https://communityfund.stellar.org/project/upesa-formerly-utoken-pbs" }
+  ]
+}
