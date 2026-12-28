@@ -1,0 +1,30 @@
+{
+  "name": "Principal",
+  "kind": "defi",
+  "about": "Splits assets on Stellar that earn a yield into the asset and its future yield.",
+  "website": "https://principalmarket.fi/",
+  "source_code": "https://github.com/principal-Protocol-org/principal",
+  "addresses": [
+    {
+      "address": "CCM4QQUKTD2CUTRSNNI6OO4JHYEF7MHKBMKSM5JYJNFLKSTAZBQD7QF5",
+      "name": "Principal router",
+      "tags": ["router"],
+      "source": "https://principalmarket.fi/app"
+    },
+    {
+      "address": "CDYH7UV24XS7G7MDRTBJUS4PJNKKUXTLUUTL67MR5CYJAXSPPHNWS65T",
+      "name": "Principal factory",
+      "tags": ["factory"],
+      "source": "https://principalmarket.fi/app"
+    },
+    {
+      "address": "CCKXG4HSVH57AQTYJDNNXHQBCGNH6KRFNMCMATTMYFUX2TDQ7GD5K7IT",
+      "name": "Principal oracle",
+      "tags": ["oracle"],
+      "source": "https://principalmarket.fi/app"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/principal-vzt" }
+  ]
+}
