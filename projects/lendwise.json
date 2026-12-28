@@ -1,0 +1,11 @@
+{
+  "name": "LendWise",
+  "kind": "app",
+  "about": "Compares interest rates of lending markets on several networks.",
+  "website": "https://lendwise.fi/",
+  "docs": "https://lendwise.fi/docs",
+  "source_code": "https://github.com/lendwise-fi",
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/lendwise-snq" }
+  ]
+}
