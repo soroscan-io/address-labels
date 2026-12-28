@@ -1,0 +1,9 @@
+{
+  "name": "Element Pay",
+  "kind": "payments",
+  "about": "Companies in Africa collect and pay out money by mobile money, banks and stablecoins.",
+  "website": "https://www.elementpay.net/",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/elementpay-hq1" }
+  ]
+}
