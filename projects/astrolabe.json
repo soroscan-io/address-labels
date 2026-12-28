@@ -1,0 +1,9 @@
+{
+  "name": "Astrolabe",
+  "kind": "tool",
+  "about": "An explorer that shows accounts, transactions and contracts on Stellar in readable form.",
+  "website": "https://www.astrostellar.xyz/",
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/astrolabe-bzg" }
+  ]
+}
