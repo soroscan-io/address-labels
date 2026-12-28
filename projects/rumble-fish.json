@@ -1,0 +1,12 @@
+{
+  "name": "Rumble Fish",
+  "kind": "service",
+  "about": "A software company that makes Soroban Scan, an explorer for Stellar contracts.",
+  "website": "https://www.rumblefish.dev/",
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/rumble-fish-software-development-rfp-6z9" },
+    { "program": "scf-build", "round": "#42", "source": "https://communityfund.stellar.org/project/rumble-fish-software-development-rfp-6z9" },
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/rumble-fish-software-development-rfp-6z9" },
+    { "program": "scf-public-goods", "round": "Q4 2026", "source": "https://communityfund.stellar.org/project/rumble-fish-software-development-rfp-6z9" }
+  ]
+}
