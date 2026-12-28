@@ -3,6 +3,7 @@
   "kind": "rwa",
   "about": "People buy wine before it is made, and can resell the certificates for the bottles.",
   "website": "https://terwa.io/",
+  "source_code": "https://github.com/BTC-Wine/Terwa-rwa-vault",
   "tokens": [
     { "token": "TERWA2025-GD2UISFUP2PTKHVAUJI634FWG5VV6ORAQOHPPQ2AWJWA3YDYI4EUMH73", "name": "TERWA 2025" },
     { "token": "TERWA2026-GD2UISFUP2PTKHVAUJI634FWG5VV6ORAQOHPPQ2AWJWA3YDYI4EUMH73", "name": "TERWA 2026" },
@@ -17,10 +18,86 @@
   ],
   "addresses": [
     {
+      "address": "CCJ2LYSEEOST7QVGLOH3ROWQLWP7GUBAXR425UCP4ZO4MM2FLWVH2H73",
+      "name": "TERWA sale",
+      "source": "https://github.com/BTC-Wine/Terwa-rwa-vault/blob/main/MILESTONE-3.md"
+    },
+    {
+      "address": "CA24OHGD3MZFIHMU22UX32VLA7Z23R6JKQEH3PU2HHDAZ4IVWCM5D7PL",
+      "name": "TERWA vault 2025",
+      "tags": ["vault"],
+      "source": "https://github.com/BTC-Wine/Terwa-rwa-vault/blob/main/MILESTONE-3.md"
+    },
+    {
+      "address": "CDOY5MLDJGZ4FMNH3S6V7IFXUGJMLUEAD5KMJ55PXJ7RUX4VZ3CE5BDL",
+      "name": "TERWA vault 2026",
+      "tags": ["vault"],
+      "source": "https://github.com/BTC-Wine/Terwa-rwa-vault/blob/main/MILESTONE-3.md"
+    },
+    {
+      "address": "CDQ35EOXAOZUFCYCYAI36QI2TH4SCYBMLT3IO4GIQRZE7OKPOT6JTZXK",
+      "name": "TERWA vault 2027",
+      "tags": ["vault"],
+      "source": "https://github.com/BTC-Wine/Terwa-rwa-vault/blob/main/MILESTONE-3.md"
+    },
+    {
+      "address": "CCVVODGIFWHHG2VFWK63SBUXL3BC6UKOUUNFNVDHWPOZL6DGM7EFC26B",
+      "name": "TERWA vault 2028",
+      "tags": ["vault"],
+      "source": "https://github.com/BTC-Wine/Terwa-rwa-vault/blob/main/MILESTONE-3.md"
+    },
+    {
+      "address": "CAKHPCTMTXU2MOC34OKVBK3HOE667AQEEHKAGOLABZWT2B7GXEGKN26A",
+      "name": "TERWA vault 2029",
+      "tags": ["vault"],
+      "source": "https://github.com/BTC-Wine/Terwa-rwa-vault/blob/main/MILESTONE-3.md"
+    },
+    {
       "address": "GD2UISFUP2PTKHVAUJI634FWG5VV6ORAQOHPPQ2AWJWA3YDYI4EUMH73",
       "name": "TERWA",
       "tags": ["issuer"],
       "source": "https://terwa.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "GAKXGZTGETACR2ABVZC75GDUD36SBITKXU5VVWSAYBJEZ46QYVGWFWND",
+      "name": "TERWA admin",
+      "tags": ["governance"],
+      "source": "https://github.com/BTC-Wine/Terwa-rwa-vault/blob/main/MILESTONE-3.md"
+    },
+    {
+      "address": "CDIXTOEO364UK6EF2N3XI66RGMACLDG75OLYS4P6M4VHJY3TQUAZRNCT",
+      "name": "TERWA pilot sale",
+      "source": "https://github.com/BTC-Wine/Terwa-rwa-vault/blob/main/MILESTONE-3.md"
+    },
+    {
+      "address": "CCYE3TJ6KNZKCQTF72BR6JHDAZLKB74MQCMJV2M2VRDTFQCKAMWF32TG",
+      "name": "TERWA pilot vault 2025",
+      "tags": ["vault"],
+      "source": "https://github.com/BTC-Wine/Terwa-rwa-vault/blob/main/MILESTONE-3.md"
+    },
+    {
+      "address": "CDJXKJY55Q2FE2OGFUOGV3ZREB5JOU7OJ6EDMAQOJXRRUU622JNULX7P",
+      "name": "TERWA pilot vault 2026",
+      "tags": ["vault"],
+      "source": "https://github.com/BTC-Wine/Terwa-rwa-vault/blob/main/MILESTONE-3.md"
+    },
+    {
+      "address": "CCGDBZ5YWSIHD5VAF5PTDPI6T43JQEUHNBOWDKI3ZCCKHZOCVYIWP5XS",
+      "name": "TERWA pilot vault 2027",
+      "tags": ["vault"],
+      "source": "https://github.com/BTC-Wine/Terwa-rwa-vault/blob/main/MILESTONE-3.md"
+    },
+    {
+      "address": "CBB7G3AYBG46FRPPKCYF7HFW5EMVVXMGFUMGN7DRXBV3DSXWQXLTJRME",
+      "name": "TERWA pilot vault 2028",
+      "tags": ["vault"],
+      "source": "https://github.com/BTC-Wine/Terwa-rwa-vault/blob/main/MILESTONE-3.md"
+    },
+    {
+      "address": "CCFJ5NYUZBTBLIZI7IUTKNMT5WJSAZNSGXYQEA7QV23BHB5ADM7LBUF7",
+      "name": "TERWA pilot vault 2029",
+      "tags": ["vault"],
+      "source": "https://github.com/BTC-Wine/Terwa-rwa-vault/blob/main/MILESTONE-3.md"
     },
     {
       "address": "GCLQ5XFGEMIEMHXARNFHOEJ73KXN7FTZRDUDSX443R4RS765TRVROA2D",
