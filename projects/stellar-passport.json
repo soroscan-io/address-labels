@@ -1,0 +1,10 @@
+{
+  "name": "Stellar Passport",
+  "kind": "app",
+  "about": "People collect stamps at Stellar events and keep them as a record.",
+  "website": "https://stellarpassport.xyz/",
+  "docs": "https://stellarpassport.xyz/docs",
+  "funding": [
+    { "program": "scf-build", "round": "#40", "source": "https://communityfund.stellar.org/project/stellar-passport-bgn" }
+  ]
+}
