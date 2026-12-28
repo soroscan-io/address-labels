@@ -4,7 +4,7 @@
   "about": "A dollar token whose interest goes to projects that build on Stellar.",
   "website": "https://coopstable.app/",
   "source_code": "https://github.com/BreadchainCoop/coopstable-contracts",
-  "tokens": ["CUSD-GB4E4EA26SXUJSFJTMFCVGVNEKWGNQ44MLFRHHXWQHQ54RD7KQTYBNSR"],
+  "tokens": [{ "token": "CUSD-GB4E4EA26SXUJSFJTMFCVGVNEKWGNQ44MLFRHHXWQHQ54RD7KQTYBNSR", "name": "Coopstable cUSD Token" }],
   "addresses": [
     {
       "address": "GB4E4EA26SXUJSFJTMFCVGVNEKWGNQ44MLFRHHXWQHQ54RD7KQTYBNSR",

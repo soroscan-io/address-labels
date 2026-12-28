@@ -1,4 +1,5 @@
 import copy
+import io
 import json
 import re
 import tempfile
@@ -6,6 +7,8 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 from urllib.error import HTTPError
+from urllib.parse import unquote
+from urllib.response import addinfourl
 
 import build
 import check
@@ -24,7 +27,7 @@ GOOD = {
     "kind": "stablecoin",
     "about": "Makes USDC, a token that follows the price of the US dollar.",
     "website": "https://www.circle.com",
-    "tokens": [TOKEN],
+    "tokens": [{"token": TOKEN, "name": "USD Coin"}],
     "addresses": [
       {"address": ACCOUNT, "name": "Circle", "tags": ["issuer"], "source": TOML},
       {"address": CONTRACT, "name": "USDC token", "tags": ["token"], "source": PAGE},
@@ -84,16 +87,7 @@ class TheFiles(unittest.TestCase):
       "website": ["circle.com", "http://circle.com", "javascript:alert(1)", None],
       "docs": ["https://circle"],
       "source_code": ["https://github.com/circle fin"],
-      "tokens": [
-        [],
-        TOKEN,
-        ["USDC"],
-        [f"USDC-{CONTRACT}"],
-        [f"USDC-{ACCOUNT[:-1]}"],
-        [f"US DC-{ACCOUNT}"],
-        [TOKEN] * 2,
-        [["USDC"]],
-      ],
+      "tokens": [[], TOKEN, {TOKEN: "USD Coin"}, None],
       "addresses": [[], ACCOUNT, None],
     }
     self.assertEqual(set(wrong), set(check.PROJECT))
@@ -106,6 +100,7 @@ class TheFiles(unittest.TestCase):
 
   def test_every_field_of_an_entry_is_checked(self):
     notes = ["Scam.", "It took the money of its visitors", "Took \u20ac5 from every visitor.", "A" * 201 + "."]
+    names = ["", " ", " Coin", "Coin ", "USD  Coin", "Coin\n", "S&P 500", "Coin (old)", "Circle's", "A \u2022 B", "<b>", "C" * 31, 7]
     wrong = {
       ("projects/circle.json", "addresses"): {
         "address": [ACCOUNT[:-1], "circle.com"],
@@ -113,10 +108,15 @@ class TheFiles(unittest.TestCase):
         "tags": [[], "issuer", ["Issuer"], ["issuer", "issuer"], [["issuer"]], None],
         "source": ["circle.com", "http://circle.com/", "https://circle.com", "javascript:alert(1)"],
       },
+      ("projects/circle.json", "tokens"): {
+        "token": ["USDC", f"USDC-{CONTRACT}", f"USDC-{ACCOUNT[:-1]}", f"US DC-{ACCOUNT}", ["USDC"], None],
+        "name": [*names, None],
+      },
       ("reports/12.json", "addresses"): {"address": [CONTRACT + "A", COPY], "note": notes},
       ("reports/12.json", "domains"): {"domain": ["https://example.com", ACCOUNT], "note": notes},
     }
     self.assertEqual(set(wrong["projects/circle.json", "addresses"]), set(check.NAMED))
+    self.assertEqual(set(wrong["projects/circle.json", "tokens"]), set(check.TOKEN))
     self.assertEqual(set(wrong["reports/12.json", "addresses"]), set(check.REPORTED))
     self.assertEqual(set(wrong["reports/12.json", "domains"]), set(check.REPORTED_DOMAIN))
     for (name, place), fields in wrong.items():
@@ -189,6 +189,7 @@ class TheFiles(unittest.TestCase):
   def test_only_some_fields_can_be_left_out(self):
     for rules, name, take in (
       (check.PROJECT, "projects/circle.json", lambda file: file),
+      (check.TOKEN, "projects/circle.json", lambda file: file["tokens"][0]),
       (check.NAMED, "network.json", lambda file: file["addresses"][0]),
       (check.REPORTED, "reports/12.json", lambda file: file["addresses"][0]),
       (check.REPORTED_DOMAIN, "reports/12.json", lambda file: file["domains"][0]),
@@ -202,6 +203,7 @@ class TheFiles(unittest.TestCase):
   def test_an_unknown_field_is_a_problem(self):
     self.assertEqual(len(problems(damaged("projects/circle.json", logo="circle.svg"))), 1)
     self.assertEqual(len(problems(damaged("reports/12.json", source="https://example.com/"))), 1)
+    self.assertEqual(len(problems(damaged_entry("projects/circle.json", "tokens", decimals=7))), 1)
     self.assertEqual(len(problems(damaged_entry("network.json", "addresses", project="circle"))), 1)
     self.assertEqual(len(problems(damaged_entry("reports/12.json", "domains", source=ISSUE))), 1)
     self.assertEqual(len(check.problems_in("network.json", [ACCOUNT])), 1)
@@ -223,6 +225,49 @@ class TheFiles(unittest.TestCase):
       problems(files),
       [("projects/circle.json", f"tokens: the issuer of {TOKEN} is not one of the addresses with the tag issuer")],
     )
+
+  def test_a_token_needs_a_name(self):
+    [(_, problem)] = problems(damaged("projects/circle.json", tokens=[TOKEN]))
+    self.assertEqual(problem, "tokens, entry 1: needs exactly these fields: token, name")
+    for name in ("X", "USDC", "U.S. Dollar", "NVIDIA - Robinhood Token", "1:1 EUR/USD, old", "C" * 30):
+      self.assertEqual(problems(damaged_entry("projects/circle.json", "tokens", name=name)), [], name)
+
+  def test_a_token_and_a_name_stand_there_once(self):
+    [dollar], euro = GOOD["projects/circle.json"]["tokens"], {"token": f"EURC-{ACCOUNT}", "name": "Euro Coin"}
+    self.assertEqual(problems(damaged("projects/circle.json", tokens=[dollar, euro])), [])
+    for other, reason in (
+      ({**euro, "token": TOKEN}, f"the token {TOKEN} stands there 2 times"),
+      ({**euro, "name": "USD Coin"}, "the name USD Coin stands there 2 times"),
+    ):
+      found = problems(damaged("projects/circle.json", tokens=[dollar, other]))
+      self.assertEqual(found, [("projects/circle.json", f"tokens: {reason}")])
+
+  def test_wallets_can_show_the_names_of_a_token_and_its_project(self):
+    kale = "https://www.kale.example/farm"
+    for name, website, token, shown in (
+      ("Circle", kale, "USD Coin", ("USD Coin", "Circle")),
+      ("KALE", kale, "Greens", ("Greens", "KALE, kale.example")),
+      ("Kales", kale, "KALE", ("KALE, Kales", "Kales")),
+    ):
+      files = damaged("projects/circle.json", name=name, website=website, tokens=[{"token": TOKEN, "name": token}])
+      self.assertEqual(problems(files), [])
+      project = files["projects/circle.json"]
+      self.assertEqual((check.in_wallets(token, name), check.organization_of(project)), shown)
+    for name, website, token, shown in (
+      ("A & B Trust", kale, "USD Coin", "A & B Trust"),
+      ("C" * 31, kale, "USD Coin", "C" * 31),
+      ("KALE", f"https://{'farm.' * 5}example", "Greens", f"KALE, {'farm.' * 5}example"),
+      ("C" * 26, kale, "USD", f"USD, {'C' * 26}"),
+    ):
+      files = damaged("projects/circle.json", name=name, website=website, tokens=[{"token": TOKEN, "name": token}])
+      [(_, problem)] = problems(files)
+      self.assertTrue(problem.startswith(f"wallets would show {shown!r}, which has to be "), problem)
+      del files["projects/circle.json"]["tokens"]
+      self.assertEqual(problems(files), [])
+    files = damaged("projects/circle.json", name="KALE")
+    del files["projects/circle.json"]["website"]
+    [(_, problem)] = problems(files)
+    self.assertTrue(problem.startswith("wallets would show 'KALE, ', which has to be "), problem)
 
   def test_an_address_has_one_name_and_one_report(self):
     self.assertEqual(check.problems_between(GOOD), [])
@@ -296,6 +341,17 @@ class TheFiles(unittest.TestCase):
     ):
       with patch.object(check, "read", lambda files=files: files), patch.object(check, "read_logos", dict), patch("builtins.print"):
         self.assertEqual(check.main([]), code)
+
+  def test_a_wrong_file_is_named_also_when_there_are_logos(self):
+    for content, reason in (
+      (ValueError("no comma"), "is not JSON: no comma"),
+      ({**GOOD["projects/circle.json"], "tokens": [TOKEN]}, "tokens, entry 1: needs exactly these fields: token, name"),
+    ):
+      files = {**GOOD, "projects/circle.json": content}
+      with patch.object(check, "read", lambda files=files: files), patch("builtins.print") as printed:
+        with patch.object(check, "read_logos", lambda: {"logos/circle.png": png()}):
+          self.assertEqual(check.main([]), 1)
+      self.assertEqual(printed.call_args_list[0].args, (f"::error file=projects/circle.json::{reason}",))
 
   def test_the_readme_explains_every_word(self):
     readme = (check.ROOT / "README.md").read_text()
@@ -508,6 +564,7 @@ class ThePublishedFile(unittest.TestCase):
             "about": "Makes USDC, a token that follows the price of the US dollar.",
             "website": "https://www.circle.com",
             "tokens": [TOKEN],
+            "token_names": {TOKEN: "USD Coin"},
           }
         ],
       },
@@ -534,6 +591,12 @@ class ThePublishedFile(unittest.TestCase):
       project["token_logos"], {TOKEN: f"https://soroscan-io.github.io/directory/logos/{TOKEN}.png"}
     )
 
+  def test_only_a_project_with_tokens_has_names_of_them(self):
+    files = copy.deepcopy(GOOD)
+    del files["projects/circle.json"]["tokens"]
+    [project] = build.build(files)["projects"]
+    self.assertEqual({"tokens", "token_names"} & set(project), set())
+
   def test_the_kind_of_a_name(self):
     account, contract = {"address": ACCOUNT}, {"address": CONTRACT}
     self.assertEqual(build.kind_of(account, {"kind": "exchange"}), "exchange")
@@ -542,6 +605,194 @@ class ThePublishedFile(unittest.TestCase):
     self.assertEqual(build.kind_of(account, {"kind": "wallet"}), "service")
     self.assertEqual(build.kind_of(contract, {"kind": "defi"}), "protocol")
     self.assertEqual(build.kind_of(contract, {}), "protocol")
+
+
+def first_list(files=GOOD, logos=()):
+  return build.asset_list(build.build(files, logos), lambda: None)
+
+
+def with_tokens(count):
+  tokens = [{"token": f"T{number}-{ACCOUNT}", "name": f"Token {number}"} for number in range(count)]
+  return damaged("projects/circle.json", tokens=tokens)
+
+
+class TheListForWallets(unittest.TestCase):
+  # what the schema of SEP-42 allows
+  limits = {
+    "code": r"[A-Za-z0-9]{1,12}",
+    "issuer": r"G[A-Z0-9]{55}",
+    "contract": r"C[A-Z0-9]{55}",
+    "name": r"[A-Za-z0-9_ .,-@]{5,30}",
+    "org": r"[A-Za-z0-9_ .,-@]{5,30}",
+    "domain": r"([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z0-9][a-z0-9-]{0,61}[a-z0-9]",
+    "icon": r"https://[!-~]+",
+    "comment": r"[ -~]{1,150}",
+  }
+
+  def test_it_holds_what_the_files_say(self):
+    self.assertEqual(
+      first_list(),
+      {
+        "name": "Soroscan token list",
+        "provider": "Soroscan",
+        "description": "Tokens on Stellar, each with a public proof of who its issuer is. A token in this list is not a recommendation.",
+        "version": "1.0",
+        "network": "public",
+        "feedback": "https://github.com/soroscan-io/directory/issues",
+        "assets": [
+          {
+            "code": "USDC",
+            "issuer": ACCOUNT,
+            "contract": CONTRACT,
+            "name": "USD Coin",
+            "org": "Circle",
+            "domain": "circle.com",
+            "decimals": 7,
+            "comment": "Who makes it: https://soroscan.io/project/circle",
+          }
+        ],
+      },
+    )
+
+  def test_the_tokens_of_all_files_fit(self):
+    files = check.read()
+    content = first_list(files, check.read_logos())
+    self.assertLessEqual(len(content["description"]), 150)
+    tokens = [entry["token"] for project in files.values() for entry in project.get("tokens", [])]
+    listed = [f"{asset['code']}-{asset['issuer']}" for asset in content["assets"]]
+    self.assertEqual(listed, [token for token in tokens if token in listed])
+    for asset in content["assets"]:
+      self.assertEqual(asset.pop("decimals"), 7)
+      self.assertLessEqual({"code", "issuer", "contract", "name", "org", "comment"}, set(asset))
+      for field, value in asset.items():
+        self.assertIsNotNone(re.fullmatch(self.limits[field], value), f"{field} {value}")
+
+  def test_a_short_name_is_followed_by_whose_it_is(self):
+    token = {"token": TOKEN, "name": "USDC"}
+    [asset] = first_list(damaged("projects/circle.json", name="CIRC", tokens=[token]))["assets"]
+    self.assertEqual((asset["name"], asset["org"]), ("USDC, CIRC", "CIRC, circle.com"))
+
+  def test_the_domain_and_the_picture(self):
+    project, own = "logos/circle.png", f"logos/{TOKEN}.png"
+    for source, logos, domain, icon in (
+      (TOML, [project], "circle.com", None),
+      (TOML, [project, own], "circle.com", own),
+      (PAGE, [project], None, project),
+      (PAGE, [project, own], None, own),
+      (PAGE, [], None, None),
+    ):
+      with self.subTest(source=source, logos=logos):
+        [asset] = first_list(damaged_entry("projects/circle.json", "addresses", source=source), logos)["assets"]
+        self.assertEqual(asset.get("domain"), domain)
+        self.assertEqual(asset.get("icon"), icon and f"https://soroscan-io.github.io/directory/{icon}")
+
+  def test_a_token_that_nobody_should_take_is_not_in_it(self):
+    self.assertEqual(len(first_list()["assets"]), 1)
+    for position, tag in ((0, "issuer"), (1, "token")):
+      for more, count in (("old", 0), ("do-not-use", 0), ("treasury", 1)):
+        files = copy.deepcopy(GOOD)
+        files["projects/circle.json"]["addresses"][position]["tags"] = [tag, more]
+        self.assertEqual(len(first_list(files)["assets"]), count, (tag, more))
+    for address in (ACCOUNT, CONTRACT):
+      files = damaged_entry("reports/12.json", "addresses", address=address)
+      self.assertEqual(first_list(files)["assets"], [], address)
+
+  def test_a_list_that_wallets_would_not_take_stops_the_build(self):
+    self.assertEqual(len(first_list(with_tokens(400))["assets"]), 400)
+    with self.assertRaisesRegex(SystemExit, "would have 600 tokens and [0-9]+ bytes"):
+      first_list(with_tokens(600))
+    with patch.object(build, "text_of", lambda content: ""):
+      self.assertEqual(len(first_list(with_tokens(1000))["assets"]), 1000)
+      with self.assertRaisesRegex(SystemExit, "would have 1001 tokens"):
+        first_list(with_tokens(1001))
+
+  def test_the_version_tells_what_changed(self):
+    dollar, euro = {"token": TOKEN, "name": "USD Coin"}, {"token": f"EURC-{ACCOUNT}", "name": "Euro Coin"}
+    files = damaged("projects/circle.json", tokens=[dollar, euro])
+    old = {**first_list(files), "version": "3.9"}
+
+    def version(files, logos=(), **changes):
+      return build.asset_list(build.build(files, logos), lambda: {**old, **changes})["version"]
+
+    def tokens(*entries):
+      return damaged("projects/circle.json", tokens=list(entries))
+
+    comments = [{**asset, "comment": "Another one"} for asset in old["assets"]]
+    contracts = [{**asset, "contract": OTHER} for asset in old["assets"]]
+    for expected, found in {
+      "nothing": ("3.9", version(files)),
+      "the description": ("3.9", version(files, description="Another one")),
+      "the comments": ("3.9", version(files, assets=comments)),
+      "a token came": ("4.0", version(tokens(dollar, euro, {"token": f"GBPC-{ACCOUNT}", "name": "Pound Coin"}))),
+      "a token went": ("4.0", version(tokens(dollar))),
+      "one went for another": ("4.0", version(tokens(dollar, {**euro, "token": f"EUROC-{ACCOUNT}"}))),
+      "a contract": ("4.0", version(files, assets=contracts)),
+      "a name": ("3.10", version(tokens(dollar, {**euro, "name": "EURC"}))),
+      "a picture": ("3.10", version(files, [f"logos/{TOKEN}.png"])),
+      "the order": ("3.10", version(tokens(euro, dollar))),
+      "the page for reports": ("3.10", version(files, feedback="https://example.com/")),
+    }.items():
+      self.assertEqual(*found, expected)
+
+  def test_the_same_files_give_the_same_bytes(self):
+    first = first_list(with_tokens(5))
+    again = build.asset_list(build.build(with_tokens(5)), lambda: json.loads(build.text_of(first)))
+    self.assertEqual(build.text_of(again), build.text_of(first))
+
+
+class TheListBefore(unittest.TestCase):
+  def setUp(self):
+    self.asked = []
+    self.old = build.text_of({**first_list(), "version": "2.7"}).encode()
+
+  def next_version(self, content, status=200, **headers):
+    """The version after what the site answers, which can also be an error of the network."""
+
+    def urlopen(url, timeout):
+      self.asked.append(url)
+      if isinstance(content, Exception):
+        raise content
+      if status != 200:
+        raise HTTPError(url, status, "No", headers, io.BytesIO(content))
+      return addinfourl(io.BytesIO(content), headers, url, status)
+
+    with patch.object(build, "urlopen", urlopen):
+      return build.asset_list(build.build(GOOD))["version"]
+
+  def test_the_version_follows_the_one_that_is_online(self):
+    self.assertEqual(self.next_version(self.old), "2.7")
+    self.assertEqual(self.next_version(self.old, Age="1"), "2.7")
+    self.assertEqual(self.next_version(self.old.replace(b"USD Coin", b"Dollar Coin"), Age="0"), "2.8")
+
+  def test_the_first_list_has_none_before_it(self):
+    self.assertEqual(self.next_version(b"<!doctype html>", 404, Age="0"), "1.0")
+
+  def test_a_list_that_cannot_be_read_stops_the_build(self):
+    for content, status in (
+      (OSError("timed out"), None),
+      (self.old, 403),
+      (self.old, 503),
+      (b"<!doctype html>", 200),
+      (self.old[:-9], 200),
+      (b"[]", 200),
+      (b"{}", 200),
+      (self.old.replace(b'"2.7"', b"2.7"), 200),
+      (self.old.replace(b'"2.7"', b'"2"'), 200),
+      (self.old.replace(b'"contract"', b'"address"'), 200),
+    ):
+      with self.assertRaisesRegex(SystemExit, "the asset-list.json that is online could not be read"):
+        self.next_version(content, status)
+
+  def test_an_old_copy_from_a_cache_stops_the_build(self):
+    for content, status in ((self.old, 200), (b"<!doctype html>", 404)):
+      with self.assertRaisesRegex(SystemExit, f"the answer has the status {status} and was in a cache for 260 seconds"):
+        self.next_version(content, status, Age="260")
+
+  def test_each_build_spells_the_name_of_the_file_in_another_way(self):
+    for _ in range(20):
+      self.next_version(self.old)
+    self.assertEqual({unquote(url) for url in self.asked}, {"https://soroscan-io.github.io/directory/asset-list.json"})
+    self.assertGreater(len(set(self.asked)), 10)
 
 
 if __name__ == "__main__":

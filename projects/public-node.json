@@ -3,7 +3,7 @@
   "kind": "foundation",
   "about": "A nonprofit that runs nodes which keep Stellar going, paid for by its members.",
   "website": "https://publicnode.org/",
-  "tokens": ["NODE-GA7G44QLBUFKR36BWZN3ZC2IOFE4YAVU7DUOTFUKDDVMHG6VFA4SX4AJ"],
+  "tokens": [{ "token": "NODE-GA7G44QLBUFKR36BWZN3ZC2IOFE4YAVU7DUOTFUKDDVMHG6VFA4SX4AJ", "name": "Public Node" }],
   "addresses": [
     {
       "address": "GCVJ4Z6TI6Z2SOGENSPXDQ2U4RKH3CNQKYUHNSSPYFPNWTLGS6EBH7I2",

@@ -5,7 +5,7 @@
   "website": "https://reflector.network/",
   "docs": "https://reflector.network/docs",
   "source_code": "https://github.com/reflector-network",
-  "tokens": ["XRF-GCHI6I3X62ND5XUMWINNNKXS2HPYZWKFQBZZYBSMHJ4MIP2XJXSZTXRF"],
+  "tokens": [{ "token": "XRF-GCHI6I3X62ND5XUMWINNNKXS2HPYZWKFQBZZYBSMHJ4MIP2XJXSZTXRF", "name": "Reflector XRF token" }],
   "addresses": [
     {
       "address": "CAFJZQWSED6YAWZU3GWRTOCNPPCGBN32L7QV43XX5LZLFTK6JLN34DLN",

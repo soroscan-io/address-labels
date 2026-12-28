@@ -136,6 +136,11 @@ NAME = (
   matches(r"[A-Za-z0-9][A-Za-z0-9 .,&()+:'/-]{1,39}"),
   "has to be 2 to 40 plain characters",
 )
+# the lists that wallets read allow no longer names, and no signs such as & or brackets
+TOKEN_NAME = (
+  matches(r"(?=.{1,30}$)[A-Za-z0-9][A-Za-z0-9.,:/-]*( [A-Za-z0-9.,:/-]+)*"),
+  "has to be at most 30 characters: letters, digits, . , : / - and single spaces between words",
+)
 LINK = (matches(r"https://[a-z0-9.-]+\.[a-z]{2,}(/[!-~]*)?"), "has to be an https link")
 NOTE = (
   matches(r"[A-Z][ -~]{9,198}\."),
@@ -153,9 +158,10 @@ PROJECT = {
   "website": LINK,
   "docs": LINK,
   "source_code": LINK,
-  "tokens": (each_once(is_token), "has to be a list of tokens such as USDC-G..., each one once"),
+  "tokens": (is_filled, "has to be a list with at least one token"),
   "addresses": ADDRESSES,
 }
+TOKEN = {"token": (is_token, "has to be a token such as USDC-G..."), "name": TOKEN_NAME}
 NAMED = {
   "address": ADDRESS,
   "name": NAME,
@@ -172,7 +178,7 @@ OPTIONAL = {"website", "docs", "source_code", "tokens", "tags"}
 
 # for each file, the fields it has and the fields of the entries in its lists
 SHAPES = {
-  r"projects/(?=[^/]{2,40}\.json$)[a-z0-9]+(-[a-z0-9]+)*\.json": (PROJECT, {"addresses": NAMED}),
+  r"projects/(?=[^/]{2,40}\.json$)[a-z0-9]+(-[a-z0-9]+)*\.json": (PROJECT, {"tokens": TOKEN, "addresses": NAMED}),
   r"network\.json": ({"addresses": ADDRESSES}, {"addresses": NAMED}),
   r"reports/[1-9][0-9]*\.json": (CASE, {"addresses": REPORTED, "domains": REPORTED_DOMAIN}),
 }
@@ -205,6 +211,38 @@ def problems_with(entry, rules):
   ]
 
 
+def in_wallets(name, owner):
+  """A name as wallets take it: one below 5 characters is followed by whose it is."""
+  return name if len(name) >= 5 else f"{name}, {owner}"
+
+
+def organization_of(project):
+  """The name of a project as wallets take it."""
+  website = urlsplit(project.get("website", "")).hostname or ""
+  return in_wallets(project["name"], website.removeprefix("www."))
+
+
+def problems_with_tokens(project):
+  """What is wrong with the tokens of a project together, and with the names that wallets would show."""
+  tokens = project["tokens"]
+  issuers = {entry["address"] for entry in project["addresses"] if "issuer" in entry.get("tags", [])}
+  problems = [
+    f"tokens: the issuer of {entry['token']} is not one of the addresses with the tag issuer"
+    for entry in tokens
+    if entry["token"].partition("-")[2] not in issuers
+  ]
+  for field in TOKEN:
+    times = Counter(entry[field] for entry in tokens)
+    problems += [f"tokens: the {field} {value} stands there {count} times" for value, count in times.items() if count > 1]
+  is_right, advice = TOKEN_NAME
+  shown = [organization_of(project), *(in_wallets(entry["name"], project["name"]) for entry in tokens)]
+  return problems + [
+    f"wallets would show {name!r}, which {advice}; one below 5 characters is followed by its project or its website"
+    for name in shown
+    if not is_right(name)
+  ]
+
+
 def problems_in(name, content):
   """Everything that is wrong with one file, in words for whoever wrote it."""
   shape = next((shape for pattern, shape in SHAPES.items() if re.fullmatch(pattern, name)), None)
@@ -224,14 +262,9 @@ def problems_in(name, content):
   for field, rules_of_entry in lists.items():
     for position, entry in enumerate(content.get(field, []), start=1):
       problems += [f"{field}, entry {position}: {problem}" for problem in problems_with(entry, rules_of_entry)]
-  if problems:
+  if problems or "tokens" not in content:
     return problems
-  issuers = {entry["address"] for entry in content.get("addresses", []) if "issuer" in entry.get("tags", [])}
-  return [
-    f"tokens: the issuer of {token} is not one of the addresses with the tag issuer"
-    for token in content.get("tokens", [])
-    if token.partition("-")[2] not in issuers
-  ]
+  return problems_with_tokens(content)
 
 
 def read_logos(folder=ROOT):
@@ -244,7 +277,7 @@ def problems_with_logo(name, data, files):
   transparent parts, so that they stand in a row and can be seen on any page.
   """
   owner, dot, form = name.removeprefix("logos/").rpartition(".")
-  tokens = [token for content in files.values() for token in content.get("tokens", [])]
+  tokens = [entry["token"] for content in files.values() for entry in content.get("tokens", [])]
   if form != "png" or (f"projects/{owner}.json" not in files and owner not in tokens):
     return ["has to be logos/ID.png with the ID of a project, or logos/TOKEN.png with one of its tokens"]
   if data[:8] != b"\x89PNG\r\n\x1a\n" or data[12:16] != b"IHDR":
@@ -384,7 +417,7 @@ def look_up(name, content, get=fetch):
     entries = [{"name": entry["address"], "address": entry["address"], "source": issue_of(name)} for entry in entries]
   sources = {entry["address"]: entry["source"] for entry in entries}
   claims = [(entry["name"], why_unproven, (entry, content.get("website"))) for entry in entries]
-  claims += [(token, why_not_listed, (token, sources)) for token in content.get("tokens", [])]
+  claims += [(entry["token"], why_not_listed, (entry["token"], sources)) for entry in content.get("tokens", [])]
   claims += [(entry["domain"], why_unshown, (entry["domain"], issue_of(name))) for entry in content.get("domains", [])]
   for claim, why_wrong, facts in claims:
     try:
@@ -400,7 +433,9 @@ def look_up(name, content, get=fetch):
 def main(arguments):
   files = read()
   problems = [(name, problem) for name, content in files.items() for problem in problems_in(name, content)]
-  problems += [(name, problem) for name, data in read_logos().items() for problem in problems_with_logo(name, data, files)]
+  # a logo is compared with the files, so they have to be right first
+  if not problems:
+    problems = [(name, problem) for name, data in read_logos().items() for problem in problems_with_logo(name, data, files)]
   problems = [("error", *problem) for problem in problems or problems_between(files)]
   if not problems and arguments[:1] == ["sources"]:
     chosen = [name for name in files if name in (arguments[1:] or files)]

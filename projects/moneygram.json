@@ -4,7 +4,7 @@
   "about": "People pay in cash at its shops to get dollar tokens, or turn such tokens back into cash.",
   "website": "https://www.moneygram.com/",
   "docs": "https://xramps.moneygram.com/ops/developer/chains/stellar",
-  "tokens": ["MGUSD-GAIUGZZZSL47BKH27SUDZESZELFJDPE2UM52RACOSFJ7BIVBGKUEJSUZ"],
+  "tokens": [{ "token": "MGUSD-GAIUGZZZSL47BKH27SUDZESZELFJDPE2UM52RACOSFJ7BIVBGKUEJSUZ", "name": "MoneyGram USD" }],
   "addresses": [
     {
       "address": "GAIUGZZZSL47BKH27SUDZESZELFJDPE2UM52RACOSFJ7BIVBGKUEJSUZ",

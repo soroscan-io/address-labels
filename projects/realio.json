@@ -5,7 +5,7 @@
   "website": "https://realio.fund/",
   "docs": "https://docs.realio.network/",
   "source_code": "https://github.com/realiotech",
-  "tokens": ["RIO-GBNLJIYH34UWO5YZFA3A3HD3N76R6DOI33N4JONUOHEEYZYCAYTEJ5AK"],
+  "tokens": [{ "token": "RIO-GBNLJIYH34UWO5YZFA3A3HD3N76R6DOI33N4JONUOHEEYZYCAYTEJ5AK", "name": "Realio Token" }],
   "addresses": [
     {
       "address": "GBNLJIYH34UWO5YZFA3A3HD3N76R6DOI33N4JONUOHEEYZYCAYTEJ5AK",

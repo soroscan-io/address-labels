@@ -5,8 +5,8 @@
   "website": "https://www.audd.digital/",
   "docs": "https://devhub.audd.digital/",
   "tokens": [
-    "AUDD-GDC7X2MXTYSAKUUGAIQ7J7RPEIM7GXSAIWFYWWH4GLNFECQVJJLB2EEU",
-    "NZDSC-GCUIIJ6J6KIOOYOICVFOEVH6XRY3WX4NUZDYGPUCJQZM6R3OFJE2QGY2"
+    { "token": "AUDD-GDC7X2MXTYSAKUUGAIQ7J7RPEIM7GXSAIWFYWWH4GLNFECQVJJLB2EEU", "name": "Australian Digital Dollar" },
+    { "token": "NZDSC-GCUIIJ6J6KIOOYOICVFOEVH6XRY3WX4NUZDYGPUCJQZM6R3OFJE2QGY2", "name": "New Zealand Dollar Stablecoin" }
   ],
   "addresses": [
     {

@@ -5,7 +5,7 @@
   "website": "https://www.blend.capital/",
   "docs": "https://docs.blend.capital/",
   "source_code": "https://github.com/blend-capital",
-  "tokens": ["BLND-GDJEHTBE6ZHUXSWFI642DCGLUOECLHPF3KSXHPXTSTJ7E3JF6MQ5EZYY"],
+  "tokens": [{ "token": "BLND-GDJEHTBE6ZHUXSWFI642DCGLUOECLHPF3KSXHPXTSTJ7E3JF6MQ5EZYY", "name": "Blend Token" }],
   "addresses": [
     {
       "address": "GDJEHTBE6ZHUXSWFI642DCGLUOECLHPF3KSXHPXTSTJ7E3JF6MQ5EZYY",

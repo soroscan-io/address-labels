@@ -3,7 +3,7 @@
   "kind": "wallet",
   "about": "A wallet to hold, send and trade tokens on Stellar.",
   "website": "https://scopuly.com/",
-  "tokens": ["SCOP-GC6OYQJIZF3HFXCYPFCBXYXNGIBQ4TNSFUBUXQJOZWIP6F3YZK4QH3VQ"],
+  "tokens": [{ "token": "SCOP-GC6OYQJIZF3HFXCYPFCBXYXNGIBQ4TNSFUBUXQJOZWIP6F3YZK4QH3VQ", "name": "Scopuly" }],
   "addresses": [
     {
       "address": "GC6OYQJIZF3HFXCYPFCBXYXNGIBQ4TNSFUBUXQJOZWIP6F3YZK4QH3VQ",

@@ -3,8 +3,8 @@
   "kind": "stablecoin",
   "about": "Issues tokens that follow the Argentine peso and the Peruvian sol.",
   "tokens": [
-    "ARS-GCYE7C77EB5AWAA25R5XMWNI2EDOKTTFTTPZKM2SR5DI4B4WFD52DARS",
-    "PEN-GA4TDPNUCZPTOHB3TKUYMDCRVATXKEADH7ZEYEBWJKQKE2UBFCYNBPEN"
+    { "token": "ARS-GCYE7C77EB5AWAA25R5XMWNI2EDOKTTFTTPZKM2SR5DI4B4WFD52DARS", "name": "Peso Digital" },
+    { "token": "PEN-GA4TDPNUCZPTOHB3TKUYMDCRVATXKEADH7ZEYEBWJKQKE2UBFCYNBPEN", "name": "Sol Digital" }
   ],
   "addresses": [
     {

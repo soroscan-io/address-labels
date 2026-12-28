@@ -3,7 +3,7 @@
   "kind": "bridge",
   "about": "Moves XRP from its own network to Stellar and back.",
   "website": "https://fchain.io/",
-  "tokens": ["XRP-GBXRPL45NPHCVMFFAYZVUVFFVKSIZ362ZXFP7I2ETNQ3QKZMFLPRDTD5"],
+  "tokens": [{ "token": "XRP-GBXRPL45NPHCVMFFAYZVUVFFVKSIZ362ZXFP7I2ETNQ3QKZMFLPRDTD5", "name": "XRP" }],
   "addresses": [
     {
       "address": "GBXRPL45NPHCVMFFAYZVUVFFVKSIZ362ZXFP7I2ETNQ3QKZMFLPRDTD5",

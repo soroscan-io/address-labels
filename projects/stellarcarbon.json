@@ -5,8 +5,8 @@
   "website": "https://www.stellarcarbon.io/",
   "source_code": "https://github.com/stellarcarbon",
   "tokens": [
-    "CARBON-GCBOATLWKXACOWKRRWORARDI2HFDSYPALMTS23YBZKHOB6XLW6CARBON",
-    "CarbonSINK-GC7CDWMCWNCY7JYUW5UBEOLNBSTNDKKZSFTHKGZNPPSOXLFYFX3CSINK"
+    { "token": "CARBON-GCBOATLWKXACOWKRRWORARDI2HFDSYPALMTS23YBZKHOB6XLW6CARBON", "name": "CARBON" },
+    { "token": "CarbonSINK-GC7CDWMCWNCY7JYUW5UBEOLNBSTNDKKZSFTHKGZNPPSOXLFYFX3CSINK", "name": "CarbonSINK" }
   ],
   "addresses": [
     {

@@ -5,7 +5,7 @@
   "website": "https://www.paxos.com/",
   "docs": "https://docs.paxos.com/",
   "source_code": "https://github.com/paxosglobal",
-  "tokens": ["PYUSD-GDQE7IXJ4HUHV6RQHIUPRJSEZE4DRS5WY577O2FY6YQ5LVWZ7JZTU2V5"],
+  "tokens": [{ "token": "PYUSD-GDQE7IXJ4HUHV6RQHIUPRJSEZE4DRS5WY577O2FY6YQ5LVWZ7JZTU2V5", "name": "PayPal USD" }],
   "addresses": [
     {
       "address": "GDQE7IXJ4HUHV6RQHIUPRJSEZE4DRS5WY577O2FY6YQ5LVWZ7JZTU2V5",
