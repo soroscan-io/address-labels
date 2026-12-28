@@ -1,0 +1,9 @@
+{
+  "name": "PigFi",
+  "kind": "app",
+  "about": "People in Brazil save small amounts in assets from around the world and learn about money.",
+  "website": "https://use.pigfi.app/",
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/pigfi-ene" }
+  ]
+}
