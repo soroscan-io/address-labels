@@ -1,0 +1,12 @@
+{
+  "name": "Trustless Work",
+  "kind": "tool",
+  "about": "Holds stablecoin payments until the agreed work is done, for other apps to build in.",
+  "website": "https://www.trustlesswork.com/",
+  "docs": "https://docs.trustlesswork.com/trustless-work",
+  "source_code": "https://github.com/Trustless-Work",
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/trustless-work-gk4" },
+    { "program": "scf-build", "round": "#31", "source": "https://communityfund.stellar.org/project/trustless-work-gk4" }
+  ]
+}
