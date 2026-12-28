@@ -1,0 +1,16 @@
+{
+  "name": "InveStar",
+  "kind": "app",
+  "about": "People abroad send money to Bangladesh and invest it in the same app.",
+  "website": "https://app.investarbd.com/",
+  "addresses": [
+    {
+      "address": "GAIH3ULLFQ4DGSECF2AR555KZ4KNDGEKN4AFI4SU2M7B43MGK3QJZNSR",
+      "name": "InveStar",
+      "source": "https://app.investarbd.com/"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#43", "source": "https://communityfund.stellar.org/project/investar-remit-to-invest-on-stellar-i8s" }
+  ]
+}
