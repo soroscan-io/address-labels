@@ -1,0 +1,9 @@
+{
+  "name": "Loop",
+  "kind": "app",
+  "about": "Sells gift cards and gives part of the price back.",
+  "website": "https://loopfinance.io/",
+  "funding": [
+    { "program": "scf-build", "round": "#40", "source": "https://communityfund.stellar.org/project/loop-cashback-everywhere-with-stellar-zom" }
+  ]
+}
