@@ -24,7 +24,7 @@ A name needs one of these proofs, and its entry links to it:
 
 Only organizations and services are named, never people.
 
-A project is what an organization or a service offers on Stellar. It needs at least one contract or account with such a proof. One plain sentence says what it offers, without praise, and the links lead to its own website, documentation and source code. A token is listed when its issuer belongs to the project, and either the `stellar.toml` of the issuer's domain lists the token or a page of the project shows it: its contract, or its code together with its issuer.
+A project is what an organization or a service offers on Stellar. It needs at least one contract or account with such a proof. When none is known, an award of the [Stellar Community Fund](https://communityfund.stellar.org) is enough, and the page of the project at the fund has to show it as awarded. One plain sentence says what it offers, without praise, and the links lead to its own website, documentation and source code. A token is listed when its issuer belongs to the project, and either the `stellar.toml` of the issuer's domain lists the token or a page of the project shows it: its contract, or its code together with its issuer.
 
 A report needs evidence, which others can check, that an address or a website takes people's money or poses as somebody else. For a website it also has to show what the website has to do with Stellar, such as an account that it asks people to pay. A website can change or disappear, so pictures of it help. That it stands in somebody else's list is not evidence.
 
@@ -51,7 +51,7 @@ Suggested names and projects take the same steps.
 ## The files
 
 ```
-projects/blend.json   a project: what it offers, its links, its tokens, its addresses with their proofs
+projects/blend.json   a project: what it offers, its links, tokens, funding, and addresses with their proofs
 logos/blend.png       the logo of that project
 reports/1.json        the addresses and websites that issue 1 has the evidence against
 network.json          what belongs to the network itself and to no project
@@ -79,11 +79,14 @@ The name of the file is the id of the project. It never changes, because links t
       "tags": ["factory"],
       "source": "https://docs.blend.capital/mainnet-deployments"
     }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/NAME" }
   ]
 }
 ```
 
-`website`, `docs`, `source_code`, `tokens` and `tags` can be left out. The main token and the main address come first. `source` is the page with the proof. When that page shows a transaction and not the address, `transaction` is its hash.
+`website`, `docs`, `source_code`, `tokens`, `tags` and `funding` can be left out, and `addresses` only when there is `funding`. The main token and the main address come first. `source` is the page with the proof. When that page shows a transaction and not the address, `transaction` is its hash.
 
 The `name` of a token is what its issuer calls it, in the `stellar.toml` or on a page of the project. When there is no other name than the code, the code is the name. It has at most 30 characters: letters, digits, `. , : / -` and single spaces between words. A longer one is shortened so that people still recognize it, and two tokens of a project never share a name. Wallets want at least 5 characters, so there a shorter name is followed by its project, such as `ICE, Aquarius`, and a shorter name of a project by its website.
 
@@ -91,8 +94,18 @@ A logo is a PNG of 256 x 256 pixels and at most 100 KB in `logos`, with the same
 
 Most tokens bring their own picture through the `stellar.toml` of their issuer. One that cannot do that, and looks different from its project, has it in `logos` too, with the token as its name: `logos/USDT0-GATISXX6BZ6NC7IKQBY37CJD4SOZL3CYZJWXEDG6JVIY4WBS6KXJHN6Q.png`.
 
+`funding` lists the awards that the project got from the Stellar Community Fund. `round` is the number of the round, or the quarter where a program has no numbers, such as `Q4 2026`. It says who paid for the work, not how good it is.
+
+| Program | The award |
+|---|---|
+| `scf-build` | pays for building a product |
+| `scf-legacy` | is one from before the Build Award |
+| `scf-liquidity` | brings money into the markets of a project |
+| `scf-public-goods` | keeps up what other projects use for free |
+
 | Kind | The project |
 |---|---|
+| `app` | is for people and fits none of the others, such as one for work, tickets or learning |
 | `bridge` | moves tokens between Stellar and other networks |
 | `defi` | lets people swap, lend, borrow or save with contracts in place of a bank |
 | `exchange` | is a company where people buy and sell |
@@ -101,6 +114,7 @@ Most tokens bring their own picture through the `stellar.toml` of their issuer. 
 | `oracle` | brings prices to the network |
 | `payments` | moves money for people and businesses |
 | `rwa` | turns funds, bonds and other things from outside into tokens |
+| `service` | is a company that works for others, such as one that checks contracts |
 | `stablecoin` | makes tokens that follow the price of a currency |
 | `tool` | is what other projects build with |
 | `wallet` | keeps the keys or the money of its users |
@@ -198,7 +212,7 @@ One of the two lists is enough. A domain is written in small letters, without `h
 }
 ```
 
-The `kind` of a name is `exchange`, `foundation`, `issuer`, `protocol` (a contract) or `service` (another account). A project with tokens also has `token_names`, which leads from each token to its name. When tokens have logos of their own, `token_logos` leads from such a token to its picture.
+The `kind` of a name is `exchange`, `foundation`, `issuer`, `protocol` (a contract) or `service` (another account). A project with tokens also has `token_names`, which leads from each token to its name. When tokens have logos of their own, `token_logos` leads from such a token to its picture. `funding` looks as in the file of the project. A project without an address has nothing in `names`.
 
 The build also writes the tokens to `asset-list.json`, in the form that wallets read, a [Stellar Asset List](https://github.com/stellar/stellar-protocol/blob/master/ecosystem/sep-0042.md). A token is not in it when the token itself or its issuer was reported, or has the tag `old` or `do-not-use`.
 

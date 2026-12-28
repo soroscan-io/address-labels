@@ -12,5 +12,8 @@
       "tags": ["oracle"],
       "source": "https://laozi1.bandchain.org/api/tunnel/v1beta1/tunnels/19"
     }
+  ],
+  "funding": [
+    { "program": "scf-legacy", "round": "#16", "source": "https://communityfund.stellar.org/project/band-protocol-2ob" }
   ]
 }

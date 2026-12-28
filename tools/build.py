@@ -35,7 +35,7 @@ def build(files, logos=()):
       reports += [{**entry, "source": check.issue_of(name)} for entry in content.get("addresses", [])]
       domains += [{**entry, "source": check.issue_of(name)} for entry in content.get("domains", [])]
       continue
-    for entry in content["addresses"]:
+    for entry in content.get("addresses", []):
       belongs = {"project": id} if folder == "projects" else {}
       names.append(
         {

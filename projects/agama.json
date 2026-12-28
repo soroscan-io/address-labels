@@ -41,5 +41,8 @@
       "tags": ["pool"],
       "source": "https://raw.githubusercontent.com/agamafinance/agama-stellar-vaults/main/docs/MAINNET.md"
     }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/agama-dtk" }
   ]
 }

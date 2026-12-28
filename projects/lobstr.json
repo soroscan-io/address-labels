@@ -25,5 +25,10 @@
       "name": "LOBSTR validator 5 (India)",
       "source": "https://lobstr.co/.well-known/stellar.toml"
     }
+  ],
+  "funding": [
+    { "program": "scf-legacy", "round": "#22", "source": "https://communityfund.stellar.org/project/lobstr-gcn" },
+    { "program": "scf-legacy", "round": "#17", "source": "https://communityfund.stellar.org/project/lobstr-gcn" },
+    { "program": "scf-legacy", "round": "#2", "source": "https://communityfund.stellar.org/project/lobstr-gcn" }
   ]
 }

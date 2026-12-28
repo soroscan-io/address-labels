@@ -17,5 +17,9 @@
       "tags": ["old"],
       "source": "https://raw.githubusercontent.com/RozoAI/rozo-intents-contracts/28496c064e94de79f021b68005f2caa31d5546ee/README.md"
     }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/rozo-one-tap-to-pay-vqy" },
+    { "program": "scf-build", "round": "#38", "source": "https://communityfund.stellar.org/project/rozo-one-tap-to-pay-vqy" }
   ]
 }

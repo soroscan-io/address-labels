@@ -95,5 +95,8 @@
       "tags": ["strategy", "old", "do-not-use"],
       "source": "https://raw.githubusercontent.com/PeridotFinance/Peridot-Soroban/14a2aba042552bffe3d01c2d4dbbc338525b60e4/peridot-contracts/research/stellar-redeployment-20261111/inventory-public.json"
     }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#38", "source": "https://communityfund.stellar.org/project/peridot-finance-e0j" }
   ]
 }

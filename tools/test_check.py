@@ -21,6 +21,8 @@ COPY = "circle-bonus.example"
 TOML = "https://circle.com/.well-known/stellar.toml"
 PAGE = "https://circle.com/contracts"
 ISSUE = "https://github.com/soroscan-io/directory/issues/12"
+FUND = "https://communityfund.stellar.org/project/circle-usdc-1ab"
+AWARD = {"program": "scf-build", "round": "#44", "source": FUND}
 GOOD = {
   "projects/circle.json": {
     "name": "Circle",
@@ -57,6 +59,12 @@ def damaged_entry(file, field, /, **changes):
   return files
 
 
+def without_address(**changes):
+  """A project of which no address is known, only that the fund paid for it."""
+  content = {field: GOOD["projects/circle.json"][field] for field in ("name", "kind", "about", "website")}
+  return {"projects/circle.json": {**content, "funding": [AWARD], **changes}}
+
+
 def reported(*domains):
   return {"domains": [{"domain": domain, "note": "Took the money of its visitors."} for domain in domains]}
 
@@ -89,6 +97,7 @@ class TheFiles(unittest.TestCase):
       "source_code": ["https://github.com/circle fin"],
       "tokens": [[], TOKEN, {TOKEN: "USD Coin"}, None],
       "addresses": [[], ACCOUNT, None],
+      "funding": [[], "scf-build", AWARD, None],
     }
     self.assertEqual(set(wrong), set(check.PROJECT))
     for field, values in wrong.items():
@@ -116,6 +125,17 @@ class TheFiles(unittest.TestCase):
       ("reports/12.json", "addresses"): {"address": [CONTRACT + "A", COPY], "note": notes},
       ("reports/12.json", "domains"): {"domain": ["https://example.com", ACCOUNT], "note": notes},
     }
+    funding = {
+      "program": ["Build", "", None],
+      "round": ["44", "#0", "#44 ", "Q5 2026", "Q4 '26", 44],
+      "source": ["https://communityfund.stellar.org/", f"{FUND}?a=1", FUND.replace("community", "comunity"), None],
+    }
+    self.assertEqual(set(funding), set(check.AWARD))
+    for field, values in funding.items():
+      for value in values:
+        with self.subTest(field=field, value=value):
+          [(_, problem)] = problems(without_address(funding=[{**AWARD, field: value}]))
+          self.assertTrue(problem.startswith(f"funding, entry 1: {field} "), problem)
     self.assertEqual(set(wrong["projects/circle.json", "addresses"]), set(check.NAMED))
     self.assertEqual(set(wrong["projects/circle.json", "tokens"]), set(check.TOKEN))
     self.assertEqual(set(wrong["reports/12.json", "addresses"]), set(check.REPORTED))
@@ -186,6 +206,24 @@ class TheFiles(unittest.TestCase):
   def test_only_a_case_of_reports_has_websites(self):
     for name in ("projects/circle.json", "network.json"):
       self.assertEqual(len(problems(damaged(name, **reported("example.com")))), 1, name)
+
+  def test_a_project_needs_an_address_or_an_award(self):
+    self.assertEqual(problems(without_address()), [])
+    self.assertEqual(check.problems_between(without_address()), [])
+    self.assertEqual(problems(damaged("projects/circle.json", funding=[AWARD])), [])
+    files = without_address()
+    del files["projects/circle.json"]["funding"]
+    [(_, problem)] = problems(files)
+    self.assertTrue(problem.startswith("needs addresses, or the funding "), problem)
+    [(_, problem)] = problems(without_address(tokens=GOOD["projects/circle.json"]["tokens"]))
+    self.assertIn("is not one of the addresses with the tag issuer", problem)
+    self.assertEqual(len(problems(without_address(addresses=[]))), 1)
+
+  def test_an_award_stands_there_once(self):
+    others = [{**AWARD, "round": "#45"}, {**AWARD, "program": "scf-public-goods", "round": "Q4 2026"}]
+    self.assertEqual(problems(without_address(funding=[AWARD, *others])), [])
+    [(_, problem)] = problems(without_address(funding=[AWARD, {**AWARD, "source": f"{FUND}-2"}]))
+    self.assertEqual(problem, "funding: scf-build #44 stands there 2 times")
 
   def test_only_some_fields_can_be_left_out(self):
     for rules, name, take in (
@@ -295,11 +333,13 @@ class TheFiles(unittest.TestCase):
     }
     files = damaged("projects/circle.json", **links)
     files["projects/circle.json"]["addresses"][1]["source"] = "https://proofs.circle.example/"
+    files["projects/circle.json"]["funding"] = [AWARD]
     for domain, host, place in (
       ("circle.com", "www.circle.com", "projects/circle.json"),
       ("docs.circle.example", "docs.circle.example", "projects/circle.json"),
       ("git.circle.example", "git.circle.example", "projects/circle.json"),
       ("proofs.circle.example", "proofs.circle.example", "projects/circle.json"),
+      ("communityfund.stellar.org", "communityfund.stellar.org", "projects/circle.json"),
       ("stellar.org", "stellar.org", "network.json"),
     ):
       found = check.problems_between({"reports/13.json": reported(domain), **files})
@@ -356,7 +396,7 @@ class TheFiles(unittest.TestCase):
 
   def test_the_readme_explains_every_word(self):
     readme = (check.ROOT / "README.md").read_text()
-    for words in (check.KINDS, check.TAGS):
+    for words in (check.KINDS, check.TAGS, list(check.PROGRAMS)):
       explained = [word for word in re.findall(r"^\| `([a-z-]+)` \|", readme, re.MULTILINE) if word in words]
       self.assertEqual(sorted(set(explained)), words)
 
@@ -400,6 +440,16 @@ class TheLogos(unittest.TestCase):
       with patch.object(check, "read", lambda: GOOD), patch("builtins.print"):
         with patch.object(check, "read_logos", lambda data=data: {"logos/circle.png": data}):
           self.assertEqual(check.main([]), code)
+
+
+def fund_page(*awards):
+  """A page of the fund, which sends its data in pieces of a text inside of scripts."""
+  submissions = [{"awardType": kind, "roundName": round, "status": status} for kind, round, status in awards]
+  project = json.dumps({"project": {"id": "rec1", "submissions": submissions}}, separators=(",", ":"))
+  text = f'2a:["$",{project}]\n'
+  middle = text.index("submissions") + 5
+  pieces = [f"<script>self.__next_f.push([1,{json.dumps(piece)}])</script>" for piece in (text[:middle], text[middle:])]
+  return f"<html><script>self.__next_f.push([0])</script>{''.join(pieces)}</html>"
 
 
 class TheProof(unittest.TestCase):
@@ -546,6 +596,41 @@ class TheProof(unittest.TestCase):
         expected = [] if is_right else [("error", f"USDC token: {source} is not on the website of the project")]
         self.assertEqual(found, expected)
 
+  def test_the_fund_shows_an_award_as_decided(self):
+    for status, is_right in (
+      ("Awarded", True),
+      ("Awarded (50%)", True),
+      ("Not Awarded", False),
+      ("Panel Review", False),
+      ("Information Collection", False),
+    ):
+      page = fund_page(("Build", "SCF #43", "Awarded"), ("Build", "SCF #44 ", status))
+      expected = [] if is_right else [("error", f"scf-build #44: {FUND} does not show the award")]
+      self.assertEqual(self.found(files=without_address(), pages={FUND: page}), expected, status)
+
+  def test_an_award_is_of_its_own_program_and_round(self):
+    for kind, name, award in (
+      ("Build", "SCF #4", ("scf-build", "#4")),
+      ("Legacy v5.0 Community Award", "SCF #23", ("scf-legacy", "#23")),
+      ("Public Goods Award", "SCF Public Goods - Q4 '26", ("scf-public-goods", "Q4 2026")),
+      ("Base Liquidity Award", "Liquidity Award - '24 Q1", ("scf-liquidity", "Q1 2024")),
+    ):
+      page = fund_page((kind, name, "Awarded"))
+      self.assertEqual(check.awards_on(page), {award})
+      self.assertTrue(check.AWARD["round"][0](award[1]))
+      found = self.found(files=without_address(), pages={FUND: page})
+      self.assertEqual(found, [("error", f"scf-build #44: {FUND} does not show the award")])
+    page = fund_page(("Build", None, "Awarded"), ("Other", "SCF #44", "Awarded"))
+    self.assertEqual(check.awards_on(page), {("scf-build", None)})
+
+  def test_a_page_of_the_fund_that_cannot_be_read_is_a_warning(self):
+    for page in ("<html>Just a moment</html>", OSError("timed out")):
+      [(level, problem)] = self.found(files=without_address(), pages={FUND: page})
+      self.assertEqual(level, "warning")
+      self.assertIn("scf-build #44: a page could not be read: ", problem)
+    [(level, _)] = self.found(files=without_address(), pages={FUND: HTTPError(FUND, 404, "No", {}, None)})
+    self.assertEqual(level, "error")
+
   def test_a_missing_proof_fails_the_run(self):
     for page, code in ((f"{ACCOUNT} {CONTRACT} {OTHER} {COPY}", 0), ("Moved", 1)):
       answers = {**self.pages, PAGE: page, "https://stellar.org/xlm": page, ISSUE: page}
@@ -589,6 +674,12 @@ class ThePublishedFile(unittest.TestCase):
         ],
       },
     )
+
+  def test_a_project_without_an_address_keeps_its_funding(self):
+    built = build.build(without_address())
+    self.assertEqual(built["names"], [])
+    self.assertEqual(built["projects"], [{"id": "circle", **without_address()["projects/circle.json"]}])
+    self.assertEqual(build.assets_in(built), [])
 
   def test_a_case_can_have_only_one_of_the_lists(self):
     case = GOOD["reports/12.json"]

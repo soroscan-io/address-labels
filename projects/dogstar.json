@@ -48,5 +48,9 @@
       "tags": ["old"],
       "source": "https://raw.githubusercontent.com/dogstarapps/dogstar-mylab-contracts/ff67cb5333d0bcfb787ddd5497f7a72d5a600fbd/deployments.publicnet.json"
     }
+  ],
+  "funding": [
+    { "program": "scf-legacy", "round": "#24", "source": "https://communityfund.stellar.org/project/dogstar-2jr" },
+    { "program": "scf-legacy", "round": "#16", "source": "https://communityfund.stellar.org/project/dogstar-2jr" }
   ]
 }

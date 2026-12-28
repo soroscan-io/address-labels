@@ -41,6 +41,8 @@ body:
         - Oracle, brings prices to the network
         - Tool for developers
         - Game
+        - App that fits none of the others, such as one for work, tickets or learning
+        - Service, a company that works for others
         - Foundation
     validations:
       required: true
@@ -54,8 +56,14 @@ body:
         - the domain, when its stellar.toml lists the account and the account has it as home domain
 
         For an issuer also its tokens, each with its code and its full name, such as BLND, Blend Token
-    validations:
-      required: true
+
+        Can stay empty when the project got an award of the Stellar Community Fund
+  - type: input
+    id: funding
+    attributes:
+      label: Page at the Stellar Community Fund
+      description: When the project got an award there
+      placeholder: "https://communityfund.stellar.org/project/"
   - type: textarea
     id: links
     attributes:

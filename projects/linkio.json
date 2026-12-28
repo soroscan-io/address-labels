@@ -16,5 +16,10 @@
       "tags": ["issuer"],
       "source": "https://ngnc.online/.well-known/stellar.toml"
     }
+  ],
+  "funding": [
+    { "program": "scf-legacy", "round": "#28", "source": "https://communityfund.stellar.org/project/link-io-ypz" },
+    { "program": "scf-legacy", "round": "#15", "source": "https://communityfund.stellar.org/project/link-io-ypz" },
+    { "program": "scf-legacy", "round": "#10", "source": "https://communityfund.stellar.org/project/link-io-ypz" }
   ]
 }

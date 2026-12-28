@@ -29,5 +29,11 @@
       "tags": ["router", "old"],
       "source": "https://raw.githubusercontent.com/Creit-Tech/Stellar-Router-SDK/1ef320ca51f6e8f144351c04f53e848cbcdd8b7c/README.md"
     }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#36", "source": "https://communityfund.stellar.org/project/meta-contracts-in-stellar-p4c" },
+    { "program": "scf-legacy", "round": "#28", "source": "https://communityfund.stellar.org/project/sorobanhub-xju" },
+    { "program": "scf-legacy", "round": "#25", "source": "https://communityfund.stellar.org/project/sorobanhub-xju" },
+    { "program": "scf-legacy", "round": "#9", "source": "https://communityfund.stellar.org/project/xbull-e4n" }
   ]
 }

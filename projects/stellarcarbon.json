@@ -26,5 +26,10 @@
       "name": "Stellarcarbon distribution",
       "source": "https://stellarcarbon.io/.well-known/stellar.toml"
     }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#33", "source": "https://communityfund.stellar.org/project/stellarcarbon-syj" },
+    { "program": "scf-legacy", "round": "#25", "source": "https://communityfund.stellar.org/project/stellarcarbon-syj" },
+    { "program": "scf-legacy", "round": "#11", "source": "https://communityfund.stellar.org/project/stellarcarbon-syj" }
   ]
 }

@@ -161,5 +161,11 @@
       "tags": ["staking"],
       "source": "https://raw.githubusercontent.com/Phoenix-Protocol-Group/phoenix-contracts/main/scripts/upgrade_mainnet.sh"
     }
+  ],
+  "funding": [
+    { "program": "scf-liquidity", "round": "Q1 2024", "source": "https://communityfund.stellar.org/project/phoenix-svj" },
+    { "program": "scf-legacy", "round": "#25", "source": "https://communityfund.stellar.org/project/phoenix-svj" },
+    { "program": "scf-legacy", "round": "#20", "source": "https://communityfund.stellar.org/project/phoenix-svj" },
+    { "program": "scf-legacy", "round": "#16", "source": "https://communityfund.stellar.org/project/phoenix-svj" }
   ]
 }

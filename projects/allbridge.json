@@ -18,5 +18,11 @@
       "tags": ["bridge"],
       "source": "https://docs-core.allbridge.io/product/allbridge-core-contracts"
     }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#35", "source": "https://communityfund.stellar.org/project/estrela-mrf" },
+    { "program": "scf-legacy", "round": "#23", "source": "https://communityfund.stellar.org/project/allbridge-core-3lc" },
+    { "program": "scf-legacy", "round": "#22", "source": "https://communityfund.stellar.org/project/estrela-mrf" },
+    { "program": "scf-legacy", "round": "#20", "source": "https://communityfund.stellar.org/project/allbridge-core-3lc" }
   ]
 }
