@@ -1,0 +1,11 @@
+{
+  "name": "D'CENT",
+  "kind": "wallet",
+  "about": "A wallet device that opens with a fingerprint.",
+  "website": "https://dcentwallet.com/",
+  "docs": "https://dev-docs.dcentwallet.com/",
+  "source_code": "https://github.com/DcentWallet",
+  "funding": [
+    { "program": "scf-build", "round": "#43", "source": "https://communityfund.stellar.org/project/dcent-wallet-u4x" }
+  ]
+}
