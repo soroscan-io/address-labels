@@ -1,0 +1,10 @@
+{
+  "name": "CTX",
+  "kind": "payments",
+  "about": "Sells gift cards and lets people spend crypto in shops.",
+  "website": "https://ctx.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/prices-api-rfp-ctx-1vo" },
+    { "program": "scf-legacy", "round": "#19", "source": "https://communityfund.stellar.org/project/ctxcom-evm" }
+  ]
+}
