@@ -170,11 +170,12 @@ NAMED = {
     matches(r"https://[a-z0-9.-]+\.[a-z]{2,}/[!-~]*"),
     "has to be an https link to the page that proves the name",
   ),
+  "transaction": (matches(r"[0-9a-f]{64}"), "has to be the hash of a transaction, 64 small letters and digits"),
 }
 CASE = {"addresses": ADDRESSES, "domains": DOMAINS}
 REPORTED = {"address": ADDRESS, "note": NOTE}
 REPORTED_DOMAIN = {"domain": DOMAIN, "note": NOTE}
-OPTIONAL = {"website", "docs", "source_code", "tokens", "tags"}
+OPTIONAL = {"website", "docs", "source_code", "tokens", "tags", "transaction"}
 
 # for each file, the fields it has and the fields of the entries in its lists
 SHAPES = {
@@ -355,9 +356,12 @@ def why_unproven(entry, website=None, get=fetch):
   What is missing from the proof of a name, or None when it holds. A website
   has to show the address. A stellar.toml can also list somebody else's token,
   so there the account has to name the domain as well. A contract can name
-  none, so for one the file has to lie on the website of the project.
+  none, so for one the file has to lie on the website of the project. A page
+  can show a transaction instead, in which the address pays.
   """
   address, source = entry["address"], entry["source"]
+  if "transaction" in entry:
+    return why_not_paid(address, entry["transaction"], source, get)
   if address.encode() not in get(source):
     return f"{source} does not show the address"
   if not source.endswith("/.well-known/stellar.toml"):
@@ -369,6 +373,22 @@ def why_unproven(entry, website=None, get=fetch):
     return None if is_own else f"{source} is not on the website of the project"
   named = json.loads(get(f"{HORIZON}/accounts/{address}")).get("home_domain")
   return None if named == domain else f"the account names the domain {named} and not {domain}"
+
+
+def why_not_paid(address, transaction, source, get=fetch):
+  """What is missing when a page should show a transaction in which an address pays, or None when nothing is."""
+  if transaction.encode() not in get(source):
+    return f"{source} does not show the transaction"
+  operations = json.loads(get(f"{HORIZON}/transactions/{transaction}/operations?limit=200"))["_embedded"]["records"]
+  # tokens leave an address only after it agreed
+  payers = {
+    change.get("from")
+    for operation in operations
+    if operation["transaction_successful"]
+    for change in operation.get("asset_balance_changes") or []
+    if change["type"] == "transfer"
+  }
+  return None if address in payers else f"the address does not pay in the transaction {transaction}"
 
 
 def why_unshown(domain, source, get=fetch):

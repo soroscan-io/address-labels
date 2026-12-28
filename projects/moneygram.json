@@ -19,6 +19,12 @@
       "source": "https://mgusd.moneygram.com/.well-known/stellar.toml"
     },
     {
+      "address": "CBGWXOK6DOYG6DGS2WWX6EKK7GNXRYBURHJYPSZPHT4KNGVMQMYPBCAD",
+      "name": "MoneyGram wallet by Crossmint",
+      "source": "https://www.crossmint.com/announcement/post-quantum-signers-stellar-moneygram",
+      "transaction": "b73797a915f81f5c2cdedd51189aba2474abaf676f3e95133fa50aa2dd886caf"
+    },
+    {
       "address": "GAVEOQE4O53I7OLY43HIUVKLLMALHSCNPVBKXB46FBDVRTDXRBIPHTFP",
       "name": "MoneyGram validator 1",
       "source": "https://moneygram.com/.well-known/stellar.toml"

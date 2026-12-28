@@ -20,6 +20,7 @@ A name needs one of these proofs, and its entry links to it:
 - A page of the organization shows the address.
 - The `stellar.toml` of the organization's domain lists the account, and the account has that domain as its home domain. One without the other proves nothing. A contract has no home domain, so for one the file has to be on the website of the project.
 - The deposit screen of an exchange shows the address.
+- A page of the organization, or of the company that made the wallet for it, says that the organization made a transaction and shows its hash. The address has to be the one that pays in it.
 
 Only organizations and services are named, never people.
 
@@ -82,7 +83,7 @@ The name of the file is the id of the project. It never changes, because links t
 }
 ```
 
-`website`, `docs`, `source_code`, `tokens` and `tags` can be left out. The main token and the main address come first. `source` is the page with the proof.
+`website`, `docs`, `source_code`, `tokens` and `tags` can be left out. The main token and the main address come first. `source` is the page with the proof. When that page shows a transaction and not the address, `transaction` is its hash.
 
 The `name` of a token is what its issuer calls it, in the `stellar.toml` or on a page of the project. When there is no other name than the code, the code is the name. It has at most 30 characters: letters, digits, `. , : / -` and single spaces between words. A longer one is shortened so that people still recognize it, and two tokens of a project never share a name. Wallets want at least 5 characters, so there a shorter name is followed by its project, such as `ICE, Aquarius`, and a shorter name of a project by its website.
 
