@@ -1,0 +1,29 @@
+{
+  "name": "Nectar Network",
+  "kind": "defi",
+  "about": "Collects USDC that pays off bad loans in lending markets on Stellar.",
+  "website": "https://nectarlabs.io/",
+  "source_code": "https://github.com/NectarLabsio",
+  "addresses": [
+    {
+      "address": "CAQZFRQIYEZBKNGU5JPZPEW4XQYUPS7BXNFRW4MRYOHATXSPDO3B2LXU",
+      "name": "Nectar pool",
+      "tags": ["pool"],
+      "source": "https://nectarlabs.io/security"
+    },
+    {
+      "address": "CAUCAP53K2TLW3ETD3TFSCXSIYMU2RA6MUEAMCUQOPF2DZKYFBS24WBW",
+      "name": "Nectar operator registry",
+      "source": "https://nectarlabs.io/security"
+    },
+    {
+      "address": "CCCBPBV7R2FQHDEFLQNXYX3VPTEET7IB524VMBMT2PAOVFVCZYNXQHGK",
+      "name": "Nectar timelock",
+      "tags": ["governance"],
+      "source": "https://nectarlabs.io/security"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#42", "source": "https://communityfund.stellar.org/project/nectar-network-3c0" }
+  ]
+}
