@@ -1,0 +1,9 @@
+{
+  "name": "Janus",
+  "kind": "app",
+  "about": "Freight companies see what each shipment costs and earns.",
+  "website": "https://janus.solutions/",
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/janus-m2t" }
+  ]
+}
