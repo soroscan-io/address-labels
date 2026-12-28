@@ -1,0 +1,9 @@
+{
+  "name": "CryptoMate",
+  "kind": "tool",
+  "about": "Companies add wallets, cards and other crypto functions to their own products.",
+  "website": "https://cryptomate.me/",
+  "funding": [
+    { "program": "scf-build", "round": "#43", "source": "https://communityfund.stellar.org/project/cryptomate-bgq" }
+  ]
+}
