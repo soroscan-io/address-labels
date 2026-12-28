@@ -1,0 +1,11 @@
+{
+  "name": "Simbolik",
+  "kind": "tool",
+  "about": "Shows developers step by step what a contract does, to find mistakes.",
+  "website": "https://www.simbolik.dev/",
+  "docs": "https://runtimeverification.github.io/simbolik-docs/",
+  "source_code": "https://github.com/runtimeverification",
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/advanced-debugging-for-soroban-contracts-5sr" }
+  ]
+}
