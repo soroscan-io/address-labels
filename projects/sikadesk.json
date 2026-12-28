@@ -1,0 +1,10 @@
+{
+  "name": "SikaDesk",
+  "kind": "exchange",
+  "about": "Companies in Africa trade large amounts of stablecoins here.",
+  "website": "https://sikadesk.com/",
+  "docs": "https://sikadesk.com/docs",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/sikadesk-ckr" }
+  ]
+}
