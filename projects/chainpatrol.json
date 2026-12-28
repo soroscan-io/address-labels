@@ -1,0 +1,11 @@
+{
+  "name": "ChainPatrol",
+  "kind": "service",
+  "about": "Finds websites and accounts that pose as a company and has them taken down.",
+  "website": "https://chainpatrol.com/",
+  "docs": "https://chainpatrol.com/docs",
+  "source_code": "https://github.com/chainpatrol",
+  "funding": [
+    { "program": "scf-build", "round": "#40", "source": "https://communityfund.stellar.org/project/chainpatrol-zat" }
+  ]
+}
