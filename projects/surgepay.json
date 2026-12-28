@@ -1,0 +1,9 @@
+{
+  "name": "SurgePay",
+  "kind": "wallet",
+  "about": "An app to send money abroad, hold digital dollars, save and invest.",
+  "website": "https://surgepay.tech/",
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/surgepay-e9w" }
+  ]
+}
