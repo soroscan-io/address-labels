@@ -1,0 +1,10 @@
+{
+  "name": "Tipper",
+  "kind": "app",
+  "about": "Connects brands with creators in Venezuela who make videos for them.",
+  "website": "https://tipper.lat/",
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/tipper-rkx" },
+    { "program": "scf-build", "round": "#37", "source": "https://communityfund.stellar.org/project/tipper-rkx" }
+  ]
+}
