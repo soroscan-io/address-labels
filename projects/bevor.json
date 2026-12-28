@@ -1,0 +1,11 @@
+{
+  "name": "Bevor",
+  "kind": "tool",
+  "about": "A shared workspace where people and programs look for security problems in contracts.",
+  "website": "https://www.bevor.io/",
+  "docs": "https://www.bevor.io/docs",
+  "source_code": "https://github.com/Bevor-Protocol",
+  "funding": [
+    { "program": "scf-build", "round": "#40", "source": "https://communityfund.stellar.org/project/bevor-3ju" }
+  ]
+}
