@@ -1,0 +1,10 @@
+{
+  "name": "Tender",
+  "kind": "payments",
+  "about": "Shops and websites accept crypto payments.",
+  "website": "https://tender.cash/",
+  "docs": "https://docs.tender.cash/",
+  "funding": [
+    { "program": "scf-build", "round": "#42", "source": "https://communityfund.stellar.org/project/tender-tdb" }
+  ]
+}
