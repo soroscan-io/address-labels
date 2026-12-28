@@ -1,0 +1,9 @@
+{
+  "name": "Neon Wallet",
+  "kind": "wallet",
+  "about": "A wallet for several networks, for browsers, computers and phones.",
+  "website": "https://coz.io/products/neon-wallet-3/",
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/neon-wallet-unlocking-stellar-uxj" }
+  ]
+}
