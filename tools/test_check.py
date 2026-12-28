@@ -107,6 +107,7 @@ class TheFiles(unittest.TestCase):
         "name": ["", "Circle\u202e"],
         "tags": [[], "issuer", ["Issuer"], ["issuer", "issuer"], [["issuer"]], None],
         "source": ["circle.com", "http://circle.com/", "https://circle.com", "javascript:alert(1)"],
+        "transaction": ["", "A" * 64, "a" * 63, None],
       },
       ("projects/circle.json", "tokens"): {
         "token": ["USDC", f"USDC-{CONTRACT}", f"USDC-{ACCOUNT[:-1]}", f"US DC-{ACCOUNT}", ["USDC"], None],
@@ -426,6 +427,25 @@ class TheProof(unittest.TestCase):
   def test_a_page_shows_the_address(self):
     [(level, problem)] = self.found(pages={PAGE: "<p>Moved</p>"})
     self.assertEqual((level, problem), ("error", f"USDC token: {PAGE} does not show the address"))
+
+  def test_a_page_shows_a_transaction_in_which_the_address_pays(self):
+    hash = "ab" * 32
+    operations = f"{check.HORIZON}/transactions/{hash}/operations?limit=200"
+    [place] = [place for place, entry in enumerate(GOOD["projects/circle.json"]["addresses"]) if entry["source"] == PAGE]
+    files = copy.deepcopy(GOOD)
+    files["projects/circle.json"]["addresses"][place]["transaction"] = hash
+
+    def found(page=f'<a href="https://example.com/tx/{hash}">', worked=True, **change):
+      changes = [{"type": "transfer", "from": CONTRACT, "to": OTHER, **change}]
+      operation = {"transaction_successful": worked, "asset_balance_changes": changes}
+      answer = json.dumps({"_embedded": {"records": [{"transaction_successful": worked}, operation]}})
+      return self.found(files=files, pages={PAGE: page, operations: answer})
+
+    self.assertEqual(found(), [])
+    self.assertEqual(found(page=f"<p>{CONTRACT}</p>"), [("error", f"USDC token: {PAGE} does not show the transaction")])
+    unpaid = [("error", f"USDC token: the address does not pay in the transaction {hash}")]
+    for wrong in ({"from": OTHER, "to": CONTRACT}, {"type": "clawback"}, {"worked": False}):
+      self.assertEqual(found(**wrong), unpaid, wrong)
 
   def test_an_issue_shows_the_reported_address(self):
     [(level, problem)] = self.found("reports/12.json", pages={ISSUE: f"<p>{COPY}</p>"})

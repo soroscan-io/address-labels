@@ -40,6 +40,7 @@ body:
         One of these:
         - a link to a page of the organization that shows the address
         - the domain, when its stellar.toml lists the account and the account has it as home domain
+        - a link to a page of the organization, or of the company that made its wallet, that shows a transaction in which the address pays
         - for an exchange, a screenshot of its deposit screen with the address on it, without your memo and your balance
     validations:
       required: true
