@@ -1,0 +1,10 @@
+{
+  "name": "PayKit",
+  "kind": "tool",
+  "about": "A library with which web developers add payments from different providers.",
+  "website": "https://www.usepaykit.dev/",
+  "source_code": "https://github.com/payrouteshq/paykit-sdk",
+  "funding": [
+    { "program": "scf-build", "round": "#40", "source": "https://communityfund.stellar.org/project/paykit-csg" }
+  ]
+}
