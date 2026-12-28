@@ -1,0 +1,10 @@
+{
+  "name": "Tilt Pay",
+  "kind": "payments",
+  "about": "People pay online, in shops and each other with one app.",
+  "website": "https://tilt-pay.com/",
+  "docs": "https://hub.tilt-pay.com/docs",
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/tilt-pay-iq9" }
+  ]
+}
