@@ -1,0 +1,10 @@
+{
+  "name": "Credible",
+  "kind": "payments",
+  "about": "Companies collect and pay out money in other countries, with stablecoins in between.",
+  "website": "https://credible.finance/",
+  "docs": "https://docs.credible.finance/",
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/credible-finance-515" }
+  ]
+}
