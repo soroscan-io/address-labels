@@ -1,0 +1,10 @@
+{
+  "name": "Basilic",
+  "kind": "payments",
+  "about": "Companies in Latin America move money between banks, stablecoins and local payments.",
+  "website": "https://getbasilic.com/",
+  "docs": "https://docs.getbasilic.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/basilic-stablecoin-rails-for-latam-yvb" }
+  ]
+}
