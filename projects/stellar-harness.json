@@ -1,0 +1,10 @@
+{
+  "name": "Stellar Harness",
+  "kind": "tool",
+  "about": "Watches the Stellar accounts and contracts of a company and prepares repairs.",
+  "website": "https://www.stellarharness.xyz/",
+  "source_code": "https://github.com/devodii/stellar-harness",
+  "funding": [
+    { "program": "scf-build", "round": "#46", "source": "https://communityfund.stellar.org/project/stellar-harness-operations-agent-for-stellar-businesses-uar" }
+  ]
+}
