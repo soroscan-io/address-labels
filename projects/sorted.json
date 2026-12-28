@@ -1,0 +1,9 @@
+{
+  "name": "Sorted",
+  "kind": "wallet",
+  "about": "A wallet to send stablecoins and bitcoin home and get cash through mobile money.",
+  "website": "https://www.sorted.io/",
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/sorted-jqh" }
+  ]
+}
