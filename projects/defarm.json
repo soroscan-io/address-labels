@@ -1,0 +1,11 @@
+{
+  "name": "DeFarm",
+  "kind": "app",
+  "about": "Records where farm products come from, for producers, certifiers and authorities.",
+  "website": "https://defarm.net/",
+  "docs": "https://docs.defarm.net/",
+  "source_code": "https://github.com/defarm-repo",
+  "funding": [
+    { "program": "scf-build", "round": "#40", "source": "https://communityfund.stellar.org/project/defarm-tuy" }
+  ]
+}
