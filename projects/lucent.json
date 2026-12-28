@@ -1,0 +1,17 @@
+{
+  "name": "Lucent",
+  "kind": "stablecoin",
+  "about": "People deposit XLM here and get starUSD, a token that follows the dollar.",
+  "website": "https://starusd.xyz/",
+  "docs": "https://docs.starusd.xyz/",
+  "addresses": [
+    {
+      "address": "GCN5SCMI2XXOOUBCGFWXYUH7UZGZ6I5OVOIIEMSQYPURFZMAOQMILCKR",
+      "name": "Lucent validator",
+      "source": "https://starusd.xyz/.well-known/stellar.toml"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/lucent-ucn" }
+  ]
+}
