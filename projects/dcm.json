@@ -3,7 +3,7 @@
   "kind": "payments",
   "about": "Gives banks the technology to hold money as tokens and to pay each other with it.",
   "website": "https://dcm.systems/",
-  "tokens": ["UAH-GCJI3CP2NL6NWSCHM36XBQYCBHOTVVZWEXZALWON34KAYUGF6GEVNRTS"],
+  "tokens": [{ "token": "UAH-GCJI3CP2NL6NWSCHM36XBQYCBHOTVVZWEXZALWON34KAYUGF6GEVNRTS", "name": "TPN UAH" }],
   "addresses": [
     {
       "address": "GCJI3CP2NL6NWSCHM36XBQYCBHOTVVZWEXZALWON34KAYUGF6GEVNRTS",

@@ -5,7 +5,7 @@
   "website": "https://avant.capital/",
   "docs": "https://docs.avant.capital/",
   "source_code": "https://github.com/Avant-Protocol",
-  "tokens": ["savUSD-GBCSESJONU4FJGIRC4UTDHQFE43IL4U4I4HP5JKPKAJVNMQO76672MJJ"],
+  "tokens": [{ "token": "savUSD-GBCSESJONU4FJGIRC4UTDHQFE43IL4U4I4HP5JKPKAJVNMQO76672MJJ", "name": "Staked avUSD" }],
   "addresses": [
     {
       "address": "CBW5332J2RUTSOIUESSNBNLESPEIEUG6G4LOQOAM6IP3ANORCMN5CPQB",

@@ -3,7 +3,7 @@
   "kind": "payments",
   "about": "An app store that takes its own token as payment; its pages have not changed for years.",
   "website": "https://mobius.network/",
-  "tokens": ["MOBI-GA6HCMBLTZS5VYYBCATRBRZ3BZJMAFUDKYYF6AH6MVCMGWMRDNSWJPIH"],
+  "tokens": [{ "token": "MOBI-GA6HCMBLTZS5VYYBCATRBRZ3BZJMAFUDKYYF6AH6MVCMGWMRDNSWJPIH", "name": "Mobius" }],
   "addresses": [
     {
       "address": "GA6HCMBLTZS5VYYBCATRBRZ3BZJMAFUDKYYF6AH6MVCMGWMRDNSWJPIH",

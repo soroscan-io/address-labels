@@ -4,7 +4,7 @@
   "about": "People swap tokens here and add to shared pools to earn a part of the fees.",
   "website": "https://www.phoenix-hub.io/",
   "source_code": "https://github.com/Phoenix-Protocol-Group",
-  "tokens": ["PHO-GAX5TXB5RYJNLBUR477PEXM4X75APK2PGMTN6KEFQSESGWFXEAKFSXJO"],
+  "tokens": [{ "token": "PHO-GAX5TXB5RYJNLBUR477PEXM4X75APK2PGMTN6KEFQSESGWFXEAKFSXJO", "name": "Phoenix token" }],
   "addresses": [
     {
       "address": "CCLZRD4E72T7JCZCN3P7KNPYNXFYKQCL64ECLX7WP5GNVYPYJGU2IO2G",

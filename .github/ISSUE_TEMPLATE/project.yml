@@ -52,6 +52,8 @@ body:
         Each address with a proof, which is one of these:
         - a link to a page of the project that shows the address
         - the domain, when its stellar.toml lists the account and the account has it as home domain
+
+        For an issuer also its tokens, each with its code and its full name, such as BLND, Blend Token
     validations:
       required: true
   - type: textarea

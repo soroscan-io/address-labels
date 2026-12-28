@@ -4,7 +4,7 @@
   "about": "People lend and borrow tokens here in separate pools; it builds on the code of Blend.",
   "website": "https://blnt.trade/",
   "source_code": "https://github.com/BLNT-Protocol",
-  "tokens": ["BLNT-GAP2ACGH3O6TRFAERGM4USJ6XWU3U2BFIK224JPV6NI3CUNEEEGTBTFB"],
+  "tokens": [{ "token": "BLNT-GAP2ACGH3O6TRFAERGM4USJ6XWU3U2BFIK224JPV6NI3CUNEEEGTBTFB", "name": "BLNT Protocol" }],
   "addresses": [
     {
       "address": "CAHCUKBPTW5DR5RNXOHCTJD5U76A6EEZXYZAQFRQEEQRXQ3CRUZ6Z3MO",

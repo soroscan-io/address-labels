@@ -4,7 +4,7 @@
   "about": "Cards and accounts that let people and businesses pay with crypto and normal money.",
   "website": "https://www.wirexapp.com/",
   "docs": "https://docs.wirexapp.com/",
-  "tokens": ["WXT-GASBLVHS5FOABSDNW5SPPH3QRJYXY5JHA2AOA2QHH2FJLZBRXSG4SWXT"],
+  "tokens": [{ "token": "WXT-GASBLVHS5FOABSDNW5SPPH3QRJYXY5JHA2AOA2QHH2FJLZBRXSG4SWXT", "name": "Wirex Token" }],
   "addresses": [
     {
       "address": "GASBLVHS5FOABSDNW5SPPH3QRJYXY5JHA2AOA2QHH2FJLZBRXSG4SWXT",

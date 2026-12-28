@@ -3,7 +3,7 @@
   "kind": "stablecoin",
   "about": "Issues EURS, a token that follows the euro.",
   "website": "https://stasis.net/",
-  "tokens": ["EURS-GC5FGCDEOGOGSNWCCNKS3OMEVDHTE3Q5A5FEQWQKV3AXA7N6KDQ2CUZJ"],
+  "tokens": [{ "token": "EURS-GC5FGCDEOGOGSNWCCNKS3OMEVDHTE3Q5A5FEQWQKV3AXA7N6KDQ2CUZJ", "name": "STASIS EURS" }],
   "addresses": [
     {
       "address": "GC5FGCDEOGOGSNWCCNKS3OMEVDHTE3Q5A5FEQWQKV3AXA7N6KDQ2CUZJ",

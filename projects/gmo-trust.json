@@ -1,10 +1,10 @@
 {
   "name": "GMO Trust",
   "kind": "stablecoin",
-  "about": "It is winding down its two tokens, which follow the yen and the dollar.",
+  "about": "Made two tokens that followed the yen and the dollar, and has closed.",
   "tokens": [
-    "GYEN-GDF6VOEGRWLOZ64PQQGKD2IYWA22RLT37GJKS2EJXZHT2VLAGWLC5TOB",
-    "ZUSD-GDF6VOEGRWLOZ64PQQGKD2IYWA22RLT37GJKS2EJXZHT2VLAGWLC5TOB"
+    { "token": "GYEN-GDF6VOEGRWLOZ64PQQGKD2IYWA22RLT37GJKS2EJXZHT2VLAGWLC5TOB", "name": "GYEN" },
+    { "token": "ZUSD-GDF6VOEGRWLOZ64PQQGKD2IYWA22RLT37GJKS2EJXZHT2VLAGWLC5TOB", "name": "ZUSD" }
   ],
   "addresses": [
     {

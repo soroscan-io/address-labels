@@ -5,7 +5,7 @@
   "website": "https://xlm.domains/",
   "docs": "https://xlm.domains/docs",
   "source_code": "https://github.com/xlmdomains",
-  "tokens": ["XLD-GBE6IZPK5MPLVPMD3NZ2YW5BY4GBB5IDYDXTIERGA3A5S2XANCUCTXLD"],
+  "tokens": [{ "token": "XLD-GBE6IZPK5MPLVPMD3NZ2YW5BY4GBB5IDYDXTIERGA3A5S2XANCUCTXLD", "name": "XLD Vault Receipt" }],
   "addresses": [
     {
       "address": "CCHHGIOBKTFUS4XFJ3VGPOHT3ZWT3NYMFBPA6RFXFHM62Y6R4SG7CK2U",

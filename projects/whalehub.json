@@ -4,7 +4,7 @@
   "about": "People put in AQUA here; it votes for them on Aquarius and pays them the rewards.",
   "website": "https://whalehub.io/",
   "docs": "https://whalehub-1.gitbook.io/whalehub",
-  "tokens": ["BLUB-GDERSSCKJQPPXUQOZIOXGRVAGNLVPVZCJ2MAX7RCMVMWGRPVAEG7XGTK"],
+  "tokens": [{ "token": "BLUB-GDERSSCKJQPPXUQOZIOXGRVAGNLVPVZCJ2MAX7RCMVMWGRPVAEG7XGTK", "name": "Blubber Token" }],
   "addresses": [
     {
       "address": "GDERSSCKJQPPXUQOZIOXGRVAGNLVPVZCJ2MAX7RCMVMWGRPVAEG7XGTK",

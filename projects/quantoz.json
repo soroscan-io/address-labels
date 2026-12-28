@@ -6,8 +6,8 @@
   "docs": "https://docs.quantoz.com/",
   "source_code": "https://github.com/QuantozTechnology",
   "tokens": [
-    "EURQ-GCA6KZBWPBOEF6M2MZBTXRMKLMWRZOUCL2JFSIDT3WTDBOFIVDC4C4CE",
-    "USDQ-GCA6KZBWPBOEF6M2MZBTXRMKLMWRZOUCL2JFSIDT3WTDBOFIVDC4C4CE"
+    { "token": "EURQ-GCA6KZBWPBOEF6M2MZBTXRMKLMWRZOUCL2JFSIDT3WTDBOFIVDC4C4CE", "name": "Quantoz EURQ" },
+    { "token": "USDQ-GCA6KZBWPBOEF6M2MZBTXRMKLMWRZOUCL2JFSIDT3WTDBOFIVDC4C4CE", "name": "Quantoz USDQ" }
   ],
   "addresses": [
     {

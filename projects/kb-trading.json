@@ -3,7 +3,7 @@
   "kind": "bridge",
   "about": "Turns bitcoin into BTCLN, a token on Stellar, and back.",
   "website": "https://kbtrading.org/",
-  "tokens": ["BTCLN-GDPKQ2TSNJOFSEE7XSUXPWRP27H6GFGLWD7JCHNEYYWQVGFA543EVBVT"],
+  "tokens": [{ "token": "BTCLN-GDPKQ2TSNJOFSEE7XSUXPWRP27H6GFGLWD7JCHNEYYWQVGFA543EVBVT", "name": "Bitcoin Lightning" }],
   "addresses": [
     {
       "address": "GDPKQ2TSNJOFSEE7XSUXPWRP27H6GFGLWD7JCHNEYYWQVGFA543EVBVT",

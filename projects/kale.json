@@ -5,7 +5,7 @@
   "website": "https://kalefarm.xyz/",
   "docs": "https://kalefarm.xyz/about/",
   "source_code": "https://github.com/kalepail/KALE-sc",
-  "tokens": ["KALE-GBDVX4VELCDSQ54KQJYTNHXAHFLBCA77ZY2USQBM4CSHTTV7DME7KALE"],
+  "tokens": [{ "token": "KALE-GBDVX4VELCDSQ54KQJYTNHXAHFLBCA77ZY2USQBM4CSHTTV7DME7KALE", "name": "The Blockchain Superfood" }],
   "addresses": [
     {
       "address": "CDL74RF5BLYR2YBLCCI7F5FB6TPSCLKEJUBSD2RSVWZ4YHF3VMFAIGWA",

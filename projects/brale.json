@@ -4,7 +4,7 @@
   "about": "Companies use it to issue dollar tokens of their own.",
   "website": "https://brale.xyz/",
   "docs": "https://docs.brale.xyz/",
-  "tokens": ["SBC-GCQCNWT22JDLENQAVIE6DRJGHWAQ6EX2H5ABGPV55EJUPPZM5UA7KHZR"],
+  "tokens": [{ "token": "SBC-GCQCNWT22JDLENQAVIE6DRJGHWAQ6EX2H5ABGPV55EJUPPZM5UA7KHZR", "name": "Stable Coin" }],
   "addresses": [
     {
       "address": "GCQCNWT22JDLENQAVIE6DRJGHWAQ6EX2H5ABGPV55EJUPPZM5UA7KHZR",

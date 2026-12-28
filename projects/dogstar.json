@@ -5,7 +5,7 @@
   "website": "https://www.dogstarcoin.com/",
   "docs": "https://dogstar.gitbook.io/dogstar-coin/",
   "source_code": "https://github.com/dogstarapps",
-  "tokens": ["XTAR-GAORYJ3KBDGIM7FFSKVUJHJ5NEFWIRDIAGGBJBJS7TY6ECZS53257IG4"],
+  "tokens": [{ "token": "XTAR-GAORYJ3KBDGIM7FFSKVUJHJ5NEFWIRDIAGGBJBJS7TY6ECZS53257IG4", "name": "XTAR" }],
   "addresses": [
     {
       "address": "GAORYJ3KBDGIM7FFSKVUJHJ5NEFWIRDIAGGBJBJS7TY6ECZS53257IG4",

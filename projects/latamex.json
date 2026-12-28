@@ -3,7 +3,7 @@
   "kind": "payments",
   "about": "Helps businesses in Latin America move money between local currencies and crypto.",
   "website": "https://www.latamex.com/",
-  "tokens": ["ARST-GCSAZVWXZKWS4XS223M5F54H2B6XPIIXZZGP7KEAIU6YSL5HDRGCI3DG"],
+  "tokens": [{ "token": "ARST-GCSAZVWXZKWS4XS223M5F54H2B6XPIIXZZGP7KEAIU6YSL5HDRGCI3DG", "name": "ARST" }],
   "addresses": [
     {
       "address": "GCSAZVWXZKWS4XS223M5F54H2B6XPIIXZZGP7KEAIU6YSL5HDRGCI3DG",
