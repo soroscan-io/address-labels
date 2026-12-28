@@ -1,0 +1,9 @@
+{
+  "name": "DigitPay",
+  "kind": "wallet",
+  "about": "A wallet for people in Africa to hold several currencies and spend them locally.",
+  "website": "https://digitpay.finance/",
+  "funding": [
+    { "program": "scf-build", "round": "#42", "source": "https://communityfund.stellar.org/project/digitpay-finance-nhb" }
+  ]
+}
