@@ -1,0 +1,10 @@
+{
+  "name": "The Aha Company",
+  "kind": "service",
+  "about": "A team of developers that connects stablecoins and funds to Stellar and other networks.",
+  "website": "https://theaha.co/",
+  "source_code": "https://github.com/theahaco",
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/smart-account-onboarding-8yr" }
+  ]
+}
