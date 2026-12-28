@@ -1,0 +1,10 @@
+{
+  "name": "Micro-Be",
+  "kind": "app",
+  "about": "Makes access cards and meters for water and power in French marinas.",
+  "website": "https://www.micro-be.com/",
+  "source_code": "https://github.com/eric-microbe/micro-be-stellar",
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/micro-be-k9o" }
+  ]
+}
