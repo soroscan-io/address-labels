@@ -1,0 +1,16 @@
+{
+  "name": "Solang",
+  "kind": "tool",
+  "about": "Lets developers write Stellar contracts in the Solidity language.",
+  "website": "https://solang.io/",
+  "docs": "https://solang.readthedocs.io/",
+  "source_code": "https://github.com/hyperledger-solang",
+  "funding": [
+    { "program": "scf-build", "round": "#33", "source": "https://communityfund.stellar.org/project/hyperledger-solang-dwa" },
+    { "program": "scf-public-goods", "round": "Q4 2026", "source": "https://communityfund.stellar.org/project/hyperledger-solang-dwa" },
+    { "program": "scf-public-goods", "round": "Q3 2026", "source": "https://communityfund.stellar.org/project/hyperledger-solang-dwa" },
+    { "program": "scf-public-goods", "round": "Q2 2026", "source": "https://communityfund.stellar.org/project/hyperledger-solang-dwa" },
+    { "program": "scf-legacy", "round": "#23", "source": "https://communityfund.stellar.org/project/hyperledger-solang-dwa" },
+    { "program": "scf-legacy", "round": "#20", "source": "https://communityfund.stellar.org/project/hyperledger-solang-dwa" }
+  ]
+}
