@@ -1,0 +1,11 @@
+{
+  "name": "Rust Soroban Client",
+  "kind": "tool",
+  "about": "A Rust library for programs that talk to Stellar contracts.",
+  "source_code": "https://github.com/rahul-soshte/rs-soroban-client",
+  "funding": [
+    { "program": "scf-build", "round": "#32", "source": "https://communityfund.stellar.org/project/rust-soroban-client-library-db2" },
+    { "program": "scf-public-goods", "round": "Q4 2026", "source": "https://communityfund.stellar.org/project/rust-soroban-client-library-db2" },
+    { "program": "scf-legacy", "round": "#17", "source": "https://communityfund.stellar.org/project/rust-soroban-client-library-db2" }
+  ]
+}
