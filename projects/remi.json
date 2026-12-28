@@ -1,0 +1,9 @@
+{
+  "name": "REMI",
+  "kind": "payments",
+  "about": "Connects payment companies so that money moves between countries at once.",
+  "website": "https://remi.ae/",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/remi-w0j" }
+  ]
+}
