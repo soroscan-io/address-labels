@@ -1,0 +1,10 @@
+{
+  "name": "JoonaPay",
+  "kind": "payments",
+  "about": "Companies in French-speaking West Africa manage payments, expenses and accounts here.",
+  "website": "https://joonapay.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#46", "source": "https://communityfund.stellar.org/project/joonapay-ego" },
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/joonapay-ego" }
+  ]
+}
