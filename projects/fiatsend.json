@@ -1,0 +1,10 @@
+{
+  "name": "Fiatsend",
+  "kind": "payments",
+  "about": "Companies collect local money or USDC and pay wages and suppliers from it.",
+  "website": "https://fiatsend.com/",
+  "source_code": "https://github.com/fiatsend",
+  "funding": [
+    { "program": "scf-build", "round": "#43", "source": "https://communityfund.stellar.org/project/fiatsend-kfw" }
+  ]
+}
