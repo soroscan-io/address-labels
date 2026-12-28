@@ -1,0 +1,9 @@
+{
+  "name": "Paycashless",
+  "kind": "payments",
+  "about": "Shops take payments with card machines, invoices and online checkouts.",
+  "website": "https://paycashless.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/paycashless-ke7" }
+  ]
+}
