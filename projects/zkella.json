@@ -1,0 +1,10 @@
+{
+  "name": "zKella",
+  "kind": "tool",
+  "about": "Private transfers on Stellar that can still be shown to an auditor.",
+  "website": "https://zkella.com/",
+  "source_code": "https://github.com/ZKELLA-org/zkella",
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/zkella-protocol-sib" }
+  ]
+}
