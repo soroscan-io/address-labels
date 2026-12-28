@@ -1,0 +1,12 @@
+{
+  "name": "Lumen Loop",
+  "kind": "app",
+  "about": "News, projects, events and funding from the Stellar ecosystem in one place.",
+  "website": "https://lumenloop.com/",
+  "source_code": "https://github.com/lumenloop",
+  "funding": [
+    { "program": "scf-build", "round": "#35", "source": "https://communityfund.stellar.org/project/lumen-loop-fih" },
+    { "program": "scf-public-goods", "round": "Q4 2026", "source": "https://communityfund.stellar.org/project/lumen-loop-fih" },
+    { "program": "scf-legacy", "round": "#26", "source": "https://communityfund.stellar.org/project/lumen-loop-fih" }
+  ]
+}
