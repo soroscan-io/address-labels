@@ -1,0 +1,11 @@
+{
+  "name": "GrantFox",
+  "kind": "app",
+  "about": "Developers find open source work on Stellar projects here and earn rewards.",
+  "website": "https://grantfox.xyz/",
+  "docs": "https://docs.grantfox.xyz/",
+  "source_code": "https://github.com/GrantChain",
+  "funding": [
+    { "program": "scf-build", "round": "#40", "source": "https://communityfund.stellar.org/project/grantfox-4zq" }
+  ]
+}
