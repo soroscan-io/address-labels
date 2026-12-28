@@ -1,0 +1,18 @@
+{
+  "name": "rail402",
+  "kind": "tool",
+  "about": "Settles payments between programs on Stellar and lists services that they can buy.",
+  "website": "https://rail402.dev/",
+  "docs": "https://docs.rail402.dev/",
+  "source_code": "https://github.com/tolgayayci/rail402",
+  "addresses": [
+    {
+      "address": "CAHZA4BYDJFQLNYX43LVPKN676IDELNIKP7BOYF2CT7MR2OG2BAZZHT4",
+      "name": "rail402 upto contract",
+      "source": "https://docs.rail402.dev/reference/upto-contract"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/rail402-x402-facilitator-bazaar-for-stellar-ygu" }
+  ]
+}
