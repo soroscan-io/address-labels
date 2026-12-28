@@ -1,0 +1,16 @@
+{
+  "name": "Obsrvr",
+  "kind": "tool",
+  "about": "Runs access points, data feeds and explorers for Stellar.",
+  "website": "https://www.withobsrvr.com/",
+  "docs": "https://docs.withobsrvr.com/",
+  "source_code": "https://github.com/withObsrvr",
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/obsrvr-prism-fvl" },
+    { "program": "scf-build", "round": "#35", "source": "https://communityfund.stellar.org/project/flow-sbr" },
+    { "program": "scf-public-goods", "round": "Q4 2026", "source": "https://communityfund.stellar.org/project/obsrvr-prism-fvl" },
+    { "program": "scf-public-goods", "round": "Q3 2026", "source": "https://communityfund.stellar.org/project/obsrvr-prism-fvl" },
+    { "program": "scf-legacy", "round": "#13", "source": "https://communityfund.stellar.org/project/horizon-as-a-service-8xw" },
+    { "program": "scf-legacy", "round": "#11", "source": "https://communityfund.stellar.org/project/horizon-as-a-service-8xw" }
+  ]
+}
