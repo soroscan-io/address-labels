@@ -1,0 +1,9 @@
+{
+  "name": "Balance",
+  "kind": "service",
+  "about": "A company that keeps digital assets safe for institutions, with insurance.",
+  "website": "https://balance.ca/",
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/balance-institutional-custody-and-payments-for-stellar-syw" }
+  ]
+}
