@@ -1,0 +1,9 @@
+{
+  "name": "Prism",
+  "kind": "defi",
+  "about": "An app to swap tokens on several networks.",
+  "website": "https://prismfi.cc/",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/prism-dxb" }
+  ]
+}
