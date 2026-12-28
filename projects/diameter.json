@@ -1,0 +1,10 @@
+{
+  "name": "Diameter Pay",
+  "kind": "payments",
+  "about": "Companies open dollar accounts and send payments through one API.",
+  "website": "https://diameterpay.com/",
+  "docs": "https://api.sandbox.diameterpay.com/docs",
+  "funding": [
+    { "program": "scf-build", "round": "#40", "source": "https://communityfund.stellar.org/project/diameter-pay-c96" }
+  ]
+}
