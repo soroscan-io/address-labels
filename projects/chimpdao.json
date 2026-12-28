@@ -1,0 +1,40 @@
+{
+  "name": "ChimpDAO",
+  "kind": "wallet",
+  "about": "A Stellar wallet for iPhone that signs with a physical card.",
+  "website": "https://chimpdao.xyz/",
+  "docs": "https://chimpdao.xyz/docs/",
+  "addresses": [
+    {
+      "address": "CDD4EK5ILEECEZKTON3PC5YWQFMFODMG4X27TTNIZ7WQT3KUR5C7DWYU",
+      "name": "ChimpDAO pocket factory",
+      "tags": ["factory"],
+      "source": "https://chimpdao.xyz/docs/deployment"
+    },
+    {
+      "address": "CAQZ4SWXVCSWMXP42TGMAFVMOPWSIBI27AUL3VHEOOEIEW6L4RXX2Y7W",
+      "name": "ChimpDAO router",
+      "tags": ["router"],
+      "source": "https://chimpdao.xyz/docs/deployment"
+    },
+    {
+      "address": "CCWQBP7UOTSHMNEVE2P2DCLNI37CFA4WNPMUBNES5BH7QEEEUBXL7Y5Z",
+      "name": "ChimpDAO collection",
+      "source": "https://chimpdao.xyz/docs/deployment"
+    },
+    {
+      "address": "CCTPN4LRCNJBLC3VVEYET7MRLQHSAAXTQG4YBG7W3HORHZFHJIIQ7BLO",
+      "name": "ChimpDAO cards",
+      "source": "https://chimpdao.xyz/docs/deployment"
+    },
+    {
+      "address": "CD6TCEK4DUGLZJ77YGOIVLNHTQ2HDVBULNAX7MOKPMHCPB6LKSDNMEWA",
+      "name": "Chimp OG cards",
+      "source": "https://chimpdao.xyz/docs/deployment"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/chimpdao-kzh" },
+    { "program": "scf-build", "round": "#38", "source": "https://communityfund.stellar.org/project/chimpdao-kzh" }
+  ]
+}
