@@ -1,0 +1,24 @@
+{
+  "name": "Sub Rosa",
+  "kind": "app",
+  "about": "Auctions on Stellar in which bids stay secret until the end.",
+  "website": "https://www.sub-rosa.online/",
+  "source_code": "https://github.com/karagozemin/Sub-Rosa",
+  "addresses": [
+    {
+      "address": "CDQOFNCJE5Z4ZZL76DU5652FOUKJVEIZWHFGCZVWH63UYBGPSZIPC325",
+      "name": "Sub Rosa auctions v2",
+      "tags": ["market"],
+      "source": "https://raw.githubusercontent.com/karagozemin/Sub-Rosa/main/README.md"
+    },
+    {
+      "address": "CA7KSDEYJEPGZEB2ZROTLUWKQQ6GIRIQNGG6Z745MZ34QHP4UJPWODEX",
+      "name": "Sub Rosa v1",
+      "tags": ["old"],
+      "source": "https://raw.githubusercontent.com/karagozemin/Sub-Rosa/main/README.md"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#46", "source": "https://communityfund.stellar.org/project/sub-rosa-wk2" }
+  ]
+}
