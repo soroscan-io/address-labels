@@ -1,0 +1,19 @@
+{
+  "name": "WOWMAX",
+  "kind": "defi",
+  "about": "Compares ways to swap tokens over many markets.",
+  "website": "https://wowmax.exchange/",
+  "docs": "https://docs.wowmax.exchange/product-docs",
+  "source_code": "https://github.com/wowmax-exchange",
+  "addresses": [
+    {
+      "address": "CBMPYAEOGQUJ3LVMFXPN3X4GVNPPEI6FVG6YC7HYBYSN26KODOLUSNPF",
+      "name": "WOWMAX router",
+      "tags": ["router"],
+      "source": "https://raw.githubusercontent.com/wowmax-exchange/wowmax-stellar-contracts/master/README.md"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#43", "source": "https://communityfund.stellar.org/project/wowmax-mpw" }
+  ]
+}
