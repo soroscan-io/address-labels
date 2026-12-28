@@ -1,0 +1,10 @@
+{
+  "name": "HedgePay",
+  "kind": "wallet",
+  "about": "People get account numbers in the US and Europe and hold digital dollars and euros.",
+  "website": "https://hedgepay.app/",
+  "source_code": "https://github.com/hedgepayapp",
+  "funding": [
+    { "program": "scf-build", "round": "#40", "source": "https://communityfund.stellar.org/project/hedgepay-gxa" }
+  ]
+}
