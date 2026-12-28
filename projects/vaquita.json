@@ -1,0 +1,10 @@
+{
+  "name": "Vaquita",
+  "kind": "defi",
+  "about": "People save together, and who stays to the end gets a share from those who leave early.",
+  "website": "https://www.vaquita.fi/",
+  "source_code": "https://github.com/vaquita-labs",
+  "funding": [
+    { "program": "scf-build", "round": "#42", "source": "https://communityfund.stellar.org/project/vaquita-gamified-finance-pqq" }
+  ]
+}
