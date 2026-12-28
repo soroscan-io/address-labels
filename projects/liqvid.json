@@ -1,0 +1,11 @@
+{
+  "name": "Liqvid",
+  "kind": "rwa",
+  "about": "A marketplace where professional investors buy tokenized private investments.",
+  "website": "https://liqvid.xyz/",
+  "source_code": "https://github.com/Asterizm-Protocol/asterizm-contracts-stellar",
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/liqvid-hrr" },
+    { "program": "scf-build", "round": "#37", "source": "https://communityfund.stellar.org/project/liqvid-hrr" }
+  ]
+}
