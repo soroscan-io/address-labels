@@ -1,0 +1,10 @@
+{
+  "name": "XCCY",
+  "kind": "defi",
+  "about": "People swap changing interest rates of loans and deposits for fixed ones.",
+  "website": "https://xccy.finance/",
+  "source_code": "https://github.com/xccy-labs",
+  "funding": [
+    { "program": "scf-build", "round": "#43", "source": "https://communityfund.stellar.org/project/xccy-ntf" }
+  ]
+}
