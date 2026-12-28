@@ -1,0 +1,11 @@
+{
+  "name": "Account Demolisher",
+  "kind": "app",
+  "about": "Closes a Stellar account and sends what is left in it to another one.",
+  "website": "https://demolisher.app/",
+  "docs": "https://docs.demolisher.app/",
+  "source_code": "https://github.com/bytemaster333/account-demolisher",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/account-demolisher-bfe" }
+  ]
+}
