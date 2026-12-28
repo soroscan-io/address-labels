@@ -1,0 +1,12 @@
+{
+  "name": "CashAbroad",
+  "kind": "payments",
+  "about": "Importers and exporters pay suppliers in other countries with stablecoins.",
+  "website": "https://www.cashabroad.one/",
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/cashabroad-smart-treasury-wla" },
+    { "program": "scf-legacy", "round": "#21", "source": "https://communityfund.stellar.org/project/cashabroad-o7v" },
+    { "program": "scf-legacy", "round": "#14", "source": "https://communityfund.stellar.org/project/cashabroad-o7v" },
+    { "program": "scf-legacy", "round": "#11", "source": "https://communityfund.stellar.org/project/cashabroad-o7v" }
+  ]
+}
