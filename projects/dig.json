@@ -1,0 +1,10 @@
+{
+  "name": "Dig",
+  "kind": "app",
+  "about": "A trading screen with data and alerts about tokens.",
+  "website": "https://getdig.ai/",
+  "docs": "https://docs.getdig.ai/dig",
+  "funding": [
+    { "program": "scf-build", "round": "#43", "source": "https://communityfund.stellar.org/project/dig-xgg" }
+  ]
+}
