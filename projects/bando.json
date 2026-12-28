@@ -1,0 +1,9 @@
+{
+  "name": "Bando",
+  "kind": "app",
+  "about": "Companies in Mexico put idle money into tokenized government bonds here.",
+  "website": "https://bando.cool/",
+  "funding": [
+    { "program": "scf-build", "round": "#42", "source": "https://communityfund.stellar.org/project/bando-lbi" }
+  ]
+}
