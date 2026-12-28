@@ -172,6 +172,7 @@ PROJECT = {
   "tokens": (is_filled, "has to be a list with at least one token"),
   "addresses": ADDRESSES,
   "funding": (is_filled, "has to be a list with at least one award"),
+  "gone": (lambda value: value is True, "has to be true, or be left out for a project that can be used"),
 }
 AWARD = {
   "program": one_of(list(PROGRAMS)),
@@ -195,7 +196,7 @@ NAMED = {
 CASE = {"addresses": ADDRESSES, "domains": DOMAINS}
 REPORTED = {"address": ADDRESS, "note": NOTE}
 REPORTED_DOMAIN = {"domain": DOMAIN, "note": NOTE}
-OPTIONAL = {"website", "docs", "source_code", "tokens", "tags", "transaction", "funding"}
+OPTIONAL = {"website", "docs", "source_code", "tokens", "tags", "transaction", "funding", "gone"}
 
 # for each file, the fields it has and the fields of the entries in its lists
 SHAPES = {
@@ -292,6 +293,8 @@ def problems_in(name, content):
       problems += [f"{field}, entry {position}: {problem}" for problem in problems_with(entry, rules_of_entry)]
   if problems:
     return problems
+  if "gone" in content and "website" in content:
+    problems.append("website: has to be left out for a project that is gone, because its name can end up with a thief")
   awards = Counter((award["program"], award["round"]) for award in content.get("funding", []))
   problems += [f"funding: {' '.join(award)} stands there {count} times" for award, count in awards.items() if count > 1]
   return problems + (problems_with_tokens(content) if "tokens" in content else [])

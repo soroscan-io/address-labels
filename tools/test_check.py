@@ -98,6 +98,7 @@ class TheFiles(unittest.TestCase):
       "tokens": [[], TOKEN, {TOKEN: "USD Coin"}, None],
       "addresses": [[], ACCOUNT, None],
       "funding": [[], "scf-build", AWARD, None],
+      "gone": [False, "true", 1, None],
     }
     self.assertEqual(set(wrong), set(check.PROJECT))
     for field, values in wrong.items():
@@ -218,6 +219,15 @@ class TheFiles(unittest.TestCase):
     [(_, problem)] = problems(without_address(tokens=GOOD["projects/circle.json"]["tokens"]))
     self.assertIn("is not one of the addresses with the tag issuer", problem)
     self.assertEqual(len(problems(without_address(addresses=[]))), 1)
+
+  def test_a_project_that_is_gone_has_no_website(self):
+    files = without_address(gone=True)
+    [(_, problem)] = problems(files)
+    self.assertTrue(problem.startswith("website: has to be left out "), problem)
+    del files["projects/circle.json"]["website"]
+    self.assertEqual(problems(files), [])
+    [project] = build.build(files)["projects"]
+    self.assertIs(project["gone"], True)
 
   def test_an_award_stands_there_once(self):
     others = [{**AWARD, "round": "#45"}, {**AWARD, "program": "scf-public-goods", "round": "Q4 2026"}]
