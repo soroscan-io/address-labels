@@ -1,0 +1,12 @@
+{
+  "name": "57Blocks",
+  "kind": "service",
+  "about": "A software studio that builds products for clients and has made tools for Stellar contracts.",
+  "website": "https://57blocks.com/",
+  "source_code": "https://github.com/57blocks",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/soroban-contract-source-verification-service-bax" },
+    { "program": "scf-build", "round": "#31", "source": "https://communityfund.stellar.org/project/soroban-resource-usage-reporter-u8j" },
+    { "program": "scf-legacy", "round": "#27", "source": "https://communityfund.stellar.org/project/soroban-timelock-contract-eme" }
+  ]
+}
