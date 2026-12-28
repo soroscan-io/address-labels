@@ -1,0 +1,9 @@
+{
+  "name": "Neko",
+  "kind": "defi",
+  "about": "People in Latin America save in tokenized assets here.",
+  "website": "https://www.tryneko.io/",
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/neko-j49" }
+  ]
+}
