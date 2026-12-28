@@ -1,0 +1,10 @@
+{
+  "name": "Fuul",
+  "kind": "tool",
+  "about": "Companies run programs here that reward people for bringing in new users.",
+  "website": "https://www.fuul.xyz/",
+  "docs": "https://docs.fuul.xyz/",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/fuul-gtw" }
+  ]
+}
