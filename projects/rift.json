@@ -1,0 +1,10 @@
+{
+  "name": "Rift",
+  "kind": "payments",
+  "about": "People send money to mobile wallets and banks in Africa and trade USDC for local money.",
+  "website": "https://riftfi.com/",
+  "docs": "https://portal.riftfi.com/docs",
+  "funding": [
+    { "program": "scf-build", "round": "#46", "source": "https://communityfund.stellar.org/project/rift-ylp" }
+  ]
+}
