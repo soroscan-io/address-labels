@@ -1,0 +1,14 @@
+{
+  "name": "Stellarchain",
+  "kind": "tool",
+  "about": "An explorer for accounts, transactions, assets and contracts on Stellar.",
+  "website": "https://stellarchain.io/",
+  "source_code": "https://github.com/stellarchain",
+  "funding": [
+    { "program": "scf-public-goods", "round": "Q3 2026", "source": "https://communityfund.stellar.org/project/stellarchainio-ypp" },
+    { "program": "scf-public-goods", "round": "Q2 2026", "source": "https://communityfund.stellar.org/project/stellarchainio-ypp" },
+    { "program": "scf-public-goods", "round": "Q1 2026", "source": "https://communityfund.stellar.org/project/stellarchainio-ypp" },
+    { "program": "scf-legacy", "round": "#23", "source": "https://communityfund.stellar.org/project/stellarchainio-ypp" },
+    { "program": "scf-legacy", "round": "#19", "source": "https://communityfund.stellar.org/project/stellarchainio-ypp" }
+  ]
+}
