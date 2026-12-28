@@ -1,0 +1,12 @@
+{
+  "name": "BP Ventures",
+  "kind": "payments",
+  "about": "Makes wallets and payment services that other companies offer under their own name.",
+  "website": "https://www.bpventures.us/",
+  "docs": "https://docs.bpventures.us/",
+  "source_code": "https://github.com/bp-ventures",
+  "funding": [
+    { "program": "scf-build", "round": "#40", "source": "https://communityfund.stellar.org/project/bpv-stellarmesh-anchor-afq" },
+    { "program": "scf-legacy", "round": "#10", "source": "https://communityfund.stellar.org/project/bpv-stellarmesh-anchor-afq" }
+  ]
+}
