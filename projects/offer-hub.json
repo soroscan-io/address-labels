@@ -1,0 +1,10 @@
+{
+  "name": "OFFER-HUB",
+  "kind": "app",
+  "about": "Freelancers and clients find each other here and pay with crypto.",
+  "website": "https://www.offer-hub.org/",
+  "source_code": "https://github.com/OFFER-HUB",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/offer-hub-o3j" }
+  ]
+}
