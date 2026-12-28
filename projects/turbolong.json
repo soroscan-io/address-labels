@@ -1,0 +1,9 @@
+{
+  "name": "Turbolong",
+  "kind": "defi",
+  "about": "Opens larger positions on Stellar by borrowing against a deposit again and again.",
+  "website": "https://turbolong.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#43", "source": "https://communityfund.stellar.org/project/turbolong-9d3" }
+  ]
+}
