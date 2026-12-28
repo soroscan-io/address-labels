@@ -86,7 +86,7 @@ The name of the file is the id of the project. It never changes, because links t
 }
 ```
 
-`website`, `docs`, `source_code`, `tokens`, `tags` and `funding` can be left out, and `addresses` only when there is `funding`. The main token and the main address come first. `source` is the page with the proof. When that page shows a transaction and not the address, `transaction` is its hash.
+`website`, `docs`, `source_code`, `tokens`, `tags`, `funding` and `gone` can be left out, and `addresses` only when there is `funding`. The main token and the main address come first. `source` is the page with the proof. When that page shows a transaction and not the address, `transaction` is its hash.
 
 The `name` of a token is what its issuer calls it, in the `stellar.toml` or on a page of the project. When there is no other name than the code, the code is the name. It has at most 30 characters: letters, digits, `. , : / -` and single spaces between words. A longer one is shortened so that people still recognize it, and two tokens of a project never share a name. Wallets want at least 5 characters, so there a shorter name is followed by its project, such as `ICE, Aquarius`, and a shorter name of a project by its website.
 
@@ -102,6 +102,8 @@ Most tokens bring their own picture through the `stellar.toml` of their issuer. 
 | `scf-legacy` | is one from before the Build Award |
 | `scf-liquidity` | brings money into the markets of a project |
 | `scf-public-goods` | keeps up what other projects use for free |
+
+`"gone": true` stands in the file of a project that nobody can use anymore: its website does not exist, or belongs to somebody else, or says that the project has closed. A server that is down for a day is no reason. Such a project has no `website`, because its name can end up with a thief, and it keeps its id.
 
 | Kind | The project |
 |---|---|
@@ -212,7 +214,7 @@ One of the two lists is enough. A domain is written in small letters, without `h
 }
 ```
 
-The `kind` of a name is `exchange`, `foundation`, `issuer`, `protocol` (a contract) or `service` (another account). A project with tokens also has `token_names`, which leads from each token to its name. When tokens have logos of their own, `token_logos` leads from such a token to its picture. `funding` looks as in the file of the project. A project without an address has nothing in `names`.
+The `kind` of a name is `exchange`, `foundation`, `issuer`, `protocol` (a contract) or `service` (another account). A project with tokens also has `token_names`, which leads from each token to its name. When tokens have logos of their own, `token_logos` leads from such a token to its picture. `funding` and `gone` look as in the file of the project. A project without an address has nothing in `names`.
 
 The build also writes the tokens to `asset-list.json`, in the form that wallets read, a [Stellar Asset List](https://github.com/stellar/stellar-protocol/blob/master/ecosystem/sep-0042.md). A token is not in it when the token itself or its issuer was reported, or has the tag `old` or `do-not-use`.
 
