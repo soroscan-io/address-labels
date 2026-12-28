@@ -1,0 +1,10 @@
+{
+  "name": "Fermah Pay",
+  "kind": "tool",
+  "about": "A buyer pays once and then uses up the balance with many sellers.",
+  "website": "https://fermah.xyz/",
+  "docs": "https://docs.fermah.xyz/",
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/fermah-pay-w3c" }
+  ]
+}
