@@ -1,0 +1,9 @@
+{
+  "name": "GeekPay",
+  "kind": "payments",
+  "about": "Companies pay wages, invoices and other bills in stablecoins.",
+  "website": "https://www.geekpay.co/",
+  "funding": [
+    { "program": "scf-build", "round": "#46", "source": "https://communityfund.stellar.org/project/geekpay-w02" }
+  ]
+}
