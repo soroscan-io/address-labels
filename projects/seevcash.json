@@ -1,0 +1,11 @@
+{
+  "name": "Seevcash",
+  "kind": "payments",
+  "about": "People abroad send money to Ghana.",
+  "website": "https://seevcash.com/",
+  "docs": "https://docs.seevcash.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#43", "source": "https://communityfund.stellar.org/project/seevcash-llb" },
+    { "program": "scf-build", "round": "#36", "source": "https://communityfund.stellar.org/project/seevcash-llb" }
+  ]
+}
