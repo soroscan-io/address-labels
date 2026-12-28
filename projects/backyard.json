@@ -1,0 +1,9 @@
+{
+  "name": "Backyard",
+  "kind": "defi",
+  "about": "Spreads stablecoins over savings vaults of several other protocols.",
+  "website": "https://backyard.finance/",
+  "funding": [
+    { "program": "scf-build", "round": "#42", "source": "https://communityfund.stellar.org/project/backyard-finance-rew" }
+  ]
+}
