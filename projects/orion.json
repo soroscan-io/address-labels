@@ -1,0 +1,11 @@
+{
+  "name": "Orion",
+  "kind": "tool",
+  "about": "Shows what an account holds in DeFi on Stellar, for apps, in one request.",
+  "website": "https://orionhq.run/",
+  "docs": "https://orionhq.run/docs",
+  "source_code": "https://github.com/lightgatehq",
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/orion-defi-positions-api-fjy" }
+  ]
+}
