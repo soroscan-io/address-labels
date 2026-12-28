@@ -1,0 +1,9 @@
+{
+  "name": "SlimePay",
+  "kind": "payments",
+  "about": "People in Nigeria get paid in crypto and receive naira in their bank account.",
+  "website": "https://slimepay.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/the-merchant-settlement-rail-for-africa-bzf" }
+  ]
+}
