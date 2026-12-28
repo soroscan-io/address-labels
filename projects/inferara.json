@@ -1,0 +1,11 @@
+{
+  "name": "Inferara",
+  "kind": "tool",
+  "about": "Makes a programming language and tools to check that contracts are correct.",
+  "website": "https://inferara.com/",
+  "source_code": "https://github.com/Inferara",
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/soroban-disassembler-working-title-ply" },
+    { "program": "scf-build", "round": "#39", "source": "https://communityfund.stellar.org/project/inference-xfj" }
+  ]
+}
