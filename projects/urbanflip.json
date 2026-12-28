@@ -1,0 +1,10 @@
+{
+  "name": "Urbanflip",
+  "kind": "rwa",
+  "about": "A company in Madrid that buys, renovates and sells homes together with investors.",
+  "website": "https://urbanflip.io/",
+  "source_code": "https://github.com/cclylycc/urbanflip-stellar",
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/urbanflip-compliant-on-chain-real-estate-co-investment-p6d" }
+  ]
+}
