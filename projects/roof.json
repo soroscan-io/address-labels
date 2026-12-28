@@ -1,0 +1,24 @@
+{
+  "name": "ROOF",
+  "kind": "defi",
+  "about": "People pool money here that pays them back when crypto is stolen from a wallet.",
+  "website": "https://roof.money/",
+  "source_code": "https://github.com/mrkanchwala/roof_multichain",
+  "addresses": [
+    {
+      "address": "CB3LZVWKGGWSYHHIE7ILK5CJH2MLUB6SWAU7UK6PMQEP3AESD3DAUBRC",
+      "name": "ROOF first pool",
+      "tags": ["pool", "old"],
+      "source": "https://raw.githubusercontent.com/mrkanchwala/roof-soroban/main/README.md"
+    },
+    {
+      "address": "CA2LV3YOQ5WTQJKWIK6BFWXPNMSPHRG7763T5B4JLMEJLTVNNIK6S5AP",
+      "name": "ROOF first yield vault",
+      "tags": ["vault", "old"],
+      "source": "https://raw.githubusercontent.com/mrkanchwala/roof-soroban/main/README.md"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/safu-protocol-dmh" }
+  ]
+}
