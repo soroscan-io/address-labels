@@ -1,0 +1,11 @@
+{
+  "name": "PG Atlas",
+  "kind": "tool",
+  "about": "Measures which open source projects other Stellar projects depend on.",
+  "website": "https://pgatlas.xyz/",
+  "source_code": "https://github.com/SCF-Public-Goods-Maintenance",
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/pg-atlas-dse" },
+    { "program": "scf-public-goods", "round": "Q4 2026", "source": "https://communityfund.stellar.org/project/pg-atlas-dse" }
+  ]
+}
