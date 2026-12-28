@@ -1,0 +1,11 @@
+{
+  "name": "KMP Stellar SDK",
+  "kind": "tool",
+  "about": "A library to build Stellar apps in Kotlin for phones, computers and the web.",
+  "source_code": "https://github.com/Soneso/kmp-stellar-sdk",
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/kmp-stellar-sdk-23m" },
+    { "program": "scf-public-goods", "round": "Q4 2026", "source": "https://communityfund.stellar.org/project/kmp-stellar-sdk-23m" },
+    { "program": "scf-public-goods", "round": "Q3 2026", "source": "https://communityfund.stellar.org/project/kmp-stellar-sdk-23m" }
+  ]
+}
