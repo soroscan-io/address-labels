@@ -1,0 +1,9 @@
+{
+  "name": "Fewticket",
+  "kind": "app",
+  "about": "Organizers in Africa sell digital tickets and check them at the door.",
+  "website": "https://fewticket.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#43", "source": "https://communityfund.stellar.org/project/fewticket-vxj" }
+  ]
+}
