@@ -1,0 +1,9 @@
+{
+  "name": "Latch",
+  "kind": "wallet",
+  "about": "A Stellar wallet that people open with a passkey instead of a secret phrase.",
+  "website": "https://uselatch.app/",
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/latch-olg" }
+  ]
+}
