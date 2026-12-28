@@ -1,0 +1,10 @@
+{
+  "name": "Blink",
+  "kind": "payments",
+  "about": "People pay in shops with USDC over Bluetooth, and shops get local money.",
+  "website": "https://useblinkapp.com/",
+  "docs": "https://useblinkapp.com/doc",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/blink-4xa" }
+  ]
+}
