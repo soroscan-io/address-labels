@@ -1,0 +1,23 @@
+{
+  "name": "Stellar VRF",
+  "kind": "tool",
+  "about": "Gives contracts random numbers that anybody can check.",
+  "website": "https://stellarvrf.dev/",
+  "source_code": "https://github.com/NibrasD/Stellar-VRF",
+  "addresses": [
+    {
+      "address": "CBJT2EP7R2TQKK7BUD7TGINBK75VJEMFPFJBQBS2KSGWS4RZMQKDQNNU",
+      "name": "Stellar VRF v2",
+      "source": "https://raw.githubusercontent.com/NibrasD/Stellar-VRF/main/README.md"
+    },
+    {
+      "address": "CAW6KECQMHRTX2GS3JVHWBMOB5JNNOHNOCE635RQS4SWJ72YF56EUPRX",
+      "name": "Stellar VRF v1",
+      "tags": ["old"],
+      "source": "https://raw.githubusercontent.com/NibrasD/Stellar-VRF/main/README.md"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/vrf-soroban-8yl" }
+  ]
+}
