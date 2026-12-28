@@ -1,0 +1,13 @@
+{
+  "name": "Untangled Finance",
+  "kind": "rwa",
+  "about": "Vaults through which institutions put money into credit and other real-world assets.",
+  "website": "https://untangled.finance/",
+  "docs": "https://docs.untangled.finance/",
+  "source_code": "https://github.com/untangledfinance",
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/octopos-g6i" },
+    { "program": "scf-build", "round": "#31", "source": "https://communityfund.stellar.org/project/untangled-qcs" },
+    { "program": "scf-liquidity", "round": "Q3 2025", "source": "https://communityfund.stellar.org/project/untangled-qcs" }
+  ]
+}
