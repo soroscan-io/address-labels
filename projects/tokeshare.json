@@ -1,0 +1,27 @@
+{
+  "name": "Tokeshare",
+  "kind": "rwa",
+  "about": "People buy shares of real estate in Latin America as tokens.",
+  "website": "https://tokeshare.co/",
+  "addresses": [
+    {
+      "address": "CC2MTI3REEQUMDJYOLQHK4D6GPGSTGPZOWH3G75SECSOTOH7L7GGLG5O",
+      "name": "Tokeshare token TFW 001",
+      "tags": ["token"],
+      "source": "https://tokeshare.co/stellar"
+    },
+    {
+      "address": "CAFYUWC2U7GX4DNG6JRZLPYDNXDOLJNHP5RWVAMOTOA5QO75N4B56X45",
+      "name": "Tokeshare sale",
+      "source": "https://tokeshare.co/stellar"
+    },
+    {
+      "address": "CD5G6SFEJZOIADCGKFNZ3HPX3RCHHUVBQLJG3XRMGE3ENNTGWKEDSYJE",
+      "name": "Tokeshare revenue distributor",
+      "source": "https://tokeshare.co/stellar/metrics"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/tokeshare-npi" }
+  ]
+}
