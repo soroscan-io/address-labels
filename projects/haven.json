@@ -1,0 +1,9 @@
+{
+  "name": "Haven",
+  "kind": "wallet",
+  "about": "A wallet with a payment card that keeps spending private.",
+  "website": "https://haven.hn/",
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/haven-privacy-first-crypto-neobank-rol" }
+  ]
+}
