@@ -1,0 +1,9 @@
+{
+  "name": "Piggy Wallet",
+  "kind": "app",
+  "about": "Children save and earn money with tasks while their parents keep control.",
+  "website": "https://www.piggywallet.app/",
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/piggy-wallet-dwk" }
+  ]
+}
