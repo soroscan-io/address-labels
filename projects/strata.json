@@ -1,0 +1,24 @@
+{
+  "name": "Strata Vault Kit",
+  "kind": "tool",
+  "about": "Building blocks for vaults that hold funds, bonds and other things from outside.",
+  "website": "https://bootnode.dev/",
+  "source_code": "https://github.com/BootNodeDev/strata-vault-kit",
+  "addresses": [
+    {
+      "address": "CCBQN5EIEX6IHS6HKNIHELTIULSDGLJLHVBQXW7JX6CTKTY2VX7USTB7",
+      "name": "Strata demo vault",
+      "tags": ["vault"],
+      "source": "https://raw.githubusercontent.com/BootNodeDev/strata-vault-kit/main/README.md"
+    },
+    {
+      "address": "CADLAFSSH3HKO42WVAF24DV6D2WB5UUP6F2XRRCUO45BKWSYBT7NL6VV",
+      "name": "Strata demo share token",
+      "tags": ["token"],
+      "source": "https://raw.githubusercontent.com/BootNodeDev/strata-vault-kit/main/README.md"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/open-rwa-vault-infrastructure-nis" }
+  ]
+}
