@@ -1,0 +1,19 @@
+{
+  "name": "Soropass",
+  "kind": "tool",
+  "about": "Adds face or fingerprint sign-in to Stellar wallets and apps.",
+  "website": "https://soropass.dev/",
+  "docs": "https://docs.soropass.dev/",
+  "source_code": "https://github.com/justmert/soropass",
+  "addresses": [
+    {
+      "address": "CCCNRWMICVEMMUSBI7DL3IKB566QEOOQOLVDOAM5SLFDZ2KGUSRR3JVF",
+      "name": "Soropass account factory",
+      "tags": ["factory"],
+      "source": "https://docs.soropass.dev/docs"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/passkey-ui-sj6" }
+  ]
+}
