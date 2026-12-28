@@ -1,0 +1,11 @@
+{
+  "name": "ChopPaddi",
+  "kind": "app",
+  "about": "A marketplace in Africa for food, groceries and other goods, with delivery.",
+  "website": "https://choppaddi.com/",
+  "source_code": "https://github.com/fastbuka",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/choppaddi-vmf" },
+    { "program": "scf-build", "round": "#38", "source": "https://communityfund.stellar.org/project/choppaddi-vmf" }
+  ]
+}
