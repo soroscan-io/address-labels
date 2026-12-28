@@ -1,0 +1,16 @@
+{
+  "name": "Stellar Light",
+  "kind": "app",
+  "about": "A list of projects, tools and organizations on Stellar.",
+  "website": "https://stellarlight.xyz/",
+  "source_code": "https://github.com/Stellar-Light",
+  "funding": [
+    { "program": "scf-public-goods", "round": "Q4 2026", "source": "https://communityfund.stellar.org/project/stellar-light-drr" },
+    { "program": "scf-public-goods", "round": "Q3 2026", "source": "https://communityfund.stellar.org/project/stellar-light-drr" },
+    { "program": "scf-public-goods", "round": "Q2 2026", "source": "https://communityfund.stellar.org/project/stellar-light-drr" },
+    { "program": "scf-public-goods", "round": "Q1 2026", "source": "https://communityfund.stellar.org/project/stellar-light-drr" },
+    { "program": "scf-public-goods", "round": "Q4 2025", "source": "https://communityfund.stellar.org/project/stellar-light-drr" },
+    { "program": "scf-public-goods", "round": "Q3 2025", "source": "https://communityfund.stellar.org/project/stellar-light-drr" },
+    { "program": "scf-legacy", "round": "#22", "source": "https://communityfund.stellar.org/project/stellar-light-drr" }
+  ]
+}
