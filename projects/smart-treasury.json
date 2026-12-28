@@ -1,0 +1,19 @@
+{
+  "name": "Smart Treasury Account",
+  "kind": "wallet",
+  "about": "An account for companies with rules about who may pay how much.",
+  "website": "https://smarttreasury.io/",
+  "docs": "https://smarttreasury.io/docs",
+  "source_code": "https://github.com/Smart-Treasury-Account-STA",
+  "addresses": [
+    {
+      "address": "CCFIPN4TIF5XOJ7SZCQNET7YSXUXS7ERLJHX3JHNVZPTJTFI4HTKQAAV",
+      "name": "Smart Treasury account factory",
+      "tags": ["factory"],
+      "source": "https://smarttreasury.io/docs/deployment/mainnet"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/smart-treasury-account-sta-9ly" }
+  ]
+}
