@@ -1,0 +1,10 @@
+{
+  "name": "Cara7",
+  "kind": "rwa",
+  "about": "Turns car loans and leases into securities on a network.",
+  "website": "https://cara7.com/",
+  "docs": "https://docs.cara7.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/cara7-yyx" }
+  ]
+}
