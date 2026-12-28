@@ -1,0 +1,9 @@
+{
+  "name": "Escala",
+  "kind": "tool",
+  "about": "Companies build apps with AI and add ready-made financial functions.",
+  "website": "https://escalahq.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/embedded-collective-investment-via-soroban-syi" }
+  ]
+}
