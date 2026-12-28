@@ -1,0 +1,11 @@
+{
+  "name": "Unstoppable Wallet",
+  "kind": "wallet",
+  "about": "An open source wallet for Bitcoin, Stellar and other networks.",
+  "website": "https://unstoppable.money/",
+  "source_code": "https://github.com/horizontalsystems",
+  "funding": [
+    { "program": "scf-build", "round": "#42", "source": "https://communityfund.stellar.org/project/unstoppable-money-eii" },
+    { "program": "scf-build", "round": "#34", "source": "https://communityfund.stellar.org/project/unstoppable-wallet-thi" }
+  ]
+}
