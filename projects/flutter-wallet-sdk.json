@@ -1,0 +1,10 @@
+{
+  "name": "Stellar Flutter Wallet SDK",
+  "kind": "tool",
+  "about": "Building blocks for wallets and apps on Stellar, made with Flutter.",
+  "source_code": "https://github.com/Soneso/stellar_wallet_flutter_sdk",
+  "funding": [
+    { "program": "scf-legacy", "round": "#24", "source": "https://communityfund.stellar.org/project/flutter-wallet-sdk-lee" },
+    { "program": "scf-legacy", "round": "#22", "source": "https://communityfund.stellar.org/project/flutter-wallet-sdk-lee" }
+  ]
+}
