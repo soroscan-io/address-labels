@@ -1,0 +1,11 @@
+{
+  "name": "Trustline",
+  "kind": "service",
+  "about": "Checks what happens with a smart contract, to protect it from attacks.",
+  "website": "https://trustline.id/",
+  "docs": "https://dev.trustline.id/",
+  "source_code": "https://github.com/TrustLine-id/evmsdk",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/trustline-23z" }
+  ]
+}
