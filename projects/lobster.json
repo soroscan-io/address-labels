@@ -1,0 +1,31 @@
+{
+  "name": "Lobster Protocol",
+  "kind": "defi",
+  "about": "Places tokens of asset managers and companies in markets to earn trading fees.",
+  "website": "https://www.lobster-protocol.com/",
+  "source_code": "https://github.com/Lobster-Protocol",
+  "addresses": [
+    {
+      "address": "CAFGQVKFCZITN7UJUOIJPMULGZRUR7RXG6DAYJ2VBGIGFWHHFGR6MCR5",
+      "name": "Lobster vault factory",
+      "tags": ["factory"],
+      "source": "https://raw.githubusercontent.com/Lobster-Protocol/stellar-integrations/main/README.md"
+    },
+    {
+      "address": "CBEWCQWMKYRBHN2H6GIEYQS4UACN3DHC3KUXHX5F3AOZAKCG5VI7WGQ4",
+      "name": "Lobster XLM/USDC vault",
+      "tags": ["vault"],
+      "source": "https://raw.githubusercontent.com/Lobster-Protocol/stellar-integrations/main/README.md"
+    },
+    {
+      "address": "CCRPBDXYKFWJ7Y7LFU3CWJOCFSP3UQ7NG6BXEQ2MXFKPN3FU7OKDUXRQ",
+      "name": "Lobster treasury vault",
+      "tags": ["vault"],
+      "source": "https://raw.githubusercontent.com/Lobster-Protocol/stellar-integrations/main/README.md"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#42", "source": "https://communityfund.stellar.org/project/institutional-liquidity-infrastructure-for-stellar-k5c" },
+    { "program": "scf-build", "round": "#36", "source": "https://communityfund.stellar.org/project/lobster-vzw" }
+  ]
+}
