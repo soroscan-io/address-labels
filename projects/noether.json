@@ -1,0 +1,48 @@
+{
+  "name": "Noether",
+  "kind": "defi",
+  "about": "People trade futures on crypto prices here with borrowed money.",
+  "website": "https://noether.exchange/",
+  "docs": "https://docs.noether.exchange/",
+  "source_code": "https://github.com/NoetherDEX",
+  "addresses": [
+    {
+      "address": "CBC2XPFPI2DI7CVGRHDLVIHENIPFJJOGSUPAHLWZ43UTHK5TFJVIHJTC",
+      "name": "Noether market",
+      "tags": ["market"],
+      "source": "https://raw.githubusercontent.com/NoetherDEX/noether-contracts/main/README.md"
+    },
+    {
+      "address": "CCKLYRVPC7V3N46C22MOPGLPWFLMCBTEZXLFH6USLMOUI34M2TIGBJZG",
+      "name": "Noether vault",
+      "tags": ["vault"],
+      "source": "https://raw.githubusercontent.com/NoetherDEX/noether-contracts/main/README.md"
+    },
+    {
+      "address": "CDQ3IIOHD3ROBIJGMAQY7XNXOOJMJVUNVJKISZKRL2HDXS2OVRRK3FJZ",
+      "name": "Noether router",
+      "tags": ["router"],
+      "source": "https://raw.githubusercontent.com/NoetherDEX/noether-contracts/main/README.md"
+    },
+    {
+      "address": "CBVO5EYFMQ3MJRNWWMFTPK25PCC32HUZR3A657ULGIWMCR2JRP6GEWSD",
+      "name": "Noether vault factory",
+      "tags": ["factory"],
+      "source": "https://raw.githubusercontent.com/NoetherDEX/noether-contracts/main/README.md"
+    },
+    {
+      "address": "CCNE2BCYJMOULKOEJL5OXCYL6FY3LSZPPBR2GRRMQXTWMBOET6KNEFV4",
+      "name": "Noether referral",
+      "source": "https://raw.githubusercontent.com/NoetherDEX/noether-contracts/main/README.md"
+    },
+    {
+      "address": "CD2MFZILCJA4DSM2JA4YQ535YIBVLX5C5ANZOMDLUMO3B2NGPDLBWL3I",
+      "name": "NOE token",
+      "tags": ["token"],
+      "source": "https://raw.githubusercontent.com/NoetherDEX/noether-contracts/main/README.md"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/noether-vsn" }
+  ]
+}
