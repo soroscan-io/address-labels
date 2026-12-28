@@ -1,0 +1,23 @@
+{
+  "name": "Boundless",
+  "kind": "app",
+  "about": "Builders find hackathons, bounties and grants here, and collect money for ideas.",
+  "website": "https://www.boundlessfi.xyz/",
+  "docs": "https://docs.boundlessfi.xyz/",
+  "source_code": "https://github.com/boundlessfi",
+  "addresses": [
+    {
+      "address": "CCFVEGOQJEM47LRAJU2LHEK4KTL5VYN7AOGZ2HH2GNHAMXTILNMMJGQZ",
+      "name": "Boundless events",
+      "source": "https://raw.githubusercontent.com/boundlessfi/boundless-contract/testnet/README.md"
+    },
+    {
+      "address": "CD3KH4OE7HDHHHUYFX3U4L7NLIILMXAY6HM5FEH2UH6UBOKX4HDNE3PC",
+      "name": "Boundless profile",
+      "source": "https://raw.githubusercontent.com/boundlessfi/boundless-contract/testnet/README.md"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#40", "source": "https://communityfund.stellar.org/project/boundless-xqk" }
+  ]
+}
