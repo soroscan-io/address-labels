@@ -1,0 +1,10 @@
+{
+  "name": "MPCVault",
+  "kind": "wallet",
+  "about": "A wallet for companies in which several people approve each payment.",
+  "website": "https://mpcvault.com/",
+  "docs": "https://docs.mpcvault.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/mpcvault-stellar-integration-t9l" }
+  ]
+}
