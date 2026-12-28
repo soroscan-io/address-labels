@@ -1,0 +1,11 @@
+{
+  "name": "Assay",
+  "kind": "service",
+  "about": "Checks in public whether tokens on Stellar have the reserves that they claim.",
+  "website": "https://assay.wtf/",
+  "docs": "https://docs.assay.wtf/",
+  "source_code": "https://github.com/Garkuwa-Studio/assay-indexer",
+  "funding": [
+    { "program": "scf-build", "round": "#46", "source": "https://communityfund.stellar.org/project/assay-open-proof-of-reserves-for-stellar-rwas-and-stablecoins-uys" }
+  ]
+}
