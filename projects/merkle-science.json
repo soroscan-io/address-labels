@@ -1,0 +1,10 @@
+{
+  "name": "Merkle Science",
+  "kind": "service",
+  "about": "Helps companies and authorities to trace crypto and judge its risk.",
+  "website": "https://www.merklescience.com/",
+  "docs": "https://docs.merklescience.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/merkle-science-plattform-for-soroban-lhx" }
+  ]
+}
