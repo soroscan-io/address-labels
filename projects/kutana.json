@@ -1,0 +1,9 @@
+{
+  "name": "Kutana",
+  "kind": "payments",
+  "about": "African companies pay and get paid across borders and hold several currencies.",
+  "website": "https://kutanapay.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/kutana-9ti" }
+  ]
+}
