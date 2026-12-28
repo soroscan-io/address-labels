@@ -1,0 +1,9 @@
+{
+  "name": "Sava",
+  "kind": "defi",
+  "about": "People in Turkey change lira to digital dollars and earn interest on them.",
+  "website": "https://getsava.app/",
+  "funding": [
+    { "program": "scf-build", "round": "#43", "source": "https://communityfund.stellar.org/project/sava-kb5" }
+  ]
+}
