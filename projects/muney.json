@@ -1,0 +1,9 @@
+{
+  "name": "Muney",
+  "kind": "payments",
+  "about": "Connects stablecoins with places in the Americas where people get cash.",
+  "website": "https://muney.app/",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/muney-app-ncm" }
+  ]
+}
