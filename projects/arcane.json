@@ -1,0 +1,10 @@
+{
+  "name": "Arcane",
+  "kind": "tool",
+  "about": "Private payments for companies, with the checks and records that regulators ask for.",
+  "website": "https://arcane.finance/",
+  "source_code": "https://github.com/arcane-finance-defi",
+  "funding": [
+    { "program": "scf-build", "round": "#42", "source": "https://communityfund.stellar.org/project/arcane-private-compliant-layer-for-stellar-3fq" }
+  ]
+}
