@@ -1,0 +1,9 @@
+{
+  "name": "Lunar Finance",
+  "kind": "defi",
+  "about": "Compares ways to swap tokens and move them between networks.",
+  "website": "https://lunarfinance.io/",
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/lunar-finance-oir" }
+  ]
+}
