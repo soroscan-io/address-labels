@@ -1,0 +1,11 @@
+{
+  "name": "BIM",
+  "kind": "defi",
+  "about": "Compares ways to buy, swap and bridge crypto in one place.",
+  "website": "https://bim.finance/",
+  "docs": "https://docs.bim.finance/",
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/bim-exchange-llt" },
+    { "program": "scf-build", "round": "#42", "source": "https://communityfund.stellar.org/project/bim-exchange-llt" }
+  ]
+}
