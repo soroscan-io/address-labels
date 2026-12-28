@@ -1,0 +1,11 @@
+{
+  "name": "Fairblock",
+  "kind": "tool",
+  "about": "Keeps amounts and other details of transactions private for companies.",
+  "website": "https://www.fairblock.network/",
+  "docs": "https://docs.fairblock.network/",
+  "source_code": "https://github.com/Fairblock",
+  "funding": [
+    { "program": "scf-build", "round": "#40", "source": "https://communityfund.stellar.org/project/confidential-transfers-and-balances-hdt" }
+  ]
+}
