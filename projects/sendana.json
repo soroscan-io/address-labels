@@ -1,0 +1,9 @@
+{
+  "name": "Sendana",
+  "kind": "payments",
+  "about": "Freelancers get paid from abroad and spend the money at home.",
+  "website": "https://usesendana.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/sendana-axa" }
+  ]
+}
