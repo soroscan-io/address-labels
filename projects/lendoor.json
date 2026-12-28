@@ -1,0 +1,9 @@
+{
+  "name": "Lendoor",
+  "kind": "defi",
+  "about": "Small loans for people in Latin America without a credit history, inside other wallets.",
+  "website": "https://lendoor.xyz/",
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/lendoor-op4" }
+  ]
+}
