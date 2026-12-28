@@ -1,0 +1,11 @@
+{
+  "name": "LumAgg",
+  "kind": "defi",
+  "about": "Finds the best way to swap tokens on Stellar over several markets.",
+  "website": "https://lumagg.xyz/",
+  "docs": "https://lumagg.gitbook.io/lumagg",
+  "source_code": "https://github.com/Lum-Agg/stellar-dex-agg",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/lumagg-stellar-dex-aggregator-pnp" }
+  ]
+}
