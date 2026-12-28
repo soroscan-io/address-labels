@@ -1,0 +1,9 @@
+{
+  "name": "Bluechip",
+  "kind": "service",
+  "about": "An independent agency that rates how safe stablecoins are.",
+  "website": "https://bluechip.org/",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/bluechip-xm4" }
+  ]
+}
