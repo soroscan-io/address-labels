@@ -1,0 +1,11 @@
+{
+  "name": "Pollar",
+  "kind": "tool",
+  "about": "Developers add wallets, local payments and identity checks to their apps.",
+  "website": "https://www.pollar.xyz/",
+  "docs": "https://docs.pollar.xyz/",
+  "source_code": "https://github.com/pollar-xyz/pollar",
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/pollar-nqe" }
+  ]
+}
