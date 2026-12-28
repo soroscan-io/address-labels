@@ -1,0 +1,35 @@
+{
+  "name": "TERWA",
+  "kind": "rwa",
+  "about": "People buy wine before it is made, and can resell the certificates for the bottles.",
+  "website": "https://terwa.io/",
+  "tokens": [
+    { "token": "TERWA2025-GD2UISFUP2PTKHVAUJI634FWG5VV6ORAQOHPPQ2AWJWA3YDYI4EUMH73", "name": "TERWA 2025" },
+    { "token": "TERWA2026-GD2UISFUP2PTKHVAUJI634FWG5VV6ORAQOHPPQ2AWJWA3YDYI4EUMH73", "name": "TERWA 2026" },
+    { "token": "TERWA2027-GD2UISFUP2PTKHVAUJI634FWG5VV6ORAQOHPPQ2AWJWA3YDYI4EUMH73", "name": "TERWA 2027" },
+    { "token": "TERWA2028-GD2UISFUP2PTKHVAUJI634FWG5VV6ORAQOHPPQ2AWJWA3YDYI4EUMH73", "name": "TERWA 2028" },
+    { "token": "TERWA2029-GD2UISFUP2PTKHVAUJI634FWG5VV6ORAQOHPPQ2AWJWA3YDYI4EUMH73", "name": "TERWA 2029" },
+    { "token": "TERWAP1-GCLQ5XFGEMIEMHXARNFHOEJ73KXN7FTZRDUDSX443R4RS765TRVROA2D", "name": "TERWA pilot 2025" },
+    { "token": "TERWAP2-GCLQ5XFGEMIEMHXARNFHOEJ73KXN7FTZRDUDSX443R4RS765TRVROA2D", "name": "TERWA pilot 2026" },
+    { "token": "TERWAP3-GCLQ5XFGEMIEMHXARNFHOEJ73KXN7FTZRDUDSX443R4RS765TRVROA2D", "name": "TERWA pilot 2027" },
+    { "token": "TERWAP4-GCLQ5XFGEMIEMHXARNFHOEJ73KXN7FTZRDUDSX443R4RS765TRVROA2D", "name": "TERWA pilot 2028" },
+    { "token": "TERWAP5-GCLQ5XFGEMIEMHXARNFHOEJ73KXN7FTZRDUDSX443R4RS765TRVROA2D", "name": "TERWA pilot 2029" }
+  ],
+  "addresses": [
+    {
+      "address": "GD2UISFUP2PTKHVAUJI634FWG5VV6ORAQOHPPQ2AWJWA3YDYI4EUMH73",
+      "name": "TERWA",
+      "tags": ["issuer"],
+      "source": "https://terwa.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "GCLQ5XFGEMIEMHXARNFHOEJ73KXN7FTZRDUDSX443R4RS765TRVROA2D",
+      "name": "TERWA pilot",
+      "tags": ["issuer"],
+      "source": "https://terwa.io/.well-known/stellar.toml"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#43", "source": "https://communityfund.stellar.org/project/terwa-fds" }
+  ]
+}
