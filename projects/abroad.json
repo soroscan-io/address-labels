@@ -1,0 +1,12 @@
+{
+  "name": "Abroad",
+  "kind": "payments",
+  "about": "People with stablecoins pay by Pix and bank transfer in Brazil and Colombia, and shops collect USDC.",
+  "website": "https://abroad.finance/",
+  "docs": "https://docs.abroad.finance/",
+  "source_code": "https://github.com/abroad-finance/abroad",
+  "funding": [
+    { "program": "scf-build", "round": "#35", "source": "https://communityfund.stellar.org/project/abroad-lxb" },
+    { "program": "scf-build", "round": "#32", "source": "https://communityfund.stellar.org/project/abroad-lxb" }
+  ]
+}
