@@ -1,0 +1,9 @@
+{
+  "name": "Linq",
+  "kind": "payments",
+  "about": "People in Nigeria pay bills with crypto or cash it out to their bank account.",
+  "website": "https://www.uselinq.xyz/",
+  "funding": [
+    { "program": "scf-build", "round": "#43", "source": "https://communityfund.stellar.org/project/linq-pbf" }
+  ]
+}
