@@ -1,0 +1,11 @@
+{
+  "name": "Bitwave",
+  "kind": "app",
+  "about": "Accounting for companies that hold crypto, with invoices, bills and tax reports.",
+  "website": "https://www.bitwave.io/",
+  "docs": "https://docs.bitwave.io/docs/welcome",
+  "funding": [
+    { "program": "scf-legacy", "round": "#29", "source": "https://communityfund.stellar.org/project/bitwave-dyc" },
+    { "program": "scf-legacy", "round": "#24", "source": "https://communityfund.stellar.org/project/bitwave-dyc" }
+  ]
+}
