@@ -1,0 +1,10 @@
+{
+  "name": "ScopeX",
+  "kind": "payments",
+  "about": "People in Europe and the United States send money to India.",
+  "website": "https://scopex.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#30", "source": "https://communityfund.stellar.org/project/scopex-y60" },
+    { "program": "scf-legacy", "round": "#26", "source": "https://communityfund.stellar.org/project/scopex-y60" }
+  ]
+}
