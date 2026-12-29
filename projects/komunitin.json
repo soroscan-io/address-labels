@@ -1,0 +1,11 @@
+{
+  "name": "Komunitin",
+  "kind": "payments",
+  "about": "Local communities trade goods and services with each other in a currency of their own.",
+  "website": "https://komunitin.org/",
+  "docs": "https://docs.komunitin.org/",
+  "source_code": "https://github.com/community-exchange-network/komunitin",
+  "funding": [
+    { "program": "scf-legacy", "round": "#26", "source": "https://communityfund.stellar.org/project/komunitin-qav" }
+  ]
+}
