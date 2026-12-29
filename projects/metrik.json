@@ -1,0 +1,9 @@
+{
+  "name": "Metrik",
+  "kind": "defi",
+  "about": "Businesses pay a small fee for cover against a falling euro; still a test version.",
+  "website": "https://metrik-demo-b.vercel.app/",
+  "funding": [
+    { "program": "scf-build", "round": "#46", "source": "https://communityfund.stellar.org/project/metrik-5fi" }
+  ]
+}
