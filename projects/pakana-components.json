@@ -1,0 +1,12 @@
+{
+  "name": "Pakana Components",
+  "kind": "tool",
+  "about": "Ready-made parts for Stellar accounts and payments on websites built with .NET.",
+  "website": "https://www.pakanacomponents.com/",
+  "source_code": "https://github.com/lockb0x-llc/Pakana-Stellar-Razor-Components",
+  "funding": [
+    { "program": "scf-build", "round": "#31", "source": "https://communityfund.stellar.org/project/stellar-razor-and-blazor-suite-biz" },
+    { "program": "scf-legacy", "round": "#27", "source": "https://communityfund.stellar.org/project/stellar-razor-and-blazor-suite-biz" },
+    { "program": "scf-legacy", "round": "#25", "source": "https://communityfund.stellar.org/project/stellar-razor-and-blazor-suite-biz" }
+  ]
+}
