@@ -1,0 +1,16 @@
+{
+  "name": "Python Stellar SDK",
+  "kind": "tool",
+  "about": "A library to build Stellar apps in Python.",
+  "docs": "https://stellar-sdk.readthedocs.io/en/stable/",
+  "source_code": "https://github.com/StellarCN/py-stellar-base",
+  "funding": [
+    { "program": "scf-public-goods", "round": "Q4 2026", "source": "https://communityfund.stellar.org/project/python-stellar-sdk-kmx" },
+    { "program": "scf-public-goods", "round": "Q3 2026", "source": "https://communityfund.stellar.org/project/python-stellar-sdk-kmx" },
+    { "program": "scf-public-goods", "round": "Q2 2026", "source": "https://communityfund.stellar.org/project/python-stellar-sdk-kmx" },
+    { "program": "scf-public-goods", "round": "Q1 2026", "source": "https://communityfund.stellar.org/project/python-stellar-sdk-kmx" },
+    { "program": "scf-public-goods", "round": "Q4 2025", "source": "https://communityfund.stellar.org/project/python-stellar-sdk-kmx" },
+    { "program": "scf-public-goods", "round": "Q3 2025", "source": "https://communityfund.stellar.org/project/python-stellar-sdk-kmx" },
+    { "program": "scf-legacy", "round": "#1", "source": "https://communityfund.stellar.org/project/python-stellar-sdk-kmx" }
+  ]
+}
