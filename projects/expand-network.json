@@ -1,0 +1,11 @@
+{
+  "name": "Expand Network",
+  "kind": "tool",
+  "about": "Gave developers one connection to many trading and lending services.",
+  "source_code": "https://github.com/expand-network/sdk-nodejs",
+  "gone": true,
+  "funding": [
+    { "program": "scf-legacy", "round": "#26", "source": "https://communityfund.stellar.org/project/expand-network-4th" },
+    { "program": "scf-legacy", "round": "#24", "source": "https://communityfund.stellar.org/project/expand-network-4th" }
+  ]
+}
