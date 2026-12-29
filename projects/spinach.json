@@ -1,0 +1,10 @@
+{
+  "name": "Spinach",
+  "kind": "defi",
+  "about": "Rewards projects that bring more money into the trading pools of a token.",
+  "website": "https://www.spinach.fi/",
+  "source_code": "https://github.com/SpinachFi/spinach",
+  "funding": [
+    { "program": "scf-build", "round": "#35", "source": "https://communityfund.stellar.org/project/spinach-co8" }
+  ]
+}
