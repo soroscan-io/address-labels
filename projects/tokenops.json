@@ -1,0 +1,10 @@
+{
+  "name": "TokenOps",
+  "kind": "tool",
+  "about": "Projects hand out their tokens to teams and investors here and keep track of who owns what.",
+  "website": "https://tokenops.xyz/",
+  "source_code": "https://github.com/VestingLabs/stellar_vesting",
+  "funding": [
+    { "program": "scf-build", "round": "#30", "source": "https://communityfund.stellar.org/project/tokenops-hv6" }
+  ]
+}
