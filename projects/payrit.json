@@ -1,0 +1,9 @@
+{
+  "name": "Payrit",
+  "kind": "payments",
+  "about": "Travelers in Africa pay and send money in local currencies or stablecoins from one app.",
+  "website": "https://www.payrit.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#34", "source": "https://communityfund.stellar.org/project/payrit-xdo" }
+  ]
+}
