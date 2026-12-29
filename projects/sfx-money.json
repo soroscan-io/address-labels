@@ -1,0 +1,9 @@
+{
+  "name": "SFx Money App",
+  "kind": "payments",
+  "about": "People hold dollars, euros, pounds and naira in one app and send money across borders.",
+  "website": "https://www.sfxchange.co/",
+  "funding": [
+    { "program": "scf-build", "round": "#38", "source": "https://communityfund.stellar.org/project/sfx-super-money-app-uav" }
+  ]
+}
