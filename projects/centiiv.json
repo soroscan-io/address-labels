@@ -1,0 +1,10 @@
+{
+  "name": "Centiiv",
+  "kind": "payments",
+  "about": "Companies pay out in many currencies and change between crypto and local money.",
+  "website": "https://www.centiiv.io/",
+  "docs": "https://docs.centiiv.io/",
+  "funding": [
+    { "program": "scf-build", "round": "#36", "source": "https://communityfund.stellar.org/project/centiiv-j1z" }
+  ]
+}
