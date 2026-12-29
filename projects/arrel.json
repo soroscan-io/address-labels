@@ -1,0 +1,10 @@
+{
+  "name": "Arrel",
+  "kind": "tool",
+  "about": "Banks and payment companies in Africa add custody, trading and stablecoin payments through one API.",
+  "website": "https://arreltech.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#38", "source": "https://communityfund.stellar.org/project/institutional-treasury-xlm-wyu" },
+    { "program": "scf-legacy", "round": "#27", "source": "https://communityfund.stellar.org/project/institutional-treasury-xlm-wyu" }
+  ]
+}
