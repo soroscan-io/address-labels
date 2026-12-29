@@ -1,0 +1,9 @@
+{
+  "name": "ForYield",
+  "kind": "service",
+  "about": "Plans to manage crypto for investors in France once it has a license.",
+  "website": "https://www.for-yield.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/for-yield-2oz" }
+  ]
+}
