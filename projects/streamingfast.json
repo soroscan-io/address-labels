@@ -1,0 +1,11 @@
+{
+  "name": "StreamingFast",
+  "kind": "tool",
+  "about": "Streams the data of many networks to developers, straight into their own databases.",
+  "website": "https://www.streamingfast.io/",
+  "docs": "https://docs.substreams.dev/",
+  "source_code": "https://github.com/streamingfast/firehose-stellar",
+  "funding": [
+    { "program": "scf-build", "round": "#31", "source": "https://communityfund.stellar.org/project/streamingfast-core-dev-team-at-the-graph-ffp" }
+  ]
+}
