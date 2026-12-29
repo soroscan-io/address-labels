@@ -1,0 +1,11 @@
+{
+  "name": "lomi.",
+  "kind": "payments",
+  "about": "Businesses in West Africa take cards and mobile money, and send payouts.",
+  "website": "https://lomi.africa/",
+  "docs": "https://docs.lomi.africa/",
+  "source_code": "https://github.com/lomiafrica/lomi.",
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/bridgeanchor-xofusdc-for-lomi-xpb" }
+  ]
+}
