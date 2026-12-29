@@ -1,0 +1,12 @@
+{
+  "name": "SorobanPulse",
+  "kind": "tool",
+  "about": "Showed figures and charts about the use of Stellar contracts and apps.",
+  "source_code": "https://github.com/CrossChainLabs-Stellar/sorobanpulse-webapp",
+  "gone": true,
+  "funding": [
+    { "program": "scf-legacy", "round": "#20", "source": "https://communityfund.stellar.org/project/sorobanpulse-3jj" },
+    { "program": "scf-legacy", "round": "#16", "source": "https://communityfund.stellar.org/project/sorobanpulse-3jj" },
+    { "program": "scf-legacy", "round": "#11", "source": "https://communityfund.stellar.org/project/sorobanpulse-3jj" }
+  ]
+}
