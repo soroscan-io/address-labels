@@ -1,0 +1,10 @@
+{
+  "name": "Sentinel",
+  "kind": "defi",
+  "about": "Travelers get money when a flight is late, from a pool that others fill to earn; still in testing.",
+  "website": "https://sentinel-finance.vercel.app/",
+  "source_code": "https://github.com/SentinelFi/sentinel_soroban_v3",
+  "funding": [
+    { "program": "scf-build", "round": "#36", "source": "https://communityfund.stellar.org/project/sentinel-protocol-2ks" }
+  ]
+}
