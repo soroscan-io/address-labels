@@ -1,0 +1,11 @@
+{
+  "name": "TuCambio",
+  "kind": "payments",
+  "about": "Employers pay seasonal workers without a bank account in digital dollars.",
+  "website": "https://www.tucambio.app/",
+  "source_code": "https://github.com/TuCambioApp",
+  "funding": [
+    { "program": "scf-build", "round": "#43", "source": "https://communityfund.stellar.org/project/seasonal-workers-payroll-lru" },
+    { "program": "scf-build", "round": "#37", "source": "https://communityfund.stellar.org/project/seasonal-workers-payroll-lru" }
+  ]
+}
