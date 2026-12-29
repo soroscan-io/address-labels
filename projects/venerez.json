@@ -1,0 +1,9 @@
+{
+  "name": "Venerez",
+  "kind": "wallet",
+  "about": "A shared wallet where a group sets rules for spending and approves payments together.",
+  "website": "https://stellar.venerez.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#36", "source": "https://communityfund.stellar.org/project/venerez-bvc" }
+  ]
+}
