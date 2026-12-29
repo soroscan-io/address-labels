@@ -1,0 +1,20 @@
+{
+  "name": "AgTrail",
+  "kind": "app",
+  "about": "Records the way of food in Nigeria from the farm to the buyer.",
+  "website": "https://agtrail.agrolinking.com/",
+  "tokens": [
+    { "token": "AGT-GDFO2XBFIOHLK5FWR5WRQR2FLYNQAMNDMFKHUUVSUBQCAYANQQ5PMTSR", "name": "AgTrail Token" }
+  ],
+  "addresses": [
+    {
+      "address": "GDFO2XBFIOHLK5FWR5WRQR2FLYNQAMNDMFKHUUVSUBQCAYANQQ5PMTSR",
+      "name": "AgTrail",
+      "tags": ["issuer"],
+      "source": "https://agtrail.agrolinking.com/.well-known/stellar.toml"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#38", "source": "https://communityfund.stellar.org/project/agtrail-stellar-food-traceability-rpw" }
+  ]
+}
