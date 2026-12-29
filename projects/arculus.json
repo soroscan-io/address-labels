@@ -1,0 +1,9 @@
+{
+  "name": "Arculus",
+  "kind": "wallet",
+  "about": "A metal card that holds the keys to your crypto; tap it on a phone to approve a payment.",
+  "website": "https://www.getarculus.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#30", "source": "https://communityfund.stellar.org/project/arculus-x-stellar-payments-with-soroban-fpz" }
+  ]
+}
