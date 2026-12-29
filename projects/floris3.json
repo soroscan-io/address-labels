@@ -1,0 +1,10 @@
+{
+  "name": "FLORIS3",
+  "kind": "rwa",
+  "about": "Helps companies to offer a project or property to investors as tokens.",
+  "website": "https://www.floris3.com/",
+  "docs": "https://docs.floris3.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#42", "source": "https://communityfund.stellar.org/project/soroban-payout-token-suite-fav" }
+  ]
+}
