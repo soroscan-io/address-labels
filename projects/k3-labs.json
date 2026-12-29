@@ -1,0 +1,11 @@
+{
+  "name": "K3 Labs",
+  "kind": "tool",
+  "about": "Builds AI assistants that watch wallets, read data and carry out tasks without coding.",
+  "website": "https://www.k3-labs.com/",
+  "docs": "https://docs.k3-labs.com/",
+  "source_code": "https://github.com/k3-labs",
+  "funding": [
+    { "program": "scf-build", "round": "#31", "source": "https://communityfund.stellar.org/project/k3-labs-ld0" }
+  ]
+}
