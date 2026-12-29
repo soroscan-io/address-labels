@@ -1,0 +1,10 @@
+{
+  "name": "Cobo",
+  "kind": "wallet",
+  "about": "Wallets and custody for companies that hold crypto.",
+  "website": "https://www.cobo.com/",
+  "source_code": "https://github.com/CoboGlobal",
+  "funding": [
+    { "program": "scf-build", "round": "#35", "source": "https://communityfund.stellar.org/project/cobo-custody-integration-for-institution-p8i" }
+  ]
+}
