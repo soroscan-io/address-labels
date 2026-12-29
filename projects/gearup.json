@@ -1,0 +1,10 @@
+{
+  "name": "GearUp",
+  "kind": "app",
+  "about": "Creators in Africa rent, buy and sell equipment here, and find studios and jobs.",
+  "website": "https://gearup.market/",
+  "funding": [
+    { "program": "scf-build", "round": "#32", "source": "https://communityfund.stellar.org/project/gearup-marketplace-exw" },
+    { "program": "scf-legacy", "round": "#28", "source": "https://communityfund.stellar.org/project/gearup-marketplace-exw" }
+  ]
+}
