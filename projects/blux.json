@@ -1,0 +1,11 @@
+{
+  "name": "Blux",
+  "kind": "tool",
+  "about": "Developers add sign-in by wallet, email or phone to their Stellar apps.",
+  "website": "https://blux.cc/",
+  "docs": "https://docs.blux.cc/",
+  "source_code": "https://github.com/bluxcc/core",
+  "funding": [
+    { "program": "scf-build", "round": "#36", "source": "https://communityfund.stellar.org/project/blux-zws" }
+  ]
+}
