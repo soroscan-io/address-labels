@@ -1,0 +1,9 @@
+{
+  "name": "Payala",
+  "kind": "payments",
+  "about": "People pay each other by smart card or phone, also where there is no internet.",
+  "website": "https://www.payala.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/payala-enabling-offline-payments-in-the-stellar-ecosystem-htx" }
+  ]
+}
