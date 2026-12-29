@@ -1,0 +1,10 @@
+{
+  "name": "PaySome.ai",
+  "kind": "payments",
+  "about": "AI agents get their own accounts to pay and be paid, within limits that a person sets.",
+  "website": "https://paysome.ai/",
+  "funding": [
+    { "program": "scf-build", "round": "#37", "source": "https://communityfund.stellar.org/project/paysomeai-7gh" },
+    { "program": "scf-legacy", "round": "#10", "source": "https://communityfund.stellar.org/project/paysomeai-7gh" }
+  ]
+}
