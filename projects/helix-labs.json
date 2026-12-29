@@ -1,0 +1,31 @@
+{
+  "name": "Helix Labs",
+  "kind": "defi",
+  "about": "Issues tokens that stand for locked or staked coins, so their owners can still use the value.",
+  "website": "https://helixlabs.org/",
+  "docs": "https://docs.helixlabs.org/",
+  "source_code": "https://github.com/HelixLabsDev",
+  "addresses": [
+    {
+      "address": "CDLABPAIJIFYDFPHE5TMWWRJAKEG4W2WDC3IIRU6JVX63URJS2X33TMO",
+      "name": "Helix hstXDC",
+      "tags": ["token"],
+      "source": "https://docs.helixlabs.org/overview/stellar-mainnet-introduction/hstxdc-mainnet-pilot-the-evidence"
+    },
+    {
+      "address": "CBDN7H7XJUO5TNTTNYH7IH3WK6N2QKF2RA63PVCI4WZ534T6XK6ILPHD",
+      "name": "Helix issuance owners",
+      "tags": ["governance"],
+      "source": "https://docs.helixlabs.org/overview/stellar-mainnet-introduction/hstxdc-mainnet-pilot-the-evidence"
+    },
+    {
+      "address": "CAMI6UUDH7SJHOOQNHIMDW6D3RAYOLYT5DQDUL7M723TLXXUXXCMFIS6",
+      "name": "Helix administration owners",
+      "tags": ["governance"],
+      "source": "https://docs.helixlabs.org/overview/stellar-mainnet-introduction/hstxdc-mainnet-pilot-the-evidence"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/helix-labs-edy" }
+  ]
+}
