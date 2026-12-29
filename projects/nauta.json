@@ -1,0 +1,10 @@
+{
+  "name": "Nauta",
+  "kind": "rwa",
+  "about": "People buy small shares of buildings as tokens and get a part of the return.",
+  "website": "https://www.nauta.land/",
+  "funding": [
+    { "program": "scf-legacy", "round": "#27", "source": "https://communityfund.stellar.org/project/nauta-land-g0z" },
+    { "program": "scf-legacy", "round": "#21", "source": "https://communityfund.stellar.org/project/nauta-land-g0z" }
+  ]
+}
