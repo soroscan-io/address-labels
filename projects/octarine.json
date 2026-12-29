@@ -1,0 +1,10 @@
+{
+  "name": "Octarine",
+  "kind": "defi",
+  "about": "Holders of fund and loan tokens sell them at once to the highest bidder, without a wait.",
+  "website": "https://octarine.finance/",
+  "docs": "https://docs.octarine.finance/",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/octarine-vwl" }
+  ]
+}
