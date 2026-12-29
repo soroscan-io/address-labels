@@ -1,0 +1,9 @@
+{
+  "name": "Vank",
+  "kind": "payments",
+  "about": "Companies in Colombia and the United States pay each other in several currencies.",
+  "website": "https://www.thisisvank.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#43", "source": "https://communityfund.stellar.org/project/vank-anchor-usdc-cop-onoff-ramp-for-the-stellar-ecosystem-xeq" }
+  ]
+}
