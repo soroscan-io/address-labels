@@ -1,0 +1,9 @@
+{
+  "name": "Metastellar",
+  "kind": "wallet",
+  "about": "Adds Stellar to the MetaMask wallet, to hold, send and sign.",
+  "source_code": "https://github.com/paulfears/StellarSnap",
+  "funding": [
+    { "program": "scf-legacy", "round": "#19", "source": "https://communityfund.stellar.org/project/stellar-metamask-cjp" }
+  ]
+}
