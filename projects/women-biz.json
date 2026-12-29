@@ -1,0 +1,10 @@
+{
+  "name": "Women Biz",
+  "kind": "app",
+  "about": "Online courses in AI, finance and trading for women in Latin America.",
+  "website": "https://hiwomenbiz.com/",
+  "source_code": "https://github.com/womenbiz",
+  "funding": [
+    { "program": "scf-legacy", "round": "#29", "source": "https://communityfund.stellar.org/project/stellar-women-bootcamp-r5v" }
+  ]
+}
