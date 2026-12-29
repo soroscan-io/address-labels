@@ -1,0 +1,10 @@
+{
+  "name": "Automated Finance",
+  "kind": "app",
+  "about": "People describe a payment or swap in words, and it runs by itself after their approval.",
+  "website": "https://automated.finance/",
+  "docs": "https://docs.automated.finance/docs/core",
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/automated-finance-urx" }
+  ]
+}
