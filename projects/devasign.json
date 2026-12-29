@@ -1,0 +1,18 @@
+{
+  "name": "DevAsign",
+  "kind": "tool",
+  "about": "Checks code changes with AI and pays developers in USDC for finished tasks.",
+  "website": "https://devasign.com/",
+  "docs": "https://devasign.com/docs",
+  "source_code": "https://github.com/devasignhq",
+  "addresses": [
+    {
+      "address": "CDWMA24IREKTSX25VT27HZFUAQE5PZNDY2EGW56JH6M2GID4UZNWHHJU",
+      "name": "DevAsign escrow",
+      "source": "https://raw.githubusercontent.com/devasignhq/website/e29f2d20034f0e1e44067081618f60f15cd3d312/src/pages/DocsPage.tsx"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#39", "source": "https://communityfund.stellar.org/project/devasign-44o" }
+  ]
+}
