@@ -1,0 +1,16 @@
+{
+  "name": "The Signal",
+  "kind": "app",
+  "about": "AI and crypto teams find companies to work with here and get discounts on their services.",
+  "website": "https://thesignal.directory/",
+  "addresses": [
+    {
+      "address": "CDZSYODEHRJPMN63RDARHEH5NUOXWC76MFM67MEAZYOWY2YJC34OS2Z4",
+      "name": "The Signal escrow",
+      "source": "https://stellar.thesignal.directory/market_dashboard"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#42", "source": "https://communityfund.stellar.org/project/the-signal-8oa" }
+  ]
+}
