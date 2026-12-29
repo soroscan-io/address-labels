@@ -1,0 +1,10 @@
+{
+  "name": "LAVIDA CRYPTO",
+  "kind": "app",
+  "about": "A podcast, videos and a weekly newsletter in Spanish about crypto.",
+  "website": "https://www.lavidacrypto.com/",
+  "funding": [
+    { "program": "scf-legacy", "round": "#24", "source": "https://communityfund.stellar.org/project/social-podcast-ini" },
+    { "program": "scf-legacy", "round": "#22", "source": "https://communityfund.stellar.org/project/social-podcast-ini" }
+  ]
+}
