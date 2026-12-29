@@ -1,0 +1,9 @@
+{
+  "name": "TrustedPlastic",
+  "kind": "app",
+  "about": "A project that wanted to make the collection of plastic waste more open to checks.",
+  "gone": true,
+  "funding": [
+    { "program": "scf-legacy", "round": "#22", "source": "https://communityfund.stellar.org/project/trustedplastic-t0g" }
+  ]
+}
