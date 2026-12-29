@@ -1,0 +1,9 @@
+{
+  "name": "Vottun",
+  "kind": "service",
+  "about": "Builds AI assistants and other software for companies.",
+  "website": "https://vottun.com/",
+  "funding": [
+    { "program": "scf-legacy", "round": "#27", "source": "https://communityfund.stellar.org/project/vottun-developer-platform-c2v" }
+  ]
+}
