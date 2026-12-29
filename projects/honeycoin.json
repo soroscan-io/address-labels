@@ -1,0 +1,11 @@
+{
+  "name": "HoneyCoin",
+  "kind": "payments",
+  "about": "Businesses hold several currencies, pay across borders and run payroll here.",
+  "website": "https://honeycoin.app/",
+  "docs": "https://docs.honeycoin.app/",
+  "funding": [
+    { "program": "scf-legacy", "round": "#26", "source": "https://communityfund.stellar.org/project/peer-by-honeycoin-inz" },
+    { "program": "scf-legacy", "round": "#22", "source": "https://communityfund.stellar.org/project/peer-by-honeycoin-inz" }
+  ]
+}
