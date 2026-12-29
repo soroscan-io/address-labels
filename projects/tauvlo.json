@@ -1,0 +1,10 @@
+{
+  "name": "Tauvlo",
+  "kind": "rwa",
+  "about": "Was a marketplace for buying small shares of houses as tokens.",
+  "gone": true,
+  "funding": [
+    { "program": "scf-legacy", "round": "#26", "source": "https://communityfund.stellar.org/project/tauvlo-kpt" },
+    { "program": "scf-legacy", "round": "#23", "source": "https://communityfund.stellar.org/project/tauvlo-kpt" }
+  ]
+}
