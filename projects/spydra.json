@@ -1,0 +1,11 @@
+{
+  "name": "Spydra",
+  "kind": "rwa",
+  "about": "Companies turn assets into tokens with it, without writing code.",
+  "website": "https://www.spydra.app/",
+  "docs": "https://docs.spydra.app/",
+  "source_code": "https://github.com/spydra-tech",
+  "funding": [
+    { "program": "scf-build", "round": "#31", "source": "https://communityfund.stellar.org/project/spydra-low-code-rwa-tokenization-engine-k2y" }
+  ]
+}
