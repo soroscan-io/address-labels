@@ -1,0 +1,10 @@
+{
+  "name": "COCA",
+  "kind": "wallet",
+  "about": "A wallet with a Visa card that gives part of the price back.",
+  "website": "https://www.coca.xyz/",
+  "docs": "https://docs.coca.xyz/coca",
+  "funding": [
+    { "program": "scf-legacy", "round": "#25", "source": "https://communityfund.stellar.org/project/cocaxyz-5fk" }
+  ]
+}
