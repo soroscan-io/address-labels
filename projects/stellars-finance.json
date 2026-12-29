@@ -1,0 +1,10 @@
+{
+  "name": "Stellars Finance",
+  "kind": "defi",
+  "about": "Was planned as a place to bet on rising or falling prices with borrowed money.",
+  "source_code": "https://github.com/stellarsfinance/stellars-finance",
+  "gone": true,
+  "funding": [
+    { "program": "scf-build", "round": "#40", "source": "https://communityfund.stellar.org/project/stellars-finance-cross-chain-perpetuals-qgo" }
+  ]
+}
