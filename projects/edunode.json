@@ -1,0 +1,11 @@
+{
+  "name": "EduNode",
+  "kind": "app",
+  "about": "Online courses about writing contracts on Stellar and about other IT skills.",
+  "website": "https://edunode.org/",
+  "source_code": "https://github.com/EduNodeOrg",
+  "funding": [
+    { "program": "scf-legacy", "round": "#10", "source": "https://communityfund.stellar.org/project/edunode-i48" },
+    { "program": "scf-legacy", "round": "#6", "source": "https://communityfund.stellar.org/project/edunode-i48" }
+  ]
+}
