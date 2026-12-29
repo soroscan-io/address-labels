@@ -1,0 +1,9 @@
+{
+  "name": "Kotani Pay",
+  "kind": "payments",
+  "about": "Companies collect and pay out money in Africa through banks, mobile money and stablecoins.",
+  "website": "https://kotanipay.com/",
+  "funding": [
+    { "program": "scf-legacy", "round": "#11", "source": "https://communityfund.stellar.org/project/kotani-pay-jy7" }
+  ]
+}
