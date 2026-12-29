@@ -1,0 +1,10 @@
+{
+  "name": "Digicus",
+  "kind": "tool",
+  "about": "Developers put together Stellar contracts from blocks on the screen instead of writing code.",
+  "source_code": "https://github.com/spaced-out-thoughts-dev-foundation/digicus",
+  "funding": [
+    { "program": "scf-legacy", "round": "#29", "source": "https://communityfund.stellar.org/project/digicus-lsz" },
+    { "program": "scf-legacy", "round": "#26", "source": "https://communityfund.stellar.org/project/digicus-lsz" }
+  ]
+}
