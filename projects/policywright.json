@@ -1,0 +1,17 @@
+{
+  "name": "Policywright",
+  "kind": "tool",
+  "about": "Turns a past transaction into a rule that lets a program repeat it and nothing more.",
+  "website": "https://policywright.lemmalabs.space/",
+  "source_code": "https://github.com/NectarLabsio/policywright",
+  "addresses": [
+    {
+      "address": "CBWOI25DAC7NBM6VAEXTRW5HBXKFKGN6JAV6YYYKPU53XW64FEVWFIXU",
+      "name": "Policywright smart account",
+      "source": "https://policywright.lemmalabs.space/policywright/"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/policywright-j8x" }
+  ]
+}
