@@ -1,0 +1,9 @@
+{
+  "name": "Coins.ph",
+  "kind": "exchange",
+  "about": "People in the Philippines buy and sell crypto, pay bills and send money.",
+  "website": "https://www.coins.ph/",
+  "funding": [
+    { "program": "scf-legacy", "round": "#22", "source": "https://communityfund.stellar.org/project/coinsph-stellar-remittances-qwo" }
+  ]
+}
