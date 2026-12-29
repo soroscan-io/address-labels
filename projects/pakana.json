@@ -1,0 +1,10 @@
+{
+  "name": "Pakana",
+  "kind": "app",
+  "about": "Builders in Nevada request, approve and record construction payments here; it is still in testing.",
+  "website": "https://pakana.net/",
+  "source_code": "https://github.com/lockb0x-llc/Pakana-Stellar-Razor-Components",
+  "funding": [
+    { "program": "scf-legacy", "round": "#21", "source": "https://communityfund.stellar.org/project/pakananet-ez8" }
+  ]
+}
