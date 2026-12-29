@@ -1,0 +1,9 @@
+{
+  "name": "Neovestor",
+  "kind": "wallet",
+  "about": "One account for US stocks as tokens, dollars that earn interest and crypto; not open yet.",
+  "website": "https://neovestor.com/",
+  "funding": [
+    { "program": "scf-legacy", "round": "#28", "source": "https://communityfund.stellar.org/project/neovestor-an-rwa-launchpad-qai" }
+  ]
+}
