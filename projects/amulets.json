@@ -1,0 +1,9 @@
+{
+  "name": "Amulets",
+  "kind": "payments",
+  "about": "People in Latin America hold digital dollars and spend them with a Visa card.",
+  "website": "https://amulets.io/",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/amulets-oyl" }
+  ]
+}
