@@ -1,0 +1,10 @@
+{
+  "name": "Haciendo Stellar",
+  "kind": "app",
+  "about": "Published news and guides about Stellar in Spanish for readers in Latin America.",
+  "gone": true,
+  "funding": [
+    { "program": "scf-legacy", "round": "#19", "source": "https://communityfund.stellar.org/project/haciendo-stellar-iuw" },
+    { "program": "scf-legacy", "round": "#13", "source": "https://communityfund.stellar.org/project/haciendo-stellar-iuw" }
+  ]
+}
