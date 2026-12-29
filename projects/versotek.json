@@ -1,0 +1,9 @@
+{
+  "name": "Versotek",
+  "kind": "exchange",
+  "about": "People and companies in Peru buy and sell digital dollars for soles or dollars.",
+  "website": "https://www.versotek.io/",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/verso-perus-first-regulated-stellar-anchor-dul" }
+  ]
+}
