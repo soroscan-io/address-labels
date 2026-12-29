@@ -1,0 +1,10 @@
+{
+  "name": "OnBoarding Club",
+  "kind": "app",
+  "about": "A place where developers found bounties, hackathons, jobs and grants of several networks.",
+  "gone": true,
+  "funding": [
+    { "program": "scf-legacy", "round": "#26", "source": "https://communityfund.stellar.org/project/onboarding-club-k3k" },
+    { "program": "scf-legacy", "round": "#21", "source": "https://communityfund.stellar.org/project/onboarding-club-k3k" }
+  ]
+}
