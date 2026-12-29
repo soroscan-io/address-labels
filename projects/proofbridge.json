@@ -1,0 +1,10 @@
+{
+  "name": "ProofBridge",
+  "kind": "bridge",
+  "about": "Two people trade tokens directly between Ethereum and Stellar; for now on test networks only.",
+  "website": "https://pfbridge.xyz/",
+  "docs": "https://docs.pfbridge.xyz/",
+  "funding": [
+    { "program": "scf-build", "round": "#43", "source": "https://communityfund.stellar.org/project/proofbridge-p2p-zk-cross-chain-bridge-hkg" }
+  ]
+}
