@@ -1,0 +1,10 @@
+{
+  "name": "PeerPesa",
+  "kind": "payments",
+  "about": "People send money to mobile wallets and bank accounts in Africa, paid in stablecoins.",
+  "website": "https://peerpesa.co/",
+  "docs": "https://docs.peerpesa.co/",
+  "funding": [
+    { "program": "scf-build", "round": "#33", "source": "https://communityfund.stellar.org/project/peerpesa-tjf" }
+  ]
+}
