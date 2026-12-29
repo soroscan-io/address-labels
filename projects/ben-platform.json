@@ -1,0 +1,11 @@
+{
+  "name": "Ben Platform",
+  "kind": "wallet",
+  "about": "Makes an Android wallet and other programs for people who farm the token KALE.",
+  "website": "https://myben.xyz/",
+  "docs": "https://myben.gitbook.io/ben-platform",
+  "source_code": "https://github.com/ben-platform",
+  "funding": [
+    { "program": "scf-build", "round": "#37", "source": "https://communityfund.stellar.org/project/ben-wallet-a-kale-wallet-zn8" }
+  ]
+}
