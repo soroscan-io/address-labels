@@ -1,0 +1,9 @@
+{
+  "name": "P'aid Payrolling",
+  "kind": "payments",
+  "about": "Companies and aid organizations paid out wages and support in digital dollars with it.",
+  "gone": true,
+  "funding": [
+    { "program": "scf-legacy", "round": "#26", "source": "https://communityfund.stellar.org/project/paid-payrolling-0sk" }
+  ]
+}
