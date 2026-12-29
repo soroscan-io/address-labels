@@ -1,0 +1,32 @@
+{
+  "name": "Reyts",
+  "kind": "payments",
+  "about": "People swap currencies with each other through an app or WhatsApp.",
+  "website": "https://reyts.com/",
+  "tokens": [
+    { "token": "RCAD-GBENR77GICO2Y3TOD5V6BQSVXMS7TKVP3CWLLBDQYU2OVQM6RWZGPNKQ", "name": "Reyts CAD" }
+  ],
+  "addresses": [
+    {
+      "address": "GBENR77GICO2Y3TOD5V6BQSVXMS7TKVP3CWLLBDQYU2OVQM6RWZGPNKQ",
+      "name": "Reyts issuer",
+      "tags": ["issuer"],
+      "source": "https://reyts.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "CAZ6RFIEFJOZTW45WPRDD6RLDMDYEEU256ATBCZTBPKXHHFZ3COW724V",
+      "name": "Reyts CAD",
+      "tags": ["token"],
+      "source": "https://reyts.com/.well-known/stellar.toml"
+    },
+    {
+      "address": "GAXLIYPYTJFVME7B2BCAWP2MY6NQVRVRWJIVOYQ4J666QHRSLTDX6SMG",
+      "name": "Reyts first issuer",
+      "tags": ["issuer", "old"],
+      "source": "https://reyts.com/.well-known/stellar.toml"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#35", "source": "https://communityfund.stellar.org/project/reyts-stablecoin-powered-p2p-fiat-dex-pud" }
+  ]
+}
