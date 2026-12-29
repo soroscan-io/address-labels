@@ -1,0 +1,8 @@
+{
+  "name": "Ballast Re",
+  "kind": "stablecoin",
+  "about": "Plans a dollar token that earns money by insuring insurers.",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/ballast-re-qkr" }
+  ]
+}
