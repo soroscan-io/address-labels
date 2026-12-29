@@ -1,0 +1,9 @@
+{
+  "name": "libstellar",
+  "kind": "tool",
+  "about": "A small C library with the basic functions that Stellar programs need.",
+  "source_code": "https://github.com/overcat/libstellar",
+  "funding": [
+    { "program": "scf-legacy", "round": "#9", "source": "https://communityfund.stellar.org/project/stellar-c-sdk-d6k" }
+  ]
+}
