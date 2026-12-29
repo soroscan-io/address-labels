@@ -1,0 +1,11 @@
+{
+  "name": "ICHI",
+  "kind": "defi",
+  "about": "People put one token into a vault that places it on exchanges to earn trading fees.",
+  "website": "https://ichi.org/",
+  "docs": "https://docs.ichi.org/",
+  "source_code": "https://github.com/ichifarm",
+  "funding": [
+    { "program": "scf-legacy", "round": "#26", "source": "https://communityfund.stellar.org/project/solo-labs-iy1" }
+  ]
+}
