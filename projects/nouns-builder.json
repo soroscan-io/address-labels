@@ -1,0 +1,11 @@
+{
+  "name": "Nouns Builder",
+  "kind": "app",
+  "about": "Groups start a shared fund here, sell memberships at auction and vote on spending.",
+  "website": "https://nouns.build/",
+  "docs": "https://docs.nouns.build/",
+  "source_code": "https://github.com/BuilderOSS/nouns-builder",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/nouns-builder-protocol-ae7" }
+  ]
+}
