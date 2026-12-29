@@ -1,0 +1,25 @@
+{
+  "name": "Attest Protocol",
+  "kind": "tool",
+  "about": "Apps record and check statements about people there, for example that somebody proved an identity.",
+  "website": "https://attestprotocol.org/",
+  "docs": "https://docs.attest.so/",
+  "source_code": "https://github.com/daccred/attestprotocol",
+  "addresses": [
+    {
+      "address": "CAMZUXDEMJ4BDEA2FCTXPRQW3VPEJLFOV5IB3NKKJB2G4CV7ANHNSF2N",
+      "name": "Attest Protocol v2",
+      "source": "https://docs.attest.so/introduction"
+    },
+    {
+      "address": "CBUUI7WKGOTPCLXBPCHTKB5GNATWM4WAH4KMADY6GFCXOCNVF5OCW2WI",
+      "name": "Attest Protocol v1",
+      "tags": ["old"],
+      "source": "https://docs.attest.so/introduction"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#32", "source": "https://communityfund.stellar.org/project/stellar-attestation-service-lda" },
+    { "program": "scf-legacy", "round": "#29", "source": "https://communityfund.stellar.org/project/stellar-attestation-service-lda" }
+  ]
+}
