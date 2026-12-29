@@ -1,0 +1,25 @@
+{
+  "name": "VIA Labs",
+  "kind": "bridge",
+  "about": "Carries messages and tokens between contracts on different networks.",
+  "website": "https://vialabs.tech/",
+  "docs": "https://developer.vialabs.tech/",
+  "source_code": "https://github.com/VIA-Labs-Tech",
+  "addresses": [
+    {
+      "address": "CB4TJPBTN6L72FGJLL2ZQHMKUZVSETA4N7HO6KFM4I27MMVOJ2UUEEWL",
+      "name": "VIA Labs gateway",
+      "tags": ["bridge"],
+      "source": "https://developer.vialabs.tech/docs/examples/stellar/overview/"
+    },
+    {
+      "address": "CCV4X6S5TM4IVWIIWMLK6S5J3M34B64RJTLD5TF6QKDGVJKYFZQWJ3OV",
+      "name": "VIAT token",
+      "tags": ["token"],
+      "source": "https://developer.vialabs.tech/docs/examples/stellar/overview/"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#35", "source": "https://communityfund.stellar.org/project/via-labs-a1k" }
+  ]
+}
