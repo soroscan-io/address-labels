@@ -1,0 +1,9 @@
+{
+  "name": "Depay",
+  "kind": "payments",
+  "about": "Banks and wallets use it so that their users can pay by QR code in other countries.",
+  "website": "https://depay.us/",
+  "funding": [
+    { "program": "scf-legacy", "round": "#24", "source": "https://communityfund.stellar.org/project/depay-qvu" }
+  ]
+}
