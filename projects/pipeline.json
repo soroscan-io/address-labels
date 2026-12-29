@@ -1,0 +1,10 @@
+{
+  "name": "Pipeline",
+  "kind": "rwa",
+  "about": "Lenders earn interest from loans that pay for the trade in raw materials.",
+  "website": "https://pipeline.one/",
+  "docs": "https://docs.pipeline.one/",
+  "funding": [
+    { "program": "scf-build", "round": "#43", "source": "https://communityfund.stellar.org/project/pipeline-gmv" }
+  ]
+}
