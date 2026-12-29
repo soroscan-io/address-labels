@@ -1,0 +1,10 @@
+{
+  "name": "Nobak",
+  "kind": "wallet",
+  "about": "A Stellar wallet with an AI coach that helps people save.",
+  "website": "https://nobak.net/",
+  "source_code": "https://github.com/nobak-net",
+  "funding": [
+    { "program": "scf-legacy", "round": "#23", "source": "https://communityfund.stellar.org/project/nobak-ncp" }
+  ]
+}
