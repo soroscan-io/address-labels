@@ -1,0 +1,9 @@
+{
+  "name": "Blockchain Acceleration Foundation",
+  "kind": "app",
+  "about": "A nonprofit that teaches students about blockchains with tours, courses and events.",
+  "website": "https://www.blockchainacceleration.org/",
+  "funding": [
+    { "program": "scf-legacy", "round": "#28", "source": "https://communityfund.stellar.org/project/baf-summer-of-stellar-hjc" }
+  ]
+}
