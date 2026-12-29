@@ -1,0 +1,10 @@
+{
+  "name": "CryptoConexion",
+  "kind": "app",
+  "about": "News and lessons about crypto in Spanish and Portuguese, with a course about Stellar.",
+  "website": "https://cryptoconexion.com/",
+  "source_code": "https://github.com/cryptoconexion",
+  "funding": [
+    { "program": "scf-legacy", "round": "#25", "source": "https://communityfund.stellar.org/project/cryptoconexin-oij" }
+  ]
+}
