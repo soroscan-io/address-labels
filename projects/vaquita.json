@@ -4,6 +4,25 @@
   "about": "People save together, and who stays to the end gets a share from those who leave early.",
   "website": "https://www.vaquita.fi/",
   "source_code": "https://github.com/vaquita-labs",
+  "addresses": [
+    {
+      "address": "CDTTAZ3NK4MMDHK2C3I6LRDT4YADJZ2QXINKLKQNZUVX7OTUKQNCQGC4",
+      "name": "Vaquita pool",
+      "tags": ["pool"],
+      "source": "https://raw.githubusercontent.com/vaquita-labs/stellar/3c5c41d284b2a68d0042f19837b431507060f904/docs/deliverables/README.md"
+    },
+    {
+      "address": "CB2U6PWS225PXWOAYGFIAWXYJBQHBWBQHEPC6NU2M257DKBRLBGMUPUZ",
+      "name": "Vaquita DeFindex vault",
+      "tags": ["vault"],
+      "source": "https://raw.githubusercontent.com/vaquita-labs/stellar/3c5c41d284b2a68d0042f19837b431507060f904/docs/deliverables/README.md"
+    },
+    {
+      "address": "CBT5JMDOUAU3BJF7YZR42LVODLMZSQE4LIJUJNUBKEC2VZOXIF4JFBRU",
+      "name": "Vaquita badges",
+      "source": "https://raw.githubusercontent.com/vaquita-labs/stellar/3c5c41d284b2a68d0042f19837b431507060f904/docs/deliverables/README.md"
+    }
+  ],
   "funding": [
     { "program": "scf-build", "round": "#42", "source": "https://communityfund.stellar.org/project/vaquita-gamified-finance-pqq" }
   ]
