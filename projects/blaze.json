@@ -1,0 +1,11 @@
+{
+  "name": "Blaze",
+  "kind": "app",
+  "about": "Sorts the bank transactions of small companies, prepares their bills and forecasts their cash.",
+  "website": "https://blaze.money/",
+  "docs": "https://docs.blaze.money/",
+  "funding": [
+    { "program": "scf-legacy", "round": "#24", "source": "https://communityfund.stellar.org/project/blaze-n8u" },
+    { "program": "scf-legacy", "round": "#18", "source": "https://communityfund.stellar.org/project/blaze-n8u" }
+  ]
+}
