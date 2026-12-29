@@ -1,0 +1,10 @@
+{
+  "name": "Extractor",
+  "kind": "tool",
+  "about": "Watches contracts after they go live and reacts when something goes wrong.",
+  "website": "https://www.extractor.live/",
+  "docs": "https://docs.extractor.live/",
+  "funding": [
+    { "program": "scf-legacy", "round": "#21", "source": "https://communityfund.stellar.org/project/extractor-soroban-security-1lb" }
+  ]
+}
