@@ -5,6 +5,20 @@
   "website": "https://lumagg.xyz/",
   "docs": "https://lumagg.gitbook.io/lumagg",
   "source_code": "https://github.com/Lum-Agg/stellar-dex-agg",
+  "addresses": [
+    {
+      "address": "CC6QAV7JEG5MYRSPO5Z65E5G2M4ZB64BEG2ZXIZXL55TQT35JDI2LC6K",
+      "name": "LumAgg aggregator",
+      "tags": ["router"],
+      "source": "https://raw.githubusercontent.com/Lum-Agg/stellar-dex-agg/8121ba4dfb4bdf8334660029dacd4a51f8e18ec5/docs/scf-final-report.md"
+    },
+    {
+      "address": "CCQQ3LRFCSGOYSSD6S4MGH6RWWYVDHYPJO6KYDJYC2IDZK4OGCK6P6KN",
+      "name": "LumAgg arbitrage vault",
+      "tags": ["vault"],
+      "source": "https://raw.githubusercontent.com/Lum-Agg/stellar-dex-agg/8121ba4dfb4bdf8334660029dacd4a51f8e18ec5/docs/scf-final-report.md"
+    }
+  ],
   "funding": [
     { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/lumagg-stellar-dex-aggregator-pnp" }
   ]
