@@ -1,0 +1,10 @@
+{
+  "name": "Wombat Exchange",
+  "kind": "defi",
+  "about": "People swap tokens on many networks here, or lend theirs to the pools for a share of the fees.",
+  "website": "https://www.wombat.exchange/",
+  "source_code": "https://github.com/wombat-exchange",
+  "funding": [
+    { "program": "scf-legacy", "round": "#18", "source": "https://communityfund.stellar.org/project/wombat-exchange-cli" }
+  ]
+}
