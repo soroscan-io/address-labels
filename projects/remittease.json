@@ -1,0 +1,10 @@
+{
+  "name": "RemittEase",
+  "kind": "payments",
+  "about": "People send money across borders by telling an assistant whom to pay and how much.",
+  "website": "https://remittease.xyz/",
+  "source_code": "https://github.com/Web3WizardZ/remi-p",
+  "funding": [
+    { "program": "scf-build", "round": "#36", "source": "https://communityfund.stellar.org/project/remittease-tvj" }
+  ]
+}
