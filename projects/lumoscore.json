@@ -7,6 +7,18 @@
   "tokens": [{ "token": "LUMOS-GB5T2EQC2VDG2XEYQ5C2CQJ2SCB5RFPPWALUU2GQ3R5HUEGOZST55B6S", "name": "LumosCore" }],
   "addresses": [
     {
+      "address": "CBX6KRT74ZPSIJFNTOX2RWKVIGMWYDUE6ZNMHRZVEYSUIGDCT2IM4KYA",
+      "name": "LumosCore SushiSwap route",
+      "tags": ["router"],
+      "source": "https://lumoscore.com/assets/js/lx-lxroute.js"
+    },
+    {
+      "address": "CD3GFAWOOD7H2I7HQYUSEVK4O57P2D4NP3FRWDXERJUNCTYL5LEX62RR",
+      "name": "LumosCore Aquarius route",
+      "tags": ["router"],
+      "source": "https://lumoscore.com/assets/js/lx-lxroute.js"
+    },
+    {
       "address": "GB5T2EQC2VDG2XEYQ5C2CQJ2SCB5RFPPWALUU2GQ3R5HUEGOZST55B6S",
       "name": "LumosCore",
       "tags": ["issuer"],
