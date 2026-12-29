@@ -1,0 +1,19 @@
+{
+  "name": "Lend.xyz",
+  "kind": "rwa",
+  "about": "People put stablecoins or bank money into building projects and receive interest.",
+  "website": "https://lend.xyz/",
+  "docs": "https://lendxyz.gitbook.io/lend",
+  "addresses": [
+    {
+      "address": "CBMN2E3MPKNKIJL67JU46ZZBAAQMZEUIR7WTKZ76UC5MTXWLZZK5QMTR",
+      "name": "Lend.xyz opLEND-4",
+      "tags": ["token"],
+      "source": "https://lend.xyz/"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/lendxyz-7xc" },
+    { "program": "scf-build", "round": "#43", "source": "https://communityfund.stellar.org/project/lendxyz-7xc" }
+  ]
+}
