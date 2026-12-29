@@ -1,0 +1,10 @@
+{
+  "name": "GreepPay",
+  "kind": "payments",
+  "about": "People spend African currencies abroad without changing their money first.",
+  "website": "https://pay.greep.io/",
+  "source_code": "https://github.com/GreepPay",
+  "funding": [
+    { "program": "scf-build", "round": "#34", "source": "https://communityfund.stellar.org/project/greep-pos-greep-pay-mhp" }
+  ]
+}
