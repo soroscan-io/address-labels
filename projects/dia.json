@@ -1,0 +1,11 @@
+{
+  "name": "DIA",
+  "kind": "oracle",
+  "about": "Brings the prices of crypto, stocks and other assets to contracts on many networks.",
+  "website": "https://www.diadata.org/",
+  "docs": "https://www.diadata.org/docs/home",
+  "source_code": "https://github.com/diadata-org/soroban-oracles",
+  "funding": [
+    { "program": "scf-legacy", "round": "#20", "source": "https://communityfund.stellar.org/project/dia-oracles-fqo" }
+  ]
+}
