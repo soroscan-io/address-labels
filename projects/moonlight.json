@@ -1,0 +1,33 @@
+{
+  "name": "Moonlight",
+  "kind": "tool",
+  "about": "Lets apps hide who paid whom on Stellar, while a chosen provider can still show it to auditors.",
+  "website": "https://moonlightprotocol.io/",
+  "docs": "https://moonlight-10.gitbook.io/moonlight-docs",
+  "source_code": "https://github.com/Moonlight-Protocol",
+  "addresses": [
+    {
+      "address": "CCLTT2ZJMMSKMUFTMDGZRRT76LFXK6INYM35VFKVZF5ZB4S7LQVEDZZ7",
+      "name": "Moonlight Salem channel",
+      "source": "https://raw.githubusercontent.com/moonlight-protocol/soroban-core/8808b405bbfe39ad6419a7a12ed2d04e4b42f086/audits/README.md"
+    },
+    {
+      "address": "CABD46PWY4NN7VTXETAUZE5MVS5PRGMWCR2UV74RS25GQR3VXMYTTSEV",
+      "name": "Moonlight Salem access",
+      "source": "https://raw.githubusercontent.com/moonlight-protocol/soroban-core/8808b405bbfe39ad6419a7a12ed2d04e4b42f086/audits/README.md"
+    },
+    {
+      "address": "CBDETE3LWQGQYGFAC3CPAQO2MWNSK4T27U2NBFAIAOWERGQFO7ZDW4LF",
+      "name": "Moonlight Cheshire channel",
+      "source": "https://raw.githubusercontent.com/moonlight-protocol/soroban-core/8808b405bbfe39ad6419a7a12ed2d04e4b42f086/audits/README.md"
+    },
+    {
+      "address": "CCQPBATB3M3KWHLFGBHDYYTQYVWDK5ZAF2KMJJ2ITO7HU4GSS7X3Y6HY",
+      "name": "Moonlight Cheshire access",
+      "source": "https://raw.githubusercontent.com/moonlight-protocol/soroban-core/8808b405bbfe39ad6419a7a12ed2d04e4b42f086/audits/README.md"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#37", "source": "https://communityfund.stellar.org/project/moonlight-protocol-ngm" }
+  ]
+}
