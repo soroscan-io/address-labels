@@ -1,0 +1,9 @@
+{
+  "name": "Cyvers",
+  "kind": "service",
+  "about": "Watches crypto transactions and warns companies about attacks and fraud.",
+  "website": "https://cyvers.ai/",
+  "funding": [
+    { "program": "scf-legacy", "round": "#26", "source": "https://communityfund.stellar.org/project/cyvers-5qi" }
+  ]
+}
