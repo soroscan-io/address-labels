@@ -1,0 +1,10 @@
+{
+  "name": "Conomy",
+  "kind": "payments",
+  "about": "Companies collect and pay out money in Latin America through one API.",
+  "website": "https://conomyhq.com/",
+  "docs": "https://docs.conomyhq.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/conomypayment4platforms-crg" }
+  ]
+}
