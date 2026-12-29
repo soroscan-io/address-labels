@@ -1,0 +1,9 @@
+{
+  "name": "Stellar Global",
+  "kind": "app",
+  "about": "A community for people around the Stellar network.",
+  "gone": true,
+  "funding": [
+    { "program": "scf-legacy", "round": "#9", "source": "https://communityfund.stellar.org/project/stellar-global-58f" }
+  ]
+}
