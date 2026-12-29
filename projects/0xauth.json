@@ -1,0 +1,11 @@
+{
+  "name": "0xAuth",
+  "kind": "tool",
+  "about": "Kept proofs of identity, so that only checked people could hold the tokens of a fund.",
+  "source_code": "https://github.com/authentication-labs/0xauth-stellar",
+  "gone": true,
+  "funding": [
+    { "program": "scf-legacy", "round": "#29", "source": "https://communityfund.stellar.org/project/0xauth-gfh" },
+    { "program": "scf-legacy", "round": "#27", "source": "https://communityfund.stellar.org/project/0xauth-gfh" }
+  ]
+}
