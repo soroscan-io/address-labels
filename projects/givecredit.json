@@ -1,0 +1,11 @@
+{
+  "name": "GiveCredit",
+  "kind": "app",
+  "about": "Donations made here pay for carbon credits, and donors get a receipt as a token.",
+  "website": "https://givecredits.cfce.io/",
+  "source_code": "https://github.com/aolieman/cfce-monorepo",
+  "funding": [
+    { "program": "scf-legacy", "round": "#28", "source": "https://communityfund.stellar.org/project/givecredit-oy5" },
+    { "program": "scf-legacy", "round": "#22", "source": "https://communityfund.stellar.org/project/givecredit-oy5" }
+  ]
+}
