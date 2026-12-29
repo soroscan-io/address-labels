@@ -1,0 +1,9 @@
+{
+  "name": "RendBit",
+  "kind": "payments",
+  "about": "People in Africa change digital dollars into local currency and cash out to a bank.",
+  "website": "https://rendbit.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#39", "source": "https://communityfund.stellar.org/project/rendbit-7pm" }
+  ]
+}
