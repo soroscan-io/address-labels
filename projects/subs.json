@@ -1,0 +1,10 @@
+{
+  "name": "Subs",
+  "kind": "payments",
+  "about": "Businesses charge their customers in crypto every month, like a normal subscription.",
+  "website": "https://subsprotocol.com/",
+  "source_code": "https://github.com/Subs-Protocol",
+  "funding": [
+    { "program": "scf-build", "round": "#30", "source": "https://communityfund.stellar.org/project/subs-rg8" }
+  ]
+}
