@@ -1,0 +1,10 @@
+{
+  "name": "AIDA",
+  "kind": "defi",
+  "about": "People trade tokens of many networks on one screen, launch new ones and pay for promotion.",
+  "website": "https://www.aidapp.com/",
+  "docs": "https://aida-7.gitbook.io/aidapp",
+  "funding": [
+    { "program": "scf-build", "round": "#39", "source": "https://communityfund.stellar.org/project/aida-mz0" }
+  ]
+}
