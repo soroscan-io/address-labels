@@ -1,0 +1,10 @@
+{
+  "name": "Credio Labs",
+  "kind": "tool",
+  "about": "AI helpers and data for companies that issue tokens and watch their risks.",
+  "website": "https://crediolabs.ai/",
+  "docs": "https://docs.crediolabs.ai/",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/crediolabsai-ut9" }
+  ]
+}
