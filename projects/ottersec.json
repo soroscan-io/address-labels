@@ -1,0 +1,10 @@
+{
+  "name": "OtterSec",
+  "kind": "service",
+  "about": "Checks contracts, wallets and networks for security holes on behalf of their makers.",
+  "website": "https://osec.io/",
+  "source_code": "https://github.com/otter-sec/stellar-verify",
+  "funding": [
+    { "program": "scf-legacy", "round": "#18", "source": "https://communityfund.stellar.org/project/ottersec-ecv" }
+  ]
+}
