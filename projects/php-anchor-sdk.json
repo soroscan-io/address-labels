@@ -1,0 +1,11 @@
+{
+  "name": "PHP Anchor SDK",
+  "kind": "tool",
+  "about": "A PHP library for companies through which people move money in and out of Stellar.",
+  "source_code": "https://github.com/Argo-Navis-Dev/php-anchor-sdk",
+  "funding": [
+    { "program": "scf-legacy", "round": "#27", "source": "https://communityfund.stellar.org/project/php-anchor-sdk-owi" },
+    { "program": "scf-legacy", "round": "#24", "source": "https://communityfund.stellar.org/project/php-anchor-sdk-owi" },
+    { "program": "scf-legacy", "round": "#22", "source": "https://communityfund.stellar.org/project/php-anchor-sdk-owi" }
+  ]
+}
