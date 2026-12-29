@@ -1,0 +1,11 @@
+{
+  "name": "Giveth",
+  "kind": "app",
+  "about": "People start fundraisers here and receive donations without a fee.",
+  "website": "https://www.giveth.io/",
+  "docs": "https://docs.giveth.io/",
+  "source_code": "https://github.com/Giveth",
+  "funding": [
+    { "program": "scf-legacy", "round": "#28", "source": "https://communityfund.stellar.org/project/giveth-g5q" }
+  ]
+}
