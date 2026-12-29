@@ -1,0 +1,11 @@
+{
+  "name": "Fluxity",
+  "kind": "payments",
+  "about": "Pays out tokens little by little over time, for wages and subscriptions.",
+  "website": "https://fluxity.finance/",
+  "docs": "https://docs.fluxity.finance/",
+  "source_code": "https://github.com/luanlabs",
+  "funding": [
+    { "program": "scf-legacy", "round": "#21", "source": "https://communityfund.stellar.org/project/fluxity-mez" }
+  ]
+}
