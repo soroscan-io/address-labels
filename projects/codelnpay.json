@@ -1,0 +1,11 @@
+{
+  "name": "CodeLn Pay",
+  "kind": "payments",
+  "about": "Remote workers in Africa get their salaries from companies abroad through it.",
+  "website": "https://pay.codeln.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#42", "source": "https://communityfund.stellar.org/project/codelnpay-fxz" },
+    { "program": "scf-build", "round": "#33", "source": "https://communityfund.stellar.org/project/codelnpay-fxz" },
+    { "program": "scf-legacy", "round": "#25", "source": "https://communityfund.stellar.org/project/codelnpay-fxz" }
+  ]
+}
