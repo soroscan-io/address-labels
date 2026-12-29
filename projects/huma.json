@@ -1,0 +1,67 @@
+{
+  "name": "Huma Finance",
+  "kind": "defi",
+  "about": "Lenders put in stablecoins that finance payment companies, and earn interest on them.",
+  "website": "https://huma.finance/",
+  "docs": "https://docs.huma.finance/",
+  "source_code": "https://github.com/00labs",
+  "addresses": [
+    {
+      "address": "CBQHYENQ7ANK5UEUOGEL5CMLZV3LUPS4IVR3EHXMMVYQTNMFOGPTLXBC",
+      "name": "Huma contract factory",
+      "tags": ["factory"],
+      "source": "https://docs.huma.finance/ecosystem-resources/smart-contracts"
+    },
+    {
+      "address": "CAXZGMU3EHOHGXGXDJWVPG5PIVC2DCZQ2JO2YI3RGSM4OQK7ZIQ46FV5",
+      "name": "Huma config",
+      "source": "https://docs.huma.finance/ecosystem-resources/smart-contracts"
+    },
+    {
+      "address": "CAADAYJOZF5HXPVZXBXA3PLCU7OSRW34OKVXG2676KAGZVZBI6EYQ73L",
+      "name": "Huma pool storage",
+      "source": "https://docs.huma.finance/ecosystem-resources/smart-contracts"
+    },
+    {
+      "address": "CC7ZEUCYP3BKUDGLRMPNAY3AITKRD2KF325WGN4RS2LVDSQH2FI2VPPW",
+      "name": "Huma pool manager",
+      "source": "https://docs.huma.finance/ecosystem-resources/smart-contracts"
+    },
+    {
+      "address": "CDVJY4NLTSKNLHO2JIRKDERE366WYG3OSJY42VOLI7DBAX4X5Q2BY75O",
+      "name": "Huma pool",
+      "tags": ["pool"],
+      "source": "https://docs.huma.finance/ecosystem-resources/smart-contracts"
+    },
+    {
+      "address": "CCXOG76F7A67FHR5OVJPGUVLHF55VOYJZADWEQDDMVLR66R3ODNRAIEP",
+      "name": "Huma credit storage",
+      "source": "https://docs.huma.finance/ecosystem-resources/smart-contracts"
+    },
+    {
+      "address": "CBX7MQGXQN6DHGDDRARUH266PIIDTFB5H5HVFPFL365V2JJPX2OWZOZT",
+      "name": "Huma credit manager",
+      "source": "https://docs.huma.finance/ecosystem-resources/smart-contracts"
+    },
+    {
+      "address": "CBYFH4ZRV3MT5ASGCAR4P2SZOMHKJSAYNF7XFMMUSSKQWVSRLXKSDVFP",
+      "name": "Huma credit",
+      "source": "https://docs.huma.finance/ecosystem-resources/smart-contracts"
+    },
+    {
+      "address": "CDJ6AO57ZWBIDITDN32URXYQY6MTSFBNF6OFOCENRDE2MUB67UZKLKDP",
+      "name": "Huma junior tranche",
+      "tags": ["token"],
+      "source": "https://docs.huma.finance/ecosystem-resources/smart-contracts"
+    },
+    {
+      "address": "CB7ZHYQW72JW4GA7ZGGZZQQSXC4H7QRJK6CA5JLQCOZKLL2YMSABKQNX",
+      "name": "Huma senior tranche",
+      "tags": ["token"],
+      "source": "https://docs.huma.finance/ecosystem-resources/smart-contracts"
+    }
+  ],
+  "funding": [
+    { "program": "scf-legacy", "round": "#27", "source": "https://communityfund.stellar.org/project/huma-cbr" }
+  ]
+}
