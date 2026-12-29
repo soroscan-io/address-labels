@@ -1,0 +1,10 @@
+{
+  "name": "Stellar Rust SDK",
+  "kind": "tool",
+  "about": "A library to build Stellar apps in Rust, made by the software company Baseflow.",
+  "source_code": "https://github.com/Baseflow/stellar-rust-sdk",
+  "funding": [
+    { "program": "scf-legacy", "round": "#22", "source": "https://communityfund.stellar.org/project/stellar-rust-sdk-tcq" },
+    { "program": "scf-legacy", "round": "#18", "source": "https://communityfund.stellar.org/project/stellar-rust-sdk-tcq" }
+  ]
+}
