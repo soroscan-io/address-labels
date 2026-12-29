@@ -1,0 +1,12 @@
+{
+  "name": "Alterscope",
+  "kind": "defi",
+  "about": "Shows what is behind a token and its risks, and where it can earn interest.",
+  "website": "https://www.alterscope.org/",
+  "docs": "https://docs.alterscope.org/",
+  "source_code": "https://github.com/Solity-Network",
+  "funding": [
+    { "program": "scf-legacy", "round": "#26", "source": "https://communityfund.stellar.org/project/alterscope-soa" },
+    { "program": "scf-legacy", "round": "#24", "source": "https://communityfund.stellar.org/project/alterscope-soa" }
+  ]
+}
