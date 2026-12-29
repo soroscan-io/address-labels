@@ -1,0 +1,11 @@
+{
+  "name": "Rahat",
+  "kind": "payments",
+  "about": "Aid organizations hand out cash and vouchers to people in need with it.",
+  "website": "https://rahat.io/",
+  "docs": "https://docs.rahat.io/",
+  "source_code": "https://github.com/rahataid",
+  "funding": [
+    { "program": "scf-build", "round": "#30", "source": "https://communityfund.stellar.org/project/rahat-yuj" }
+  ]
+}
