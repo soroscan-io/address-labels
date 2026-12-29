@@ -1,0 +1,11 @@
+{
+  "name": "Bebop",
+  "kind": "payments",
+  "about": "An app for young people in Africa to hold and spend digital dollars.",
+  "source_code": "https://github.com/christopherkarani/escrowcotract",
+  "gone": true,
+  "funding": [
+    { "program": "scf-build", "round": "#31", "source": "https://communityfund.stellar.org/project/bebop-flo" },
+    { "program": "scf-legacy", "round": "#28", "source": "https://communityfund.stellar.org/project/bebop-flo" }
+  ]
+}
