@@ -1,0 +1,10 @@
+{
+  "name": "Scorechain",
+  "kind": "service",
+  "about": "Helps companies to trace crypto payments and to judge the risk of addresses.",
+  "website": "https://www.scorechain.com/",
+  "docs": "https://docs.scorechain.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#36", "source": "https://communityfund.stellar.org/project/ssc-scorechain-stellar-compliance-vr7" }
+  ]
+}
