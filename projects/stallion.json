@@ -1,0 +1,10 @@
+{
+  "name": "Stallion",
+  "kind": "app",
+  "about": "Developers, designers and writers find paid tasks in Stellar projects here.",
+  "website": "https://stallion-frontend-tau.vercel.app/",
+  "source_code": "https://github.com/stallionsassemble/stallion-contract",
+  "funding": [
+    { "program": "scf-build", "round": "#39", "source": "https://communityfund.stellar.org/project/stallion-42m" }
+  ]
+}
