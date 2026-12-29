@@ -1,0 +1,10 @@
+{
+  "name": "Wingleet",
+  "kind": "app",
+  "about": "Airlines and other operators keep the records of their aircraft complete for checks and for lessors.",
+  "website": "https://wingleet.com/",
+  "source_code": "https://github.com/SebWingleet/Aerochain-Stellar",
+  "funding": [
+    { "program": "scf-build", "round": "#38", "source": "https://communityfund.stellar.org/project/aerochain-yzr" }
+  ]
+}
