@@ -1,0 +1,11 @@
+{
+  "name": "Vanna",
+  "kind": "defi",
+  "about": "Traders borrow more than they put in, and lenders earn interest on it; still a test version.",
+  "website": "https://vanna.finance/",
+  "docs": "https://docs.vanna.finance/",
+  "source_code": "https://github.com/vannafinance",
+  "funding": [
+    { "program": "scf-build", "round": "#38", "source": "https://communityfund.stellar.org/project/vanna-protocol-icb" }
+  ]
+}
