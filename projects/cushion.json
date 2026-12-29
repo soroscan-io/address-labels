@@ -1,0 +1,24 @@
+{
+  "name": "Cushion",
+  "kind": "defi",
+  "about": "People put in XLM here, and it moves between XLM and USDC by fixed rules to limit losses.",
+  "website": "https://www.cushion.trade/",
+  "docs": "https://www.cushion.trade/docs",
+  "source_code": "https://github.com/cushyon/Stellar_migration",
+  "addresses": [
+    {
+      "address": "CAWBKLJGJ7LHFHV47D2YLFGSSBVNWV73V5Q5A4WMBPLHBAQCNWQK23ML",
+      "name": "Cushion XLM vault",
+      "tags": ["vault"],
+      "source": "https://www.cushion.trade/docs"
+    },
+    {
+      "address": "CBENBWPABVW7WKJR4QNIUVRXJ4QUMUUA2XAKDTWWWFLGFFA5WZEK6EJU",
+      "name": "Cushion Aquarius adapter",
+      "source": "https://www.cushion.trade/docs"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/cushion-capital-protection-6zk" }
+  ]
+}
