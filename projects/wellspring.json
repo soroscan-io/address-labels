@@ -1,0 +1,10 @@
+{
+  "name": "Wellspring",
+  "kind": "payments",
+  "about": "Companies kept digital dollars here, earned interest on them and paid others around the world.",
+  "source_code": "https://github.com/trustek-io",
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/wellspring-rdo" },
+    { "program": "scf-build", "round": "#30", "source": "https://communityfund.stellar.org/project/wellspring-xuv" }
+  ]
+}
