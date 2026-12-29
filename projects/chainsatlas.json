@@ -1,0 +1,10 @@
+{
+  "name": "ChainsAtlas",
+  "kind": "tool",
+  "about": "Let developers run code written for one network on another one.",
+  "source_code": "https://github.com/ChainsAtlas",
+  "gone": true,
+  "funding": [
+    { "program": "scf-legacy", "round": "#20", "source": "https://communityfund.stellar.org/project/chainsatlas-qp8" }
+  ]
+}
