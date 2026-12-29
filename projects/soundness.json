@@ -1,0 +1,17 @@
+{
+  "name": "Soundness",
+  "kind": "tool",
+  "about": "Code to protect wallets and transactions against quantum computers.",
+  "source_code": "https://github.com/SoundnessLabs",
+  "gone": true,
+  "addresses": [
+    {
+      "address": "CA5RY3BUC4AXNQ4MJJITOUZVMFO3MW3CF4743SIAD46CGY4ICSU6J7OY",
+      "name": "Soundness Falcon verifier",
+      "source": "https://raw.githubusercontent.com/SoundnessLabs/stellar-pq/0744bbd65ad34b36594c1176ec5803a5d5f2ee80/README.md"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#40", "source": "https://communityfund.stellar.org/project/post-quantum-secure-wallets-for-stellar-97o" }
+  ]
+}
