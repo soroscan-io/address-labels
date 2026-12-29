@@ -1,0 +1,11 @@
+{
+  "name": "Clixpesa",
+  "kind": "payments",
+  "about": "People in Africa send money and crypto from their phone and earn interest on savings.",
+  "website": "https://clixpesa.com/",
+  "docs": "https://docs.clixpesa.com/welcome",
+  "source_code": "https://github.com/clixpesa/soroban-rosca",
+  "funding": [
+    { "program": "scf-legacy", "round": "#26", "source": "https://communityfund.stellar.org/project/clixpesa-x5e" }
+  ]
+}
