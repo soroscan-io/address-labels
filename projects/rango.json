@@ -1,0 +1,11 @@
+{
+  "name": "Rango",
+  "kind": "bridge",
+  "about": "Finds a way to swap a token on one network for a token on another.",
+  "website": "https://rango.exchange/",
+  "docs": "https://docs.rango.exchange/",
+  "source_code": "https://github.com/rango-exchange",
+  "funding": [
+    { "program": "scf-build", "round": "#31", "source": "https://communityfund.stellar.org/project/rango-svg" }
+  ]
+}
