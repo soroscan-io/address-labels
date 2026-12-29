@@ -1,0 +1,10 @@
+{
+  "name": "Kasi Money",
+  "kind": "payments",
+  "about": "Bank accounts and cards for freelancers and gig workers in South Africa.",
+  "website": "https://kasi.money/",
+  "docs": "https://docs.kasi.money/",
+  "funding": [
+    { "program": "scf-build", "round": "#38", "source": "https://communityfund.stellar.org/project/kasi-money-4hn" }
+  ]
+}
