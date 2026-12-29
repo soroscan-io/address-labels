@@ -1,0 +1,11 @@
+{
+  "name": "alfred",
+  "kind": "payments",
+  "about": "Companies move money between stablecoins and bank accounts in Latin America.",
+  "website": "https://alfredpay.io/",
+  "docs": "https://alfredpay.readme.io/docs/welcome-to-alfred",
+  "funding": [
+    { "program": "scf-legacy", "round": "#19", "source": "https://communityfund.stellar.org/project/alfred-xij" },
+    { "program": "scf-legacy", "round": "#9", "source": "https://communityfund.stellar.org/project/alfred-xij" }
+  ]
+}
