@@ -1,0 +1,11 @@
+{
+  "name": "Coala Pay",
+  "kind": "payments",
+  "about": "Moves money of aid organizations to places that banks hardly reach.",
+  "website": "https://www.coalapay.org/",
+  "source_code": "https://github.com/pellartech/coala-pay-weather-oracle",
+  "funding": [
+    { "program": "scf-build", "round": "#35", "source": "https://communityfund.stellar.org/project/coala-pay-billy-wallet-9mi" },
+    { "program": "scf-legacy", "round": "#22", "source": "https://communityfund.stellar.org/project/anticipatory-aid-on-soroban-f7j" }
+  ]
+}
