@@ -1,0 +1,10 @@
+{
+  "name": "Skopa",
+  "kind": "payments",
+  "about": "Companies offer wallets, cards and payments under their own name with its services.",
+  "website": "https://skopa.io/",
+  "docs": "https://docs.skopa.io/",
+  "funding": [
+    { "program": "scf-legacy", "round": "#20", "source": "https://communityfund.stellar.org/project/skopa-cd8" }
+  ]
+}
