@@ -1,0 +1,9 @@
+{
+  "name": "HoudiniSwap",
+  "kind": "defi",
+  "about": "Swaps tokens between networks, also in a way that hides who paid whom.",
+  "website": "https://houdiniswap.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#40", "source": "https://communityfund.stellar.org/project/houdiniswap-rdw" }
+  ]
+}
