@@ -1,0 +1,10 @@
+{
+  "name": "FindTruman",
+  "kind": "game",
+  "about": "People describe a game in words here, and AI builds it for them to play.",
+  "website": "https://findtruman.io/",
+  "source_code": "https://github.com/TrumanStellar/Story-Creation",
+  "funding": [
+    { "program": "scf-legacy", "round": "#26", "source": "https://communityfund.stellar.org/project/findtruman-adq" }
+  ]
+}
