@@ -1,0 +1,10 @@
+{
+  "name": "PagFinance",
+  "kind": "payments",
+  "about": "People pay in crypto, and the receiver in Brazil gets reais through Pix.",
+  "website": "https://pag.finance/",
+  "docs": "https://docs.pag.finance/",
+  "funding": [
+    { "program": "scf-build", "round": "#42", "source": "https://communityfund.stellar.org/project/regulated-brl-settlement-for-fx-and-institutional-payments-on-stellar-2vu" }
+  ]
+}
