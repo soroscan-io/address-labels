@@ -1,0 +1,11 @@
+{
+  "name": "Volta Circuit",
+  "kind": "wallet",
+  "about": "A shared wallet for companies, where several people must approve before money moves.",
+  "website": "https://voltacircuit.com/",
+  "docs": "https://docs.voltacircuit.com/",
+  "source_code": "https://github.com/VoltaHQ",
+  "funding": [
+    { "program": "scf-build", "round": "#35", "source": "https://communityfund.stellar.org/project/volta-circuit-fq2" }
+  ]
+}
