@@ -1,0 +1,10 @@
+{
+  "name": "StellarGPT",
+  "kind": "tool",
+  "about": "A search box for documents, code and apps from the world of Stellar.",
+  "website": "https://stellar-gpt.vercel.app/",
+  "source_code": "https://github.com/richafltr/StellarGPT",
+  "funding": [
+    { "program": "scf-legacy", "round": "#20", "source": "https://communityfund.stellar.org/project/stellargpt-swy" }
+  ]
+}
