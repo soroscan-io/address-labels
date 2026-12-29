@@ -1,0 +1,10 @@
+{
+  "name": "DeRisk",
+  "kind": "tool",
+  "about": "Showed which loans in lending markets were close to failing.",
+  "source_code": "https://github.com/CarmineOptions/derisk-research",
+  "gone": true,
+  "funding": [
+    { "program": "scf-legacy", "round": "#20", "source": "https://communityfund.stellar.org/project/derisk-esf" }
+  ]
+}
