@@ -1,0 +1,10 @@
+{
+  "name": "Hatom",
+  "kind": "defi",
+  "about": "People lend, borrow and stake tokens here, mainly on the MultiversX network.",
+  "website": "https://www.hatom.com/",
+  "source_code": "https://github.com/HatomProtocol",
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/hatom-protocol-zph" }
+  ]
+}
