@@ -1,0 +1,10 @@
+{
+  "name": "BiGGER",
+  "kind": "service",
+  "about": "A software company that ran training camps for new companies on Stellar.",
+  "gone": true,
+  "funding": [
+    { "program": "scf-legacy", "round": "#28", "source": "https://communityfund.stellar.org/project/bigger-startup-camp-20-rvx" },
+    { "program": "scf-legacy", "round": "#23", "source": "https://communityfund.stellar.org/project/bigger-startup-camp-20-rvx" }
+  ]
+}
