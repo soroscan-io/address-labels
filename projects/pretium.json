@@ -1,0 +1,10 @@
+{
+  "name": "Pretium",
+  "kind": "payments",
+  "about": "People pay bills, shops and mobile money accounts in Africa with digital dollars.",
+  "website": "https://pretium.africa/",
+  "docs": "https://docs.checkout.pretium.africa/",
+  "funding": [
+    { "program": "scf-legacy", "round": "#26", "source": "https://communityfund.stellar.org/project/pretium-finance-gyr" }
+  ]
+}
