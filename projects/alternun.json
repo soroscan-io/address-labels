@@ -1,0 +1,11 @@
+{
+  "name": "Alternun",
+  "kind": "rwa",
+  "about": "Makes tokens backed by gold that stays in the ground instead of being mined.",
+  "website": "https://alternun.io/",
+  "docs": "https://docs.alternun.io/docs/intro",
+  "source_code": "https://github.com/alternun-development/alternunV2-Stellar-POC",
+  "funding": [
+    { "program": "scf-legacy", "round": "#27", "source": "https://communityfund.stellar.org/project/alternun-16y" }
+  ]
+}
