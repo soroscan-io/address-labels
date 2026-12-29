@@ -1,0 +1,11 @@
+{
+  "name": "Tellus Cooperative",
+  "kind": "app",
+  "about": "Lessons and news in Spanish about Stellar, blockchains and AI, for people in Latin America.",
+  "website": "https://blog.telluscoop.com/",
+  "source_code": "https://github.com/Tellus-Cooperative",
+  "funding": [
+    { "program": "scf-legacy", "round": "#13", "source": "https://communityfund.stellar.org/project/tellus-cooperative-kiq" },
+    { "program": "scf-legacy", "round": "#8", "source": "https://communityfund.stellar.org/project/tellus-cooperative-kiq" }
+  ]
+}
