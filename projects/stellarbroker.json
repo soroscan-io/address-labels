@@ -1,0 +1,10 @@
+{
+  "name": "StellarBroker",
+  "kind": "defi",
+  "about": "Looks through the markets of Stellar for a good rate when people swap tokens.",
+  "website": "https://stellar.broker/",
+  "source_code": "https://github.com/stellar-broker",
+  "funding": [
+    { "program": "scf-build", "round": "#33", "source": "https://communityfund.stellar.org/project/stellarbroker-abg" }
+  ]
+}
