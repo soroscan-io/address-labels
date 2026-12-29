@@ -1,0 +1,9 @@
+{
+  "name": "DigiBank",
+  "kind": "payments",
+  "about": "People and aid groups in Syria and its region send money, pay and trade crypto.",
+  "website": "https://digibankar.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#35", "source": "https://communityfund.stellar.org/project/digibank-non-custodial-n1t" }
+  ]
+}
