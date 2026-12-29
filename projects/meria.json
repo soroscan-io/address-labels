@@ -1,0 +1,9 @@
+{
+  "name": "Meria",
+  "kind": "exchange",
+  "about": "A French company where people buy and sell crypto and earn interest on it.",
+  "website": "https://www.meria.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#40", "source": "https://communityfund.stellar.org/project/meria-defi-lu5" }
+  ]
+}
