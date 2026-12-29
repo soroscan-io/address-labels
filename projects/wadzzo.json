@@ -1,0 +1,10 @@
+{
+  "name": "Wadzzo",
+  "kind": "app",
+  "about": "Shops and brands put rewards on a map, and people collect them by going there.",
+  "website": "https://www.wadzzo.com/",
+  "source_code": "https://github.com/Wadzzo2023/wadzzo",
+  "funding": [
+    { "program": "scf-legacy", "round": "#27", "source": "https://communityfund.stellar.org/project/wadzzo-wff" }
+  ]
+}
