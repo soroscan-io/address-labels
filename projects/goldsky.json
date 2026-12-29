@@ -1,0 +1,11 @@
+{
+  "name": "Goldsky",
+  "kind": "tool",
+  "about": "Developers get live and past data of many crypto networks here.",
+  "website": "https://goldsky.com/",
+  "docs": "https://docs.goldsky.com/",
+  "source_code": "https://github.com/goldsky-io",
+  "funding": [
+    { "program": "scf-legacy", "round": "#19", "source": "https://communityfund.stellar.org/project/goldsky-c3b" }
+  ]
+}
