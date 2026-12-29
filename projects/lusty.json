@@ -1,0 +1,10 @@
+{
+  "name": "Lusty",
+  "kind": "defi",
+  "about": "People promise to sell or buy a token at a set price and are paid at once; still a test version.",
+  "website": "https://lusty.finance/",
+  "source_code": "https://github.com/utkurock/Lusty",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/lusty-finance-rlm" }
+  ]
+}
