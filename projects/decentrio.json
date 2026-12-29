@@ -1,0 +1,11 @@
+{
+  "name": "Decentrio",
+  "kind": "service",
+  "about": "A software company that builds networks and runs nodes and access points for them.",
+  "website": "https://decentrio.ventures/",
+  "source_code": "https://github.com/decentrio/sorobook",
+  "funding": [
+    { "program": "scf-legacy", "round": "#29", "source": "https://communityfund.stellar.org/project/decentrio-qrl" },
+    { "program": "scf-legacy", "round": "#24", "source": "https://communityfund.stellar.org/project/decentrio-qrl" }
+  ]
+}
