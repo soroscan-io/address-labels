@@ -1,0 +1,10 @@
+{
+  "name": "Switchly",
+  "kind": "bridge",
+  "about": "Swaps tokens between different networks.",
+  "website": "https://switchly.com/",
+  "source_code": "https://github.com/SwitchlyProtocol",
+  "funding": [
+    { "program": "scf-legacy", "round": "#29", "source": "https://communityfund.stellar.org/project/switchly-pmr" }
+  ]
+}
