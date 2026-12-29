@@ -1,0 +1,9 @@
+{
+  "name": "Ethix IA",
+  "kind": "service",
+  "about": "Helps companies to use AI in line with the law and with ethical rules.",
+  "website": "https://ethixia.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#36", "source": "https://communityfund.stellar.org/project/ai-transparency-token-aitt-be7" }
+  ]
+}
