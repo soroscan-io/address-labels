@@ -1,0 +1,10 @@
+{
+  "name": "CatalyX",
+  "kind": "tool",
+  "about": "Companies run nodes and apps for digital assets, mostly on the Canton Network.",
+  "website": "https://www.catalyx.solutions/",
+  "docs": "https://docs.catalyx.solutions/",
+  "funding": [
+    { "program": "scf-legacy", "round": "#22", "source": "https://communityfund.stellar.org/project/catalyst-blockchain-manager-woe" }
+  ]
+}
