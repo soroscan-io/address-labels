@@ -1,0 +1,10 @@
+{
+  "name": "DomiPago",
+  "kind": "payments",
+  "about": "People in the United States send money to debit cards in the Dominican Republic.",
+  "website": "https://domipago.com/",
+  "source_code": "https://github.com/melomar10/domipago",
+  "funding": [
+    { "program": "scf-build", "round": "#37", "source": "https://communityfund.stellar.org/project/domipago-r4y" }
+  ]
+}
