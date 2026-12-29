@@ -1,0 +1,9 @@
+{
+  "name": "Stellar Qt SDK",
+  "kind": "tool",
+  "about": "A library to build Stellar apps in C++ with the Qt toolkit.",
+  "source_code": "https://github.com/bnogalm/StellarQtSDK",
+  "funding": [
+    { "program": "scf-legacy", "round": "#4", "source": "https://communityfund.stellar.org/project/sdk-for-stellar-qt-mab" }
+  ]
+}
