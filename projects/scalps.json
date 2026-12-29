@@ -1,0 +1,9 @@
+{
+  "name": "Scalps",
+  "kind": "payments",
+  "about": "An app to find shops that take crypto, pay there and collect loyalty points.",
+  "gone": true,
+  "funding": [
+    { "program": "scf-legacy", "round": "#18", "source": "https://communityfund.stellar.org/project/scalps-8sp" }
+  ]
+}
