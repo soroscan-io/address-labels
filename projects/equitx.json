@@ -1,0 +1,10 @@
+{
+  "name": "EquitX",
+  "kind": "defi",
+  "about": "People put in crypto as security and create tokens that follow the price of small company stocks.",
+  "website": "https://app.equitx.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#31", "source": "https://communityfund.stellar.org/project/equitx-v4s" },
+    { "program": "scf-legacy", "round": "#26", "source": "https://communityfund.stellar.org/project/equitx-v4s" }
+  ]
+}
