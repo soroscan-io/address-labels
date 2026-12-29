@@ -1,0 +1,12 @@
+{
+  "name": "Excellar",
+  "kind": "service",
+  "about": "Manages bitcoin and dollar reserves for companies and funds, under a license from Bermuda.",
+  "website": "https://www.excellar.finance/",
+  "source_code": "https://github.com/excellar-labs/excellar-contracts",
+  "funding": [
+    { "program": "scf-liquidity", "round": "Q1 2024", "source": "https://communityfund.stellar.org/project/excellar-fkr" },
+    { "program": "scf-legacy", "round": "#26", "source": "https://communityfund.stellar.org/project/excellar-fkr" },
+    { "program": "scf-legacy", "round": "#17", "source": "https://communityfund.stellar.org/project/excellar-fkr" }
+  ]
+}
