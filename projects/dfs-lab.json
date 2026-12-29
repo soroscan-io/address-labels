@@ -1,0 +1,9 @@
+{
+  "name": "DFS Lab",
+  "kind": "service",
+  "about": "Invests in young African technology companies and publishes research about them.",
+  "website": "https://www.dfs.vc/",
+  "funding": [
+    { "program": "scf-legacy", "round": "#24", "source": "https://communityfund.stellar.org/project/stellar-surge-1gh" }
+  ]
+}
