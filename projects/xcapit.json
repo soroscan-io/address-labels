@@ -1,0 +1,10 @@
+{
+  "name": "Xcapit",
+  "kind": "service",
+  "about": "Builds software for companies and aid groups, such as a wallet that works by text message.",
+  "website": "https://www.xcapit.com/",
+  "source_code": "https://github.com/xcapit/shelter",
+  "funding": [
+    { "program": "scf-build", "round": "#32", "source": "https://communityfund.stellar.org/project/xcapit-smart-pay-30a" }
+  ]
+}
