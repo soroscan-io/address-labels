@@ -1,0 +1,10 @@
+{
+  "name": "Legasi",
+  "kind": "defi",
+  "about": "People borrow euros or dollars against their crypto instead of selling it.",
+  "website": "https://www.legasi.io/",
+  "source_code": "https://github.com/legasicrypto/borrowing-protocol",
+  "funding": [
+    { "program": "scf-build", "round": "#40", "source": "https://communityfund.stellar.org/project/legasi-xfz" }
+  ]
+}
