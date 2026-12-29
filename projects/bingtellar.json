@@ -1,0 +1,10 @@
+{
+  "name": "Bingtellar",
+  "kind": "payments",
+  "about": "People and companies in Africa send money abroad and change stablecoins to local money.",
+  "website": "https://bingtellar.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#42", "source": "https://communityfund.stellar.org/project/bingtellar-mkr" },
+    { "program": "scf-legacy", "round": "#26", "source": "https://communityfund.stellar.org/project/bingtellar-mkr" }
+  ]
+}
