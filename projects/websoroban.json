@@ -1,0 +1,18 @@
+{
+  "name": "WebSoroban",
+  "kind": "tool",
+  "about": "Developers write, test and launch Stellar contracts in the browser, with help from an AI.",
+  "website": "https://www.websoroban.in/",
+  "docs": "https://www.websoroban.in/docs",
+  "source_code": "https://github.com/WebSoroban/web-soroban",
+  "addresses": [
+    {
+      "address": "CDQ6I65CP3JHLNGMEHWE4BP2OMLWOUMZ77U53JPAURFZPZBVH6PYEXPN",
+      "name": "WebSoroban PayLoop",
+      "source": "https://github.com/WebSoroban/payloop"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#38", "source": "https://communityfund.stellar.org/project/websoroban-ide-cax" }
+  ]
+}
