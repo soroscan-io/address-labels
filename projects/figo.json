@@ -1,0 +1,10 @@
+{
+  "name": "Figo",
+  "kind": "payments",
+  "about": "People load a dollar card with local money or crypto and pay with it wherever Visa is taken.",
+  "website": "https://www.spendfigo.com/",
+  "docs": "https://docs.spendfigo.com/documentation/introduction",
+  "funding": [
+    { "program": "scf-build", "round": "#43", "source": "https://communityfund.stellar.org/project/figo-9fh" }
+  ]
+}
