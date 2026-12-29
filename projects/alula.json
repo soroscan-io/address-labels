@@ -1,0 +1,43 @@
+{
+  "name": "Alula",
+  "kind": "defi",
+  "about": "People lend and borrow here, in pools for crypto and for tokens of funds and other real assets.",
+  "website": "https://alula.finance/",
+  "docs": "https://docs.alula.finance/",
+  "source_code": "https://github.com/pointgroup-labs/alula",
+  "addresses": [
+    {
+      "address": "CDHFLMZKLB7UY32BTD2POASYZBSFPDH6CFCLGL7WZT3S7FLXEWCT5V5M",
+      "name": "Alula market manager",
+      "tags": ["market"],
+      "source": "https://docs.alula.finance/tech-docs/deployments"
+    },
+    {
+      "address": "CBP76I2FRMUKYKIYYBKN3DH7TSWMFAJF2WTDC7Q2OHQFBIVWP7CAAI5Q",
+      "name": "Alula market",
+      "tags": ["market"],
+      "source": "https://docs.alula.finance/tech-docs/deployments"
+    },
+    {
+      "address": "CCOA3SWSRHPLIXKIQXCGP3KBG7VLAA3THE3FZQF6Y3UYGEE7LGNDT2JU",
+      "name": "Alula insurance fund",
+      "tags": ["vault"],
+      "source": "https://docs.alula.finance/tech-docs/deployments"
+    },
+    {
+      "address": "CBZDQPVYDAQ25YBHC6NI4BWGMUAUODSAD57XCCSX4R6UUW7XL7FR7VWW",
+      "name": "Alula oracle",
+      "tags": ["oracle"],
+      "source": "https://docs.alula.finance/tech-docs/deployments"
+    },
+    {
+      "address": "GAK3UOKUINBUW7YFLK5KGRUENLVVZY6WVGPCFOOZ5BUIZQV4Z775PWJB",
+      "name": "Alula admin",
+      "tags": ["governance"],
+      "source": "https://docs.alula.finance/tech-docs/deployments"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#34", "source": "https://communityfund.stellar.org/project/alula-quk" }
+  ]
+}
