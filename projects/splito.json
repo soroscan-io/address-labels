@@ -1,0 +1,10 @@
+{
+  "name": "Splito",
+  "kind": "payments",
+  "about": "People asked others for money with a link and got it in the token they wanted.",
+  "source_code": "https://github.com/Splitoio",
+  "gone": true,
+  "funding": [
+    { "program": "scf-build", "round": "#40", "source": "https://communityfund.stellar.org/project/splito-aoj" }
+  ]
+}
