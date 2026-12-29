@@ -1,0 +1,10 @@
+{
+  "name": "WarpDrive",
+  "kind": "tool",
+  "about": "Lets developers run bots and price feeds outside the network that report back to their contracts.",
+  "website": "https://www.warp-drive.xyz/",
+  "source_code": "https://github.com/warp-driver/warpdrive-contracts",
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/warp-drive-7tk" }
+  ]
+}
