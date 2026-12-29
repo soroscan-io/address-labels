@@ -1,0 +1,61 @@
+{
+  "name": "BondHive",
+  "kind": "service",
+  "about": "Builds apps and contracts for others; it used to offer deposits with a fixed return.",
+  "website": "https://bondhive.xyz/",
+  "source_code": "https://github.com/Bond-Hive/soroban_contracts",
+  "addresses": [
+    {
+      "address": "CCKSPKZ576YRXHBB4E4NAEQSBY55S4NPCRBALMKFDTIC2GTEJTYGDC2P",
+      "name": "BondHive BTC Sep 2024",
+      "tags": ["old"],
+      "source": "https://github.com/Bond-Hive/soroban_contracts"
+    },
+    {
+      "address": "CDM2E2QGEAXAN3VHQ4ILXG2SAXF57SAFHBI2ZK2IHOHALQMFW4MTSN6I",
+      "name": "BondHive BTC Sep 2024 bond",
+      "tags": ["token", "old"],
+      "source": "https://github.com/Bond-Hive/soroban_contracts"
+    },
+    {
+      "address": "CA47LEDIUMKJ7LSDI3OLNTZFHMX6RX4PC7KADOM3OMAZ4SI4FK254OGW",
+      "name": "BondHive BTC Dec 2024",
+      "tags": ["old"],
+      "source": "https://github.com/Bond-Hive/soroban_contracts"
+    },
+    {
+      "address": "CBO43XS6UOAOUUQDEE7JRCJ7SCSXUGTW2PNNSR3V5TQVL7MDXZL6XQ7X",
+      "name": "BondHive BTC Dec 2024 bond",
+      "tags": ["token", "old"],
+      "source": "https://github.com/Bond-Hive/soroban_contracts"
+    },
+    {
+      "address": "CCG3PJRSMGLO4NTZ5LKPAJUATIQW4PYVXWKZRQOUPIGMZNYXRAXJKP5S",
+      "name": "BondHive ETH Sep 2024",
+      "tags": ["old"],
+      "source": "https://github.com/Bond-Hive/soroban_contracts"
+    },
+    {
+      "address": "CDDIUKPZ7IQMLQ4FL5BSBREE5EJBTL6GV7AVQ63A5LDYOQVL57SLSKUO",
+      "name": "BondHive ETH Sep 2024 bond",
+      "tags": ["token", "old"],
+      "source": "https://github.com/Bond-Hive/soroban_contracts"
+    },
+    {
+      "address": "CBBB7U7R5DGPYRBZU4U7EN7SEXMA7GJZV53NDA6A5PPJQIBHBOVTT7HW",
+      "name": "BondHive ETH Dec 2024",
+      "tags": ["old"],
+      "source": "https://github.com/Bond-Hive/soroban_contracts"
+    },
+    {
+      "address": "CBBVLM6W5FEYKCKHRLNTTLITIHMYQ437LVY7I7HXCGTPXPW3P6O4ZYZD",
+      "name": "BondHive ETH Dec 2024 bond",
+      "tags": ["token", "old"],
+      "source": "https://github.com/Bond-Hive/soroban_contracts"
+    }
+  ],
+  "funding": [
+    { "program": "scf-legacy", "round": "#29", "source": "https://communityfund.stellar.org/project/bondhiveonchain-fixed-deposit-pbl" },
+    { "program": "scf-legacy", "round": "#27", "source": "https://communityfund.stellar.org/project/bondhiveonchain-fixed-deposit-pbl" }
+  ]
+}
