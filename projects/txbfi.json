@@ -1,0 +1,9 @@
+{
+  "name": "TXBFI",
+  "kind": "payments",
+  "about": "People and businesses spend crypto by card and turn it into normal money at a bank.",
+  "website": "https://txbfi.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#40", "source": "https://communityfund.stellar.org/project/thexbank-nt0" }
+  ]
+}
