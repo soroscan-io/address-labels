@@ -1,0 +1,9 @@
+{
+  "name": "Eara",
+  "kind": "rwa",
+  "about": "Issues and records shares, bonds and funds as tokens under European rules.",
+  "website": "https://earaglobal.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#40", "source": "https://communityfund.stellar.org/project/eara-european-regulated-rwa-ecosystem-dmu" }
+  ]
+}
