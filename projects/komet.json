@@ -1,0 +1,11 @@
+{
+  "name": "Komet",
+  "kind": "tool",
+  "about": "Tests contracts on Stellar with random input and proves that they do what they should.",
+  "docs": "https://docs.runtimeverification.com/komet",
+  "source_code": "https://github.com/runtimeverification/komet",
+  "funding": [
+    { "program": "scf-build", "round": "#30", "source": "https://communityfund.stellar.org/project/komet-formal-verification-o0s" },
+    { "program": "scf-legacy", "round": "#28", "source": "https://communityfund.stellar.org/project/komet-formal-verification-o0s" }
+  ]
+}
