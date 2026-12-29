@@ -1,0 +1,11 @@
+{
+  "name": "human.tech",
+  "kind": "tool",
+  "about": "Tools to prove who somebody is, open wallets and limit what AI agents may do.",
+  "website": "https://human.tech/",
+  "docs": "https://docs.human.tech/",
+  "source_code": "https://github.com/holosoe/Human-Wallet-On-Stellar",
+  "funding": [
+    { "program": "scf-build", "round": "#34", "source": "https://communityfund.stellar.org/project/humantech-goz" }
+  ]
+}
