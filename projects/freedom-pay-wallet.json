@@ -1,0 +1,9 @@
+{
+  "name": "Freedom Pay Wallet",
+  "kind": "wallet",
+  "about": "A wallet to send digital dollars, pay with a card and collect cash.",
+  "website": "https://freedompaywallet.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#38", "source": "https://communityfund.stellar.org/project/freedom-pay-wallet-umi" }
+  ]
+}
