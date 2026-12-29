@@ -1,0 +1,11 @@
+{
+  "name": "Almanax",
+  "kind": "tool",
+  "about": "Searches code for security holes with AI and suggests repairs.",
+  "website": "https://www.almanax.ai/",
+  "docs": "https://docs.almanax.ai/",
+  "funding": [
+    { "program": "scf-build", "round": "#32", "source": "https://communityfund.stellar.org/project/almanax-ryo" },
+    { "program": "scf-legacy", "round": "#26", "source": "https://communityfund.stellar.org/project/almanax-ryo" }
+  ]
+}
