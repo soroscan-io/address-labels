@@ -1,0 +1,11 @@
+{
+  "name": "Beamable",
+  "kind": "tool",
+  "about": "Game studios add player accounts, shops and game servers without building them.",
+  "website": "https://beamable.com/",
+  "docs": "https://docs.beamable.com/docs/beamable-overview",
+  "source_code": "https://github.com/beamable/Stellar-Project",
+  "funding": [
+    { "program": "scf-build", "round": "#38", "source": "https://communityfund.stellar.org/project/onboard-game-devs-with-beamable-m5q" }
+  ]
+}
