@@ -1,0 +1,10 @@
+{
+  "name": "Blockroll",
+  "kind": "payments",
+  "about": "Freelancers in Nigeria get paid from abroad in dollars, euros or stablecoins.",
+  "website": "https://www.blockroll.app/",
+  "source_code": "https://github.com/Blockroll-Tech",
+  "funding": [
+    { "program": "scf-build", "round": "#43", "source": "https://communityfund.stellar.org/project/blockroll-cal" }
+  ]
+}
