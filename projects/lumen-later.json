@@ -1,0 +1,10 @@
+{
+  "name": "Lumen Later",
+  "kind": "defi",
+  "about": "Shoppers pay later while the shop gets its money at once; still a test version.",
+  "website": "https://www.lumenlater.org/",
+  "source_code": "https://github.com/lumenlater/lumen-later",
+  "funding": [
+    { "program": "scf-build", "round": "#39", "source": "https://communityfund.stellar.org/project/lumen-later-g5v" }
+  ]
+}
