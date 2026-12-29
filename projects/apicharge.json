@@ -1,0 +1,17 @@
+{
+  "name": "ApiCharge",
+  "kind": "tool",
+  "about": "Developers charge for the use of their AI models and services, paid in stablecoins.",
+  "website": "https://apicharge.com/",
+  "source_code": "https://github.com/StreamCharge/ApiCharge",
+  "addresses": [
+    {
+      "address": "CBWE3RCNVIXXKMJSAGYLUTPJ2FA4LEJH7SAS4OC7MQUXX6ATSWO3SJNI",
+      "name": "ApiCharge",
+      "source": "https://raw.githubusercontent.com/StreamCharge/ApiCharge/fe756fed3f83201120559cfc1dce677ab7fb95ac/ApiChargeContract/CURRENT_MAINNET_CONTRACT.txt"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#40", "source": "https://communityfund.stellar.org/project/apicharge-djv" }
+  ]
+}
