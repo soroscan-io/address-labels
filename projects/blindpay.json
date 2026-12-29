@@ -1,0 +1,10 @@
+{
+  "name": "BlindPay",
+  "kind": "payments",
+  "about": "Companies send and receive money worldwide with stablecoins and bank accounts through one API.",
+  "website": "https://blindpay.com/",
+  "source_code": "https://github.com/blindpaylabs",
+  "funding": [
+    { "program": "scf-build", "round": "#33", "source": "https://communityfund.stellar.org/project/blindpay-6ao" }
+  ]
+}
