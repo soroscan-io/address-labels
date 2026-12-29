@@ -1,0 +1,11 @@
+{
+  "name": "NOWNodes",
+  "kind": "tool",
+  "about": "Rents out servers that connect apps to many crypto networks.",
+  "website": "https://nownodes.io/",
+  "docs": "https://docs.nownodes.io/",
+  "source_code": "https://github.com/NOWNodes",
+  "funding": [
+    { "program": "scf-legacy", "round": "#19", "source": "https://communityfund.stellar.org/project/nownodes-y5v" }
+  ]
+}
