@@ -1,0 +1,9 @@
+{
+  "name": "Noticias Trading",
+  "kind": "app",
+  "about": "Videos in Spanish that explain crypto, trading and Stellar.",
+  "website": "https://beacons.ai/noticiastrading",
+  "funding": [
+    { "program": "scf-legacy", "round": "#25", "source": "https://communityfund.stellar.org/project/soroban-and-stellar-content-g7j" }
+  ]
+}
