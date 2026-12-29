@@ -1,0 +1,10 @@
+{
+  "name": "Stellar Command Insights",
+  "kind": "tool",
+  "about": "Shows developers in charts which Stellar commands they ran and whether they worked.",
+  "website": "https://voluble-fairy-844611.netlify.app/",
+  "source_code": "https://github.com/bytemaster333/Soroban-ELK",
+  "funding": [
+    { "program": "scf-legacy", "round": "#29", "source": "https://communityfund.stellar.org/project/stellar-command-insights-sci-czo" }
+  ]
+}
