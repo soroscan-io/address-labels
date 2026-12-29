@@ -1,0 +1,9 @@
+{
+  "name": "StellarStrides",
+  "kind": "service",
+  "about": "Helped projects on Stellar with their branding and marketing.",
+  "gone": true,
+  "funding": [
+    { "program": "scf-legacy", "round": "#22", "source": "https://communityfund.stellar.org/project/stellarstrides-eiw" }
+  ]
+}
