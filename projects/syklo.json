@@ -1,0 +1,10 @@
+{
+  "name": "Syklo",
+  "kind": "wallet",
+  "about": "People in Latin America buy and sell digital dollars directly with each other in this wallet.",
+  "website": "https://syklo.io/",
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/syklo-zpu" },
+    { "program": "scf-legacy", "round": "#19", "source": "https://communityfund.stellar.org/project/syklo-zpu" }
+  ]
+}
