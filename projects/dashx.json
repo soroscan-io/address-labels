@@ -1,0 +1,9 @@
+{
+  "name": "DashX",
+  "kind": "payments",
+  "about": "Freelancers and companies in India get paid by clients abroad and receive rupees.",
+  "website": "https://dashx.xyz/",
+  "funding": [
+    { "program": "scf-build", "round": "#42", "source": "https://communityfund.stellar.org/project/dashx-payments-7dz" }
+  ]
+}
