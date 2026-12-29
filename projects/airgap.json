@@ -1,0 +1,11 @@
+{
+  "name": "AirGap",
+  "kind": "wallet",
+  "about": "Turns a spare phone without internet into a wallet that signs payments with QR codes.",
+  "website": "https://airgap.it/",
+  "docs": "https://support.airgap.it/",
+  "source_code": "https://github.com/airgap-it",
+  "funding": [
+    { "program": "scf-build", "round": "#35", "source": "https://communityfund.stellar.org/project/airgap-3ht" }
+  ]
+}
