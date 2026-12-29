@@ -1,0 +1,11 @@
+{
+  "name": "Steexp",
+  "kind": "tool",
+  "about": "An explorer to look up transactions, accounts, tokens and contracts on Stellar.",
+  "website": "https://steexp.com/",
+  "source_code": "https://github.com/chatch/stellarexplorer",
+  "funding": [
+    { "program": "scf-legacy", "round": "#20", "source": "https://communityfund.stellar.org/project/steepx-stellar-explorer-g2w" },
+    { "program": "scf-legacy", "round": "#16", "source": "https://communityfund.stellar.org/project/steepx-stellar-explorer-g2w" }
+  ]
+}
