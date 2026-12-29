@@ -1,0 +1,9 @@
+{
+  "name": "Soroban Decompiler",
+  "kind": "tool",
+  "about": "Is meant to turn a compiled Stellar contract back into readable code.",
+  "source_code": "https://github.com/salaheldinsoliman/soroban-decompiler",
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/rfp-soroban-wasm-specialized-reverse-engineering-tool-mxh" }
+  ]
+}
