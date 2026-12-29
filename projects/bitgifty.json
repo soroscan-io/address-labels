@@ -1,0 +1,10 @@
+{
+  "name": "Bitgifty",
+  "kind": "payments",
+  "about": "People send crypto as a gift or pay airtime, power and other bills with it.",
+  "website": "https://bitgifty.com/",
+  "source_code": "https://github.com/damzylance/bigiftyxsoroban",
+  "funding": [
+    { "program": "scf-legacy", "round": "#27", "source": "https://communityfund.stellar.org/project/bitgifty-iem" }
+  ]
+}
