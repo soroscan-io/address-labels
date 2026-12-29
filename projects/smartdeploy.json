@@ -1,0 +1,12 @@
+{
+  "name": "SmartDeploy",
+  "kind": "tool",
+  "about": "Developers publish, launch and update Stellar contracts with it.",
+  "website": "https://www.smartdeploy.dev/",
+  "source_code": "https://github.com/TENK-DAO/smartdeploy",
+  "funding": [
+    { "program": "scf-legacy", "round": "#21", "source": "https://communityfund.stellar.org/project/smart-deploy-yoj" },
+    { "program": "scf-legacy", "round": "#16", "source": "https://communityfund.stellar.org/project/smart-deploy-yoj" },
+    { "program": "scf-legacy", "round": "#14", "source": "https://communityfund.stellar.org/project/smart-deploy-yoj" }
+  ]
+}
