@@ -1,0 +1,9 @@
+{
+  "name": "Dapp World",
+  "kind": "app",
+  "about": "Taught developers to write contracts, with courses and exercises.",
+  "gone": true,
+  "funding": [
+    { "program": "scf-legacy", "round": "#27", "source": "https://communityfund.stellar.org/project/dapp-world-9ye" }
+  ]
+}
