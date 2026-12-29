@@ -1,0 +1,10 @@
+{
+  "name": "Onboard",
+  "kind": "payments",
+  "about": "People and companies hold, exchange and pay out money in several currencies and stablecoins.",
+  "website": "https://onboard.xyz/",
+  "docs": "https://docs.onboard.xyz/",
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/onboard-kvj" }
+  ]
+}
