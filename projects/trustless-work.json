@@ -5,6 +5,20 @@
   "website": "https://www.trustlesswork.com/",
   "docs": "https://docs.trustlesswork.com/trustless-work",
   "source_code": "https://github.com/Trustless-Work",
+  "addresses": [
+    {
+      "address": "CCSUCH5ZPGLS4Q7VQR7LONZWAHUVE54T4FHQR2OJNWQNPY3IX72RJR4B",
+      "name": "Trustless Work single release",
+      "tags": ["factory"],
+      "source": "https://raw.githubusercontent.com/trustless-work/trustlesswork-viewer/f58408ffd46e495804dffec1edfda87518f01e1d/docs/CCTP_INTEGRATION.md"
+    },
+    {
+      "address": "CBXE3I7Y2SNTKIAXRZHHMHKT7HARXU4GQ4VGEYUXAKIOA5P2HNYB6CBT",
+      "name": "Trustless Work multi release",
+      "tags": ["factory"],
+      "source": "https://raw.githubusercontent.com/trustless-work/trustlesswork-viewer/f58408ffd46e495804dffec1edfda87518f01e1d/docs/CCTP_INTEGRATION.md"
+    }
+  ],
   "funding": [
     { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/trustless-work-gk4" },
     { "program": "scf-build", "round": "#31", "source": "https://communityfund.stellar.org/project/trustless-work-gk4" }
