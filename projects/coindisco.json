@@ -1,0 +1,10 @@
+{
+  "name": "Coindisco",
+  "kind": "exchange",
+  "about": "Compares companies that sell and buy crypto, by price, country and way to pay.",
+  "website": "https://coindisco.com/",
+  "docs": "https://coindisco.gitbook.io/coindisco",
+  "funding": [
+    { "program": "scf-build", "round": "#30", "source": "https://communityfund.stellar.org/project/coindisco-nxn" }
+  ]
+}
