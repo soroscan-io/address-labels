@@ -1,0 +1,9 @@
+{
+  "name": "Dolphinze",
+  "kind": "payments",
+  "about": "Companies pay contractors abroad in the local currency or in crypto.",
+  "website": "https://dolphinze.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#39", "source": "https://communityfund.stellar.org/project/dolphinze-yjr" }
+  ]
+}
