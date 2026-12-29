@@ -1,0 +1,31 @@
+{
+  "name": "SiBorg Labs",
+  "kind": "app",
+  "about": "Makes products for creators and advertisers, such as ad spaces that can be bought as tokens.",
+  "website": "https://www.siborg.io/",
+  "docs": "https://siborg.gitbook.io/siborg-lite-paper",
+  "source_code": "https://github.com/siborg-ads/stellar-client",
+  "addresses": [
+    {
+      "address": "CCPJBIVAAXV2N3XNUO4IKILPPP3NDMFBBT7TABY2DO6ABOKSDRMKZJDM",
+      "name": "Siborg DSponsor market",
+      "tags": ["market"],
+      "source": "https://raw.githubusercontent.com/siborg-ads/stellar-contracts/1129ef9489a3eadaa54a10e80daf06b0b630c65f/audit/README.md"
+    },
+    {
+      "address": "CAIFM7W2WMSIIDBPIACGG5FNXZ44DEPEYF7TDKIQ4BRNRT5E6VI33NWR",
+      "name": "Siborg DSponsor factory",
+      "tags": ["factory"],
+      "source": "https://raw.githubusercontent.com/siborg-ads/stellar-contracts/1129ef9489a3eadaa54a10e80daf06b0b630c65f/audit/README.md"
+    },
+    {
+      "address": "CDH3FBNCCBXJXVBME2CF4QZYS27RJFSUVXKRHD5DYVKCKQDCAK6UZBN3",
+      "name": "Siborg DSponsor admin",
+      "tags": ["governance"],
+      "source": "https://raw.githubusercontent.com/siborg-ads/stellar-contracts/1129ef9489a3eadaa54a10e80daf06b0b630c65f/audit/README.md"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#31", "source": "https://communityfund.stellar.org/project/siborg-dx1" }
+  ]
+}
