@@ -1,0 +1,11 @@
+{
+  "name": "Wagent",
+  "kind": "payments",
+  "about": "Online shops take payments in Stellar tokens and receive the token of their choice.",
+  "website": "https://wagent.app/",
+  "docs": "https://docs.wagent.app/",
+  "source_code": "https://github.com/luanlabs/wagent-payment",
+  "funding": [
+    { "program": "scf-legacy", "round": "#26", "source": "https://communityfund.stellar.org/project/wagent-xop" }
+  ]
+}
