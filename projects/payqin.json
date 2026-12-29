@@ -1,0 +1,10 @@
+{
+  "name": "PayQin",
+  "kind": "payments",
+  "about": "People and companies in Africa send digital dollars and cash out to mobile money or a bank.",
+  "website": "https://payqin.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#31", "source": "https://communityfund.stellar.org/project/payqin-hey" },
+    { "program": "scf-legacy", "round": "#28", "source": "https://communityfund.stellar.org/project/payqin-hey" }
+  ]
+}
