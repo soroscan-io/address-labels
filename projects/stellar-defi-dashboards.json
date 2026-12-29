@@ -1,0 +1,10 @@
+{
+  "name": "Stellar DeFi Dashboards",
+  "kind": "tool",
+  "about": "Public charts about token trading on Stellar, made by the team behind Soroswap.",
+  "website": "https://dune.com/paltalabs",
+  "source_code": "https://github.com/paltalabs",
+  "funding": [
+    { "program": "scf-build", "round": "#35", "source": "https://communityfund.stellar.org/project/stellar-defi-dune-dashboards-xn9" }
+  ]
+}
