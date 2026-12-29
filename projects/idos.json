@@ -1,0 +1,11 @@
+{
+  "name": "idOS",
+  "kind": "tool",
+  "about": "People prove who they are once and reuse that proof with other financial apps.",
+  "website": "https://www.idos.network/",
+  "docs": "https://docs.idos.network/",
+  "source_code": "https://github.com/idos-network/idos-sdk-js",
+  "funding": [
+    { "program": "scf-build", "round": "#31", "source": "https://communityfund.stellar.org/project/identity-operating-system-idos-nqg" }
+  ]
+}
