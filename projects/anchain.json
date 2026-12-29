@@ -1,0 +1,13 @@
+{
+  "name": "AnChain.AI",
+  "kind": "service",
+  "about": "Helps companies and authorities to trace stolen crypto and to check payments for risk.",
+  "website": "https://www.anchain.ai/",
+  "source_code": "https://github.com/AnChainAI/anchain-stellar-contracts",
+  "funding": [
+    { "program": "scf-legacy", "round": "#23", "source": "https://communityfund.stellar.org/project/anchainai-zpi" },
+    { "program": "scf-legacy", "round": "#20", "source": "https://communityfund.stellar.org/project/anchainai-zpi" },
+    { "program": "scf-legacy", "round": "#15", "source": "https://communityfund.stellar.org/project/anchainai-zpi" },
+    { "program": "scf-legacy", "round": "#11", "source": "https://communityfund.stellar.org/project/anchainai-zpi" }
+  ]
+}
