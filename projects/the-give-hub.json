@@ -1,0 +1,11 @@
+{
+  "name": "The Give Hub",
+  "kind": "app",
+  "about": "People raise money for good causes here, mostly in remote places of Latin America and Africa.",
+  "website": "https://thegivehub.com/",
+  "docs": "https://thegivehub.com/en/user-docs.html",
+  "source_code": "https://github.com/thegivehub/smartcontracts",
+  "funding": [
+    { "program": "scf-build", "round": "#33", "source": "https://communityfund.stellar.org/project/the-give-hub-uy0" }
+  ]
+}
