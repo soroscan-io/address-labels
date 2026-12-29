@@ -1,0 +1,9 @@
+{
+  "name": "LedgersTax",
+  "kind": "app",
+  "about": "Exports the history of a Stellar account in the form that tax programs read.",
+  "website": "https://ledgers.tax/",
+  "funding": [
+    { "program": "scf-build", "round": "#35", "source": "https://communityfund.stellar.org/project/ledgerstax-hds" }
+  ]
+}
