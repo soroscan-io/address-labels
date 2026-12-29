@@ -1,0 +1,10 @@
+{
+  "name": "StellarTerm",
+  "kind": "defi",
+  "about": "A website to trade tokens directly from your own Stellar account.",
+  "website": "https://stellarterm.com/",
+  "source_code": "https://github.com/stellarterm/stellarterm",
+  "funding": [
+    { "program": "scf-legacy", "round": "#3", "source": "https://communityfund.stellar.org/project/stellarterm-lkz" }
+  ]
+}
