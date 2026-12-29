@@ -1,0 +1,9 @@
+{
+  "name": "Stabble",
+  "kind": "defi",
+  "about": "People swapped stablecoins and other tokens here.",
+  "gone": true,
+  "funding": [
+    { "program": "scf-build", "round": "#43", "source": "https://communityfund.stellar.org/project/stabble-u9u" }
+  ]
+}
