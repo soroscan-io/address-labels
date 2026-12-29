@@ -1,0 +1,11 @@
+{
+  "name": "SubQuery",
+  "kind": "tool",
+  "about": "Developers collect and search the data of many networks with it.",
+  "website": "https://subquery.network/",
+  "docs": "https://subquery.network/doc/index.html",
+  "source_code": "https://github.com/subquery/subql-stellar",
+  "funding": [
+    { "program": "scf-legacy", "round": "#18", "source": "https://communityfund.stellar.org/project/subquery-network-fkx" }
+  ]
+}
