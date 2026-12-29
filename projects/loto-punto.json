@@ -1,0 +1,10 @@
+{
+  "name": "Loto Punto",
+  "kind": "payments",
+  "about": "People in Colombia pay bills, send money and play the lottery at self-service machines.",
+  "website": "https://www.lotopunto.co/",
+  "source_code": "https://github.com/victuol/stellar",
+  "funding": [
+    { "program": "scf-build", "round": "#34", "source": "https://communityfund.stellar.org/project/loto-punto-automated-remmitance-kiosks-wao" }
+  ]
+}
