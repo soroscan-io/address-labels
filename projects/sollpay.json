@@ -1,0 +1,10 @@
+{
+  "name": "SollPay",
+  "kind": "wallet",
+  "about": "A phone wallet that people open with a phone number or email instead of secret words.",
+  "website": "https://www.sollpay.com/",
+  "docs": "https://sollpaydoc.vercel.app/docs/tutorial-basics/architecture",
+  "funding": [
+    { "program": "scf-build", "round": "#38", "source": "https://communityfund.stellar.org/project/sollpay-keyless-zk-wallet-stellar-ts3" }
+  ]
+}
