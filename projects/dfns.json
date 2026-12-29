@@ -1,0 +1,11 @@
+{
+  "name": "Dfns",
+  "kind": "tool",
+  "about": "Banks and money apps create and run wallets for their customers with it.",
+  "website": "https://dfns.co/",
+  "docs": "https://docs.dfns.co/",
+  "source_code": "https://github.com/dfns",
+  "funding": [
+    { "program": "scf-legacy", "round": "#25", "source": "https://communityfund.stellar.org/project/dfns-iop" }
+  ]
+}
