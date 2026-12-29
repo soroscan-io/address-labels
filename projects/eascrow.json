@@ -1,0 +1,11 @@
+{
+  "name": "Eascrow",
+  "kind": "payments",
+  "about": "Held a payment until the buyer had received the goods or the work.",
+  "source_code": "https://github.com/Eascrow/Eascrow",
+  "gone": true,
+  "funding": [
+    { "program": "scf-build", "round": "#32", "source": "https://communityfund.stellar.org/project/eascrow-es7" },
+    { "program": "scf-legacy", "round": "#23", "source": "https://communityfund.stellar.org/project/eascrow-es7" }
+  ]
+}
