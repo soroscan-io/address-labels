@@ -1,0 +1,9 @@
+{
+  "name": "Interlinked",
+  "kind": "app",
+  "about": "Makes short web links and records each one on Stellar, so nobody can change it later.",
+  "website": "https://inl.one/",
+  "funding": [
+    { "program": "scf-build", "round": "#36", "source": "https://communityfund.stellar.org/project/interlinked-kaj" }
+  ]
+}
