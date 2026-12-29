@@ -1,0 +1,11 @@
+{
+  "name": "Token Tails",
+  "kind": "game",
+  "about": "Makes cat games and helps real cats in shelters.",
+  "website": "https://tokentails.com/",
+  "docs": "https://docs.tokentails.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#30", "source": "https://communityfund.stellar.org/project/token-tails-gov" },
+    { "program": "scf-legacy", "round": "#26", "source": "https://communityfund.stellar.org/project/token-tails-gov" }
+  ]
+}
