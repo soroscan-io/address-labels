@@ -1,0 +1,10 @@
+{
+  "name": "Loam",
+  "kind": "tool",
+  "about": "A kit to build Stellar contracts from ready-made parts, and the websites that use them.",
+  "source_code": "https://github.com/loambuild/loam",
+  "funding": [
+    { "program": "scf-legacy", "round": "#29", "source": "https://communityfund.stellar.org/project/loam-qj5" },
+    { "program": "scf-legacy", "round": "#24", "source": "https://communityfund.stellar.org/project/loam-qj5" }
+  ]
+}
