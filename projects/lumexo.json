@@ -1,0 +1,21 @@
+{
+  "name": "Lumexo",
+  "kind": "wallet",
+  "about": "A wallet to trade, lend and send tokens on Stellar; only its user holds the keys.",
+  "website": "https://lumexo.io/",
+  "docs": "https://docs.lumexo.io/",
+  "tokens": [
+    { "token": "LMX-GCJF4534PAFBOQ6R7QLVMRKUQV2AMNGEXGGDDN2ISYAIN5XPKTLUMEXO", "name": "Lumexo" }
+  ],
+  "addresses": [
+    {
+      "address": "GCJF4534PAFBOQ6R7QLVMRKUQV2AMNGEXGGDDN2ISYAIN5XPKTLUMEXO",
+      "name": "Lumexo issuer",
+      "tags": ["issuer"],
+      "source": "https://lumexo.io/.well-known/stellar.toml"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#42", "source": "https://communityfund.stellar.org/project/lumexo-uce" }
+  ]
+}
