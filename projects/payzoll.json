@@ -1,0 +1,10 @@
+{
+  "name": "PayZoll",
+  "kind": "payments",
+  "about": "Freelancers get paid, and companies pay teams and suppliers abroad, in stablecoins or bank money.",
+  "website": "https://payzoll.finance/",
+  "docs": "https://payzoll.finance/docs",
+  "funding": [
+    { "program": "scf-build", "round": "#36", "source": "https://communityfund.stellar.org/project/payzoll-v4g" }
+  ]
+}
