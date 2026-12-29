@@ -1,0 +1,11 @@
+{
+  "name": "Nodies",
+  "kind": "tool",
+  "about": "Runs access points that apps use to read and write on many networks.",
+  "website": "https://www.nodies.app/",
+  "docs": "https://docs.nodies.app/",
+  "source_code": "https://github.com/nodiesorg",
+  "funding": [
+    { "program": "scf-build", "round": "#30", "source": "https://communityfund.stellar.org/project/nodies-bn0" }
+  ]
+}
