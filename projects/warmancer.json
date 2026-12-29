@@ -1,0 +1,10 @@
+{
+  "name": "Warmancer: Black Friday",
+  "kind": "game",
+  "about": "A strategy board game in which the pieces of the other side stay hidden.",
+  "source_code": "https://github.com/towa-hi/warmancer-docs",
+  "gone": true,
+  "funding": [
+    { "program": "scf-build", "round": "#33", "source": "https://communityfund.stellar.org/project/warmancer-black-friday-iwr" }
+  ]
+}
