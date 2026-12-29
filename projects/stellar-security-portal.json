@@ -1,0 +1,13 @@
+{
+  "name": "Stellar Security Portal",
+  "kind": "tool",
+  "about": "A collection of audit reports and of security holes found in Stellar contracts.",
+  "website": "https://stellarsecurityportal.com/",
+  "source_code": "https://github.com/Inferara/soroban-security-portal",
+  "funding": [
+    { "program": "scf-build", "round": "#36", "source": "https://communityfund.stellar.org/project/soroban-security-portal-7ea" },
+    { "program": "scf-public-goods", "round": "Q4 2026", "source": "https://communityfund.stellar.org/project/soroban-security-portal-7ea" },
+    { "program": "scf-public-goods", "round": "Q3 2026", "source": "https://communityfund.stellar.org/project/soroban-security-portal-7ea" },
+    { "program": "scf-public-goods", "round": "Q2 2026", "source": "https://communityfund.stellar.org/project/soroban-security-portal-7ea" }
+  ]
+}
