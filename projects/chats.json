@@ -1,0 +1,10 @@
+{
+  "name": "CHATS",
+  "kind": "payments",
+  "about": "Aid organizations hand out money and vouchers and see where they go.",
+  "website": "https://chats.cash/",
+  "source_code": "https://github.com/team-convexity/contracts",
+  "funding": [
+    { "program": "scf-build", "round": "#30", "source": "https://communityfund.stellar.org/project/convexity-humanitarian-aid-transfer-solution-chats-bd8" }
+  ]
+}
