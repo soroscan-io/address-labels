@@ -1,0 +1,10 @@
+{
+  "name": "Team Finance",
+  "kind": "tool",
+  "about": "Projects create a token here, lock it, and hand it out to their team and users over time.",
+  "website": "https://www.team.finance/",
+  "docs": "https://handbook.team.finance/",
+  "funding": [
+    { "program": "scf-build", "round": "#36", "source": "https://communityfund.stellar.org/project/trustswap-team-finance-coa" }
+  ]
+}
