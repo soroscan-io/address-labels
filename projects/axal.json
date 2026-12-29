@@ -1,0 +1,11 @@
+{
+  "name": "Axal",
+  "kind": "defi",
+  "about": "A savings app that lends out digital dollars, bitcoin and gold to earn interest.",
+  "website": "https://axal.com/",
+  "docs": "https://docs.axal.com/",
+  "source_code": "https://github.com/getaxal/verified-signer",
+  "funding": [
+    { "program": "scf-build", "round": "#35", "source": "https://communityfund.stellar.org/project/axal-o3s" }
+  ]
+}
