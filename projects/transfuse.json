@@ -1,0 +1,10 @@
+{
+  "name": "Transfuse",
+  "kind": "bridge",
+  "about": "Was meant to swap tokens between Stellar and Ethereum.",
+  "source_code": "https://github.com/TransfuseLabs/transfuse-bridge",
+  "gone": true,
+  "funding": [
+    { "program": "scf-legacy", "round": "#20", "source": "https://communityfund.stellar.org/project/transfuse-multichain-asset-bridge-iyi" }
+  ]
+}
