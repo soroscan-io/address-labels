@@ -1,0 +1,10 @@
+{
+  "name": "Comunitaria",
+  "kind": "payments",
+  "about": "Families in need get aid in a local currency that shops nearby accept.",
+  "website": "https://comunitaria.com/",
+  "source_code": "https://github.com/comunitaria/comunitaria-stellar-wallet",
+  "funding": [
+    { "program": "scf-build", "round": "#34", "source": "https://communityfund.stellar.org/project/comunitaria-buf" }
+  ]
+}
