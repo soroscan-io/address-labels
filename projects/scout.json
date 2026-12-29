@@ -1,0 +1,17 @@
+{
+  "name": "Scout",
+  "kind": "tool",
+  "about": "A free program by CoinFabrik that finds common mistakes in smart contracts.",
+  "website": "https://www.coinfabrik.com/products/scout/",
+  "docs": "https://coinfabrik.github.io/scout-audit/",
+  "source_code": "https://github.com/CoinFabrik/scout-audit",
+  "funding": [
+    { "program": "scf-public-goods", "round": "Q2 2026", "source": "https://communityfund.stellar.org/project/scout-a0w" },
+    { "program": "scf-public-goods", "round": "Q1 2026", "source": "https://communityfund.stellar.org/project/scout-a0w" },
+    { "program": "scf-public-goods", "round": "Q4 2025", "source": "https://communityfund.stellar.org/project/scout-a0w" },
+    { "program": "scf-public-goods", "round": "Q3 2025", "source": "https://communityfund.stellar.org/project/scout-a0w" },
+    { "program": "scf-legacy", "round": "#27", "source": "https://communityfund.stellar.org/project/scout-a0w" },
+    { "program": "scf-legacy", "round": "#23", "source": "https://communityfund.stellar.org/project/scout-a0w" },
+    { "program": "scf-legacy", "round": "#20", "source": "https://communityfund.stellar.org/project/scout-a0w" }
+  ]
+}
