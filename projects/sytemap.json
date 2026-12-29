@@ -1,0 +1,10 @@
+{
+  "name": "Sytemap",
+  "kind": "app",
+  "about": "Women in Nigeria buy land in their own name here and share in what the farm on it earns.",
+  "website": "https://sytemap.com/",
+  "source_code": "https://github.com/houseafrica/steller-blockchain-integration",
+  "funding": [
+    { "program": "scf-legacy", "round": "#29", "source": "https://communityfund.stellar.org/project/sytemap-c7p" }
+  ]
+}
