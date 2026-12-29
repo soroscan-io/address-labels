@@ -1,0 +1,11 @@
+{
+  "name": "Agnostic",
+  "kind": "service",
+  "about": "A French engineering company that builds data and AI systems for other companies.",
+  "website": "https://agnostic.tech/",
+  "docs": "https://docs.agnostic.tech/",
+  "source_code": "https://github.com/agnosticeng/ch-stellar",
+  "funding": [
+    { "program": "scf-build", "round": "#38", "source": "https://communityfund.stellar.org/project/agnostic-zux" }
+  ]
+}
