@@ -1,0 +1,9 @@
+{
+  "name": "Microvault",
+  "kind": "defi",
+  "about": "A pool that lends small sums to farmers; still a test version.",
+  "source_code": "https://github.com/Shamba-Records-Limited/microvault",
+  "funding": [
+    { "program": "scf-build", "round": "#42", "source": "https://communityfund.stellar.org/project/microvault-by-shamba-records-fmm" }
+  ]
+}
