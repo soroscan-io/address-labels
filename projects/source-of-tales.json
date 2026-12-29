@@ -1,0 +1,9 @@
+{
+  "name": "Source of Tales",
+  "kind": "game",
+  "about": "An online role-playing game in a retro world for many players at once.",
+  "website": "https://www.sourceoftales.org/",
+  "funding": [
+    { "program": "scf-legacy", "round": "#10", "source": "https://communityfund.stellar.org/project/source-of-tales-wm8" }
+  ]
+}
