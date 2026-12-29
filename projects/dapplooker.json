@@ -1,0 +1,11 @@
+{
+  "name": "DappLooker",
+  "kind": "tool",
+  "about": "Data about tokens, wallets and markets for AI agents, trading programs and analysts.",
+  "website": "https://dapplooker.com/",
+  "docs": "https://docs.dapplooker.com/",
+  "source_code": "https://github.com/dapplooker",
+  "funding": [
+    { "program": "scf-legacy", "round": "#24", "source": "https://communityfund.stellar.org/project/dapplooker-uq2" }
+  ]
+}
