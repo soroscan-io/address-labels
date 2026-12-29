@@ -1,0 +1,10 @@
+{
+  "name": "SendIN",
+  "kind": "payments",
+  "about": "Is meant for sending money from the United States to India.",
+  "source_code": "https://github.com/SendIN-Org/sendIN",
+  "funding": [
+    { "program": "scf-build", "round": "#36", "source": "https://communityfund.stellar.org/project/sendin-vsg" },
+    { "program": "scf-legacy", "round": "#29", "source": "https://communityfund.stellar.org/project/sendin-vsg" }
+  ]
+}
