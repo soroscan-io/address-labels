@@ -1,0 +1,9 @@
+{
+  "name": "Soroban Optimistic Oracle",
+  "kind": "oracle",
+  "about": "Gives contracts answers about real events, which people can dispute.",
+  "source_code": "https://github.com/stackman27/SOO",
+  "funding": [
+    { "program": "scf-build", "round": "#33", "source": "https://communityfund.stellar.org/project/soroban-optimistic-oracle-soo-b6y" }
+  ]
+}
