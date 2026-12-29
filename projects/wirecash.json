@@ -1,0 +1,9 @@
+{
+  "name": "Wirecash",
+  "kind": "payments",
+  "about": "Shops took crypto payments online and at the counter with it.",
+  "gone": true,
+  "funding": [
+    { "program": "scf-legacy", "round": "#11", "source": "https://communityfund.stellar.org/project/wirecash-xiz" }
+  ]
+}
