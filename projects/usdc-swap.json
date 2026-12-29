@@ -1,0 +1,9 @@
+{
+  "name": "USDC Swap",
+  "kind": "bridge",
+  "about": "Moves USDC between Stellar and other networks.",
+  "website": "https://usdcswap.com/",
+  "funding": [
+    { "program": "scf-legacy", "round": "#26", "source": "https://communityfund.stellar.org/project/usdc-swap-stellar-cctp-bridge-yv8" }
+  ]
+}
