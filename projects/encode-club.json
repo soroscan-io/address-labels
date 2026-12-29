@@ -1,0 +1,9 @@
+{
+  "name": "Encode Club",
+  "kind": "app",
+  "about": "Courses, hackathons and a community for people who build with AI and crypto.",
+  "website": "https://www.encodeclub.com/",
+  "funding": [
+    { "program": "scf-legacy", "round": "#22", "source": "https://communityfund.stellar.org/project/encode-club-utb" }
+  ]
+}
