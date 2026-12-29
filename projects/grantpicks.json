@@ -1,0 +1,11 @@
+{
+  "name": "GrantPicks",
+  "kind": "app",
+  "about": "People compare projects two at a time, and the votes decide how much funding each one gets.",
+  "website": "https://www.grantpicks.com/",
+  "docs": "https://docs.grantpicks.com/",
+  "source_code": "https://github.com/potlock/grantpicks",
+  "funding": [
+    { "program": "scf-legacy", "round": "#27", "source": "https://communityfund.stellar.org/project/grantpicks-by-potlock-mag" }
+  ]
+}
