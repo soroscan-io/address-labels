@@ -1,0 +1,30 @@
+{
+  "name": "Balanced",
+  "kind": "defi",
+  "about": "People swap, lend and borrow tokens across several networks here.",
+  "website": "https://balanced.network/",
+  "source_code": "https://github.com/balancednetwork/balanced-soroban-contracts",
+  "addresses": [
+    {
+      "address": "CAGP34E2VHGO7Y3NEJHCMVFMTTTIYCGBWUH7FTCMHMVYAMQBIILX5GXH",
+      "name": "Balanced asset manager",
+      "source": "https://raw.githubusercontent.com/balancednetwork/balanced-network-interface/c8bf2ed00012ddee2bf00c2e2116f004b4f95d7e/packages/xwagmi/src/constants/xChains.ts"
+    },
+    {
+      "address": "CDGAJ3DD5X6RQS5CNHUX4EZ6GPLCGLQ2D674QORAN23A26BKDIVADOUU",
+      "name": "Balanced sICX",
+      "tags": ["token"],
+      "source": "https://raw.githubusercontent.com/balancednetwork/balanced-network-interface/c8bf2ed00012ddee2bf00c2e2116f004b4f95d7e/packages/xwagmi/src/constants/xTokens.ts"
+    },
+    {
+      "address": "CBCY2LVGYB5R2UYB5BX4JWBCQNVXUCVPJRD2RPTK765FYCQOWQL6MXII",
+      "name": "Balanced BALN",
+      "tags": ["token"],
+      "source": "https://raw.githubusercontent.com/balancednetwork/balanced-network-interface/c8bf2ed00012ddee2bf00c2e2116f004b4f95d7e/packages/xwagmi/src/constants/xTokens.ts"
+    }
+  ],
+  "funding": [
+    { "program": "scf-legacy", "round": "#29", "source": "https://communityfund.stellar.org/project/balanced-pae" },
+    { "program": "scf-legacy", "round": "#25", "source": "https://communityfund.stellar.org/project/balanced-pae" }
+  ]
+}
