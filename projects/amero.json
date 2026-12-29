@@ -1,0 +1,10 @@
+{
+  "name": "Amero",
+  "kind": "payments",
+  "about": "People in Latin America save money together in groups and send it abroad.",
+  "gone": true,
+  "funding": [
+    { "program": "scf-build", "round": "#31", "source": "https://communityfund.stellar.org/project/amero-exchange-d28" },
+    { "program": "scf-legacy", "round": "#28", "source": "https://communityfund.stellar.org/project/amero-exchange-d28" }
+  ]
+}
