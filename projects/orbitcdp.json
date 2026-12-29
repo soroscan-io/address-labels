@@ -1,0 +1,22 @@
+{
+  "name": "OrbitCDP",
+  "kind": "stablecoin",
+  "about": "People lock tokens as security here and borrow a dollar token against them.",
+  "website": "https://orbitcdp.finance/",
+  "docs": "https://docs.orbitcdp.finance/",
+  "source_code": "https://github.com/zenith-protocols/orbit-contracts",
+  "addresses": [
+    {
+      "address": "CAE7QVOMBLZ53CDRGK3UNRRHG5EZ5NQA7HHTFASEMYBWHG6MDFZTYHXC",
+      "name": "OrbitCDP pool on Blend",
+      "tags": ["pool"],
+      "source": "https://orbitcdp.finance/"
+    }
+  ],
+  "funding": [
+    { "program": "scf-liquidity", "round": "Q2 2025", "source": "https://communityfund.stellar.org/project/orbitcdp-pst" },
+    { "program": "scf-legacy", "round": "#29", "source": "https://communityfund.stellar.org/project/orbitcdp-pst" },
+    { "program": "scf-legacy", "round": "#25", "source": "https://communityfund.stellar.org/project/orbitcdp-pst" },
+    { "program": "scf-legacy", "round": "#21", "source": "https://communityfund.stellar.org/project/orbitcdp-pst" }
+  ]
+}
