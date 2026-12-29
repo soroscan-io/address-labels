@@ -4,8 +4,15 @@
   "about": "Cards and accounts that let people and businesses pay with crypto and normal money.",
   "website": "https://www.wirexapp.com/",
   "docs": "https://docs.wirexapp.com/",
-  "tokens": [{ "token": "WXT-GASBLVHS5FOABSDNW5SPPH3QRJYXY5JHA2AOA2QHH2FJLZBRXSG4SWXT", "name": "Wirex Token" }],
+  "tokens": [
+    { "token": "WXT-GASBLVHS5FOABSDNW5SPPH3QRJYXY5JHA2AOA2QHH2FJLZBRXSG4SWXT", "name": "Wirex Token" }
+  ],
   "addresses": [
+    {
+      "address": "CC34TW4W4NUAS54WYPSAUK7RR4LMF4RSAJV555J6ZMTPGEVPAB3A563E",
+      "name": "Wirex contract registry",
+      "source": "https://raw.githubusercontent.com/wirexapp/wirex-baas-agent-skills/7dff6eaaba9e06a30056f787ec54324d64a3e671/skills/wirex-baas-overview/references/ENVIRONMENTS.md"
+    },
     {
       "address": "GASBLVHS5FOABSDNW5SPPH3QRJYXY5JHA2AOA2QHH2FJLZBRXSG4SWXT",
       "name": "Wirex",
@@ -14,6 +21,7 @@
     }
   ],
   "funding": [
-    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/wirex-vottun-stellar-sdk-a-scalable-development-framework-icl" }
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/wirex-vottun-stellar-sdk-a-scalable-development-framework-icl" },
+    { "program": "scf-build", "round": "#35", "source": "https://communityfund.stellar.org/project/wirex-pay-h22" }
   ]
 }
