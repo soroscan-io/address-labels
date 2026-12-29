@@ -1,0 +1,12 @@
+{
+  "name": "Gateway.fm",
+  "kind": "tool",
+  "about": "Builds and runs networks, access points and token systems for financial companies.",
+  "website": "https://gateway.fm/",
+  "docs": "https://docs.gateway.fm/",
+  "source_code": "https://github.com/gateway-fm",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/oz-accounts-policy-builder-by-gatewayfm-mqp" },
+    { "program": "scf-legacy", "round": "#16", "source": "https://communityfund.stellar.org/project/gatewayfm-noq" }
+  ]
+}
