@@ -1,0 +1,9 @@
+{
+  "name": "REAPP",
+  "kind": "tool",
+  "about": "Developers let AI agents pay up to a limit that a person sets, without handing them the keys.",
+  "website": "https://www.reapprotocol.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#43", "source": "https://communityfund.stellar.org/project/reapp-real-agentic-payments-protocol-yeu" }
+  ]
+}
