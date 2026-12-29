@@ -1,0 +1,10 @@
+{
+  "name": "Zynta",
+  "kind": "payments",
+  "about": "Businesses send money between Africa and the world, paid out to banks and mobile wallets.",
+  "website": "https://www.zynta.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#36", "source": "https://communityfund.stellar.org/project/globachain-lbs" },
+    { "program": "scf-legacy", "round": "#29", "source": "https://communityfund.stellar.org/project/globachain-lbs" }
+  ]
+}
