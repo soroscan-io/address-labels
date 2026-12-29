@@ -1,0 +1,10 @@
+{
+  "name": "Upwealth",
+  "kind": "service",
+  "about": "Was meant to help financial advisers manage crypto for their clients.",
+  "source_code": "https://github.com/wealthsquare/upwealth-review",
+  "gone": true,
+  "funding": [
+    { "program": "scf-build", "round": "#34", "source": "https://communityfund.stellar.org/project/upwealth-xvr" }
+  ]
+}
