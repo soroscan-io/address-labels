@@ -1,0 +1,11 @@
+{
+  "name": "InfStones",
+  "kind": "tool",
+  "about": "Runs servers and access points for many networks, for developers and for staking.",
+  "website": "https://infstones.com/",
+  "docs": "https://docs.infstones.com/",
+  "funding": [
+    { "program": "scf-legacy", "round": "#29", "source": "https://communityfund.stellar.org/project/infstones-a0l" },
+    { "program": "scf-legacy", "round": "#26", "source": "https://communityfund.stellar.org/project/infstones-a0l" }
+  ]
+}
