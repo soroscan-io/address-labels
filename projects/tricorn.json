@@ -1,0 +1,10 @@
+{
+  "name": "Tricorn",
+  "kind": "bridge",
+  "about": "Moved tokens between different networks.",
+  "source_code": "https://github.com/BoostyLabs",
+  "gone": true,
+  "funding": [
+    { "program": "scf-legacy", "round": "#21", "source": "https://communityfund.stellar.org/project/tricorn-y6j" }
+  ]
+}
