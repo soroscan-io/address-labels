@@ -1,0 +1,10 @@
+{
+  "name": "Adamik",
+  "kind": "tool",
+  "about": "One programming interface with which wallets and exchanges connect to many networks.",
+  "source_code": "https://github.com/AdamikHQ",
+  "gone": true,
+  "funding": [
+    { "program": "scf-build", "round": "#37", "source": "https://communityfund.stellar.org/project/stellar-integration-in-adamik-api-piy" }
+  ]
+}
