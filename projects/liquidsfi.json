@@ -1,0 +1,26 @@
+{
+  "name": "LiquidsFi",
+  "kind": "bridge",
+  "about": "Moves stablecoins and data between Stellar and other networks.",
+  "website": "https://www.liquids.fi/",
+  "docs": "https://docs.liquids.fi/",
+  "source_code": "https://github.com/LiquidsFi",
+  "addresses": [
+    {
+      "address": "CADFS4N6Q2JZSNYQ2QKNEFZGFD6NAD3ZXDNEXX7GTVT2KF7UWXNQWBOZ",
+      "name": "LiquidsFi oracle",
+      "tags": ["oracle"],
+      "source": "https://docs.liquids.fi/intioduction-to-liquidsfi/lip-implementation-overview"
+    },
+    {
+      "address": "CBLY5WTS7XNPSL3ZLPK7GLMQWWUXHKSTDVJSJ5UYA5OVVYWPG5KBEF6U",
+      "name": "LiquidsFi pool",
+      "tags": ["pool"],
+      "source": "https://raw.githubusercontent.com/LiquidsFi/liquidsfi-web-app/b318a5e608bb64294669327ad7d5f5d7fca32a00/src/contracts/contracts-details.json"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#36", "source": "https://communityfund.stellar.org/project/liquidsfi-bridge-and-cross-chain-oracle-0iz" },
+    { "program": "scf-legacy", "round": "#28", "source": "https://communityfund.stellar.org/project/liquidsfi-bridge-and-cross-chain-oracle-0iz" }
+  ]
+}
