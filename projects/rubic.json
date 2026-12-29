@@ -1,0 +1,11 @@
+{
+  "name": "Rubic",
+  "kind": "bridge",
+  "about": "Compares ways to swap tokens and to move them between networks.",
+  "website": "https://rubic.exchange/",
+  "docs": "https://docs.rubic.finance/",
+  "source_code": "https://github.com/Cryptorubic",
+  "funding": [
+    { "program": "scf-build", "round": "#38", "source": "https://communityfund.stellar.org/project/rubic-qpf" }
+  ]
+}
