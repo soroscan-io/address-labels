@@ -1,0 +1,12 @@
+{
+  "name": "Myaza",
+  "kind": "payments",
+  "about": "People and shops in Africa hold several currencies, send money abroad and pay by card.",
+  "website": "https://www.myaza.co/",
+  "docs": "https://docs.myaza.co/introduction",
+  "source_code": "https://github.com/myazahq",
+  "funding": [
+    { "program": "scf-build", "round": "#32", "source": "https://communityfund.stellar.org/project/myaza-business-instant-global-payments-for-african-merchants-on-stellar-xo1" },
+    { "program": "scf-legacy", "round": "#26", "source": "https://communityfund.stellar.org/project/myaza-business-instant-global-payments-for-african-merchants-on-stellar-xo1" }
+  ]
+}
