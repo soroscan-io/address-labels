@@ -1,0 +1,12 @@
+{
+  "name": "KwickBit",
+  "kind": "payments",
+  "about": "Online shops take payments in stablecoins, straight into their own wallet.",
+  "website": "https://kwickbit.com/",
+  "docs": "https://docs.kwickbit.com/",
+  "source_code": "https://github.com/kwickbit",
+  "funding": [
+    { "program": "scf-legacy", "round": "#24", "source": "https://communityfund.stellar.org/project/kwickbit-u40" },
+    { "program": "scf-legacy", "round": "#20", "source": "https://communityfund.stellar.org/project/kwickbit-u40" }
+  ]
+}
