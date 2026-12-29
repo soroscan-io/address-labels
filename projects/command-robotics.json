@@ -1,0 +1,10 @@
+{
+  "name": "Command Robotics",
+  "kind": "app",
+  "about": "Factories gave tasks to their robots and followed the progress with it.",
+  "source_code": "https://github.com/mukmalone/AdaptiveGoalManagement",
+  "gone": true,
+  "funding": [
+    { "program": "scf-legacy", "round": "#9", "source": "https://communityfund.stellar.org/project/command-robotics-2s0" }
+  ]
+}
