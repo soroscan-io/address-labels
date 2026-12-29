@@ -1,0 +1,10 @@
+{
+  "name": "Verseprop",
+  "kind": "rwa",
+  "about": "Turns shares in office and shop buildings, and loans on them, into tokens.",
+  "website": "https://www.verseprop.com/",
+  "source_code": "https://github.com/The-Brookes-Project/soroban-sc",
+  "funding": [
+    { "program": "scf-build", "round": "#33", "source": "https://communityfund.stellar.org/project/a-real-estate-tokenization-platform-ss1" }
+  ]
+}
