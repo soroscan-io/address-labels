@@ -1,0 +1,10 @@
+{
+  "name": "OneKey",
+  "kind": "wallet",
+  "about": "Makes devices and an app with which people keep the keys of their crypto themselves.",
+  "website": "https://onekey.so/",
+  "source_code": "https://github.com/OneKeyHQ/app-monorepo",
+  "funding": [
+    { "program": "scf-build", "round": "#39", "source": "https://communityfund.stellar.org/project/onekey-tyb" }
+  ]
+}
