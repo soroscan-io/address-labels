@@ -1,0 +1,11 @@
+{
+  "name": "Gladius",
+  "kind": "app",
+  "about": "Sports clubs reward their students with coins and digital collectibles for training.",
+  "website": "https://gladiusclub.com/",
+  "docs": "https://gladiusclub.gitbook.io/docs",
+  "source_code": "https://github.com/GladiusClub",
+  "funding": [
+    { "program": "scf-legacy", "round": "#23", "source": "https://communityfund.stellar.org/project/gladius-npx" }
+  ]
+}
