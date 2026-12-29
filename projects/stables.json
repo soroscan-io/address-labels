@@ -1,0 +1,11 @@
+{
+  "name": "Stables",
+  "kind": "payments",
+  "about": "Companies collect, convert and pay out digital dollars in Asia and the Middle East with it.",
+  "website": "https://stables.money/",
+  "docs": "https://docs.stables.money/",
+  "source_code": "https://github.com/stables-money",
+  "funding": [
+    { "program": "scf-build", "round": "#36", "source": "https://communityfund.stellar.org/project/stables-67j" }
+  ]
+}
