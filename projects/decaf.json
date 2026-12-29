@@ -1,0 +1,10 @@
+{
+  "name": "Decaf",
+  "kind": "payments",
+  "about": "Companies receive, exchange and send money around the world with one account.",
+  "website": "https://www.decaf.so/",
+  "source_code": "https://github.com/decafteam",
+  "funding": [
+    { "program": "scf-legacy", "round": "#17", "source": "https://communityfund.stellar.org/project/decaf-pay-w41" }
+  ]
+}
