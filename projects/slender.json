@@ -1,0 +1,12 @@
+{
+  "name": "Slender",
+  "kind": "defi",
+  "about": "People lent tokens to a shared pool here, and others borrowed them against a deposit.",
+  "source_code": "https://github.com/eq-lab/slender",
+  "gone": true,
+  "funding": [
+    { "program": "scf-liquidity", "round": "Q1 2024", "source": "https://communityfund.stellar.org/project/slender-t1o" },
+    { "program": "scf-legacy", "round": "#21", "source": "https://communityfund.stellar.org/project/slender-t1o" },
+    { "program": "scf-legacy", "round": "#17", "source": "https://communityfund.stellar.org/project/slender-t1o" }
+  ]
+}
