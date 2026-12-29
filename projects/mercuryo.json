@@ -1,0 +1,9 @@
+{
+  "name": "Mercuryo",
+  "kind": "payments",
+  "about": "Other apps use it to let people buy and sell crypto with a card.",
+  "website": "https://www.mercuryo.io/",
+  "funding": [
+    { "program": "scf-build", "round": "#31", "source": "https://communityfund.stellar.org/project/mercuryo-qbf" }
+  ]
+}
