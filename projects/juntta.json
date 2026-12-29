@@ -1,0 +1,9 @@
+{
+  "name": "Juntta",
+  "kind": "app",
+  "about": "People and charities in Peru collect donations here for causes that were checked first.",
+  "website": "https://juntta.org/",
+  "funding": [
+    { "program": "scf-build", "round": "#40", "source": "https://communityfund.stellar.org/project/juntta-web3-crowdfunding-for-latam-l0z" }
+  ]
+}
