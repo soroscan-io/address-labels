@@ -1,0 +1,10 @@
+{
+  "name": "Zig3",
+  "kind": "wallet",
+  "about": "A wallet for Stellar that opens with a fingerprint or face and can swap tokens.",
+  "website": "https://zig3.net/",
+  "source_code": "https://github.com/Nathanofzion/zi-playground",
+  "funding": [
+    { "program": "scf-legacy", "round": "#11", "source": "https://communityfund.stellar.org/project/zig3v2-j3u" }
+  ]
+}
