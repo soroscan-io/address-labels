@@ -1,0 +1,9 @@
+{
+  "name": "Hurupay",
+  "kind": "payments",
+  "about": "Freelancers get account numbers in dollars and other currencies to be paid from abroad.",
+  "website": "https://hurupay.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#39", "source": "https://communityfund.stellar.org/project/hurupay-virtual-accounts-program-gts" }
+  ]
+}
