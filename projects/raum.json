@@ -1,0 +1,10 @@
+{
+  "name": "Raum",
+  "kind": "defi",
+  "about": "People swap tokens and put them into shared pools here, on the test network so far.",
+  "website": "https://dex.raum.network/",
+  "source_code": "https://github.com/Raum-Network/raum-raumfi-core-v1",
+  "funding": [
+    { "program": "scf-legacy", "round": "#27", "source": "https://communityfund.stellar.org/project/raum-network-7nr" }
+  ]
+}
