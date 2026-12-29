@@ -1,0 +1,10 @@
+{
+  "name": "Quilltip",
+  "kind": "app",
+  "about": "Readers tip writers here, down to a single sentence; for now with test money only.",
+  "website": "https://www.quilltip.me/",
+  "source_code": "https://github.com/pragya-shar/QuillTip",
+  "funding": [
+    { "program": "scf-build", "round": "#39", "source": "https://communityfund.stellar.org/project/quilltip-publishing-and-microtipping-tjn" }
+  ]
+}
