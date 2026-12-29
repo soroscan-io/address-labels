@@ -1,0 +1,9 @@
+{
+  "name": "Warren",
+  "kind": "defi",
+  "about": "People set up an AI agent by chat that trades crypto and stock tokens for them.",
+  "website": "https://warren.co/",
+  "funding": [
+    { "program": "scf-build", "round": "#42", "source": "https://communityfund.stellar.org/project/tezoro-7e6" }
+  ]
+}
