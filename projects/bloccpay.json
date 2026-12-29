@@ -1,0 +1,9 @@
+{
+  "name": "Bloccpay",
+  "kind": "payments",
+  "about": "Companies pay wages and invoices to people in other countries.",
+  "website": "https://www.bloccpay.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#43", "source": "https://communityfund.stellar.org/project/bloccpay-vgn" }
+  ]
+}
