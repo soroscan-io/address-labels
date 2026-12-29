@@ -1,0 +1,18 @@
+{
+  "name": "MugglePay",
+  "kind": "payments",
+  "about": "Online shops take payments in many tokens and receive stablecoins.",
+  "website": "https://mugglepay.com/",
+  "docs": "https://docs.mugglepay.com/",
+  "source_code": "https://github.com/MugglePay/stellar-pay",
+  "addresses": [
+    {
+      "address": "CB27BB4AYGLJ4AVQSHIEXW6ABTSJON27I3VLQNGJM7T3AZPBRPLKJIK5",
+      "name": "MugglePay",
+      "source": "https://raw.githubusercontent.com/MugglePay/stellar-pay/62923712826c965a2878f8be03c166645c8101b0/frontend/src/config.ts"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#30", "source": "https://communityfund.stellar.org/project/mugglepay-stripe-for-stellar-5pr" }
+  ]
+}
