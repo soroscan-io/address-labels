@@ -1,0 +1,10 @@
+{
+  "name": "Rehoboth Finance",
+  "kind": "wallet",
+  "about": "A wallet for Africa to hold, send and receive digital money; it has not opened yet.",
+  "website": "https://rehobothfinance.com/",
+  "source_code": "https://github.com/Rehoboth-Finance",
+  "funding": [
+    { "program": "scf-legacy", "round": "#27", "source": "https://communityfund.stellar.org/project/rehoboth-finance-c5a" }
+  ]
+}
