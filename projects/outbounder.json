@@ -1,0 +1,10 @@
+{
+  "name": "Outbounder",
+  "kind": "payments",
+  "about": "Companies and aid organizations schedule wages and other payments to people in many countries.",
+  "website": "https://outbounder.xyz/",
+  "source_code": "https://github.com/tryoutbounder/anchor-go",
+  "funding": [
+    { "program": "scf-build", "round": "#33", "source": "https://communityfund.stellar.org/project/outbounder-1pe" }
+  ]
+}
