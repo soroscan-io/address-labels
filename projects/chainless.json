@@ -1,0 +1,9 @@
+{
+  "name": "Chainless",
+  "kind": "wallet",
+  "about": "People in Brazil buy crypto and tokenized shares with Pix and hold the keys themselves.",
+  "website": "https://chainless.finance/",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/chainless-stellar-integration-j1u" }
+  ]
+}
