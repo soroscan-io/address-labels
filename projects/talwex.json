@@ -1,0 +1,9 @@
+{
+  "name": "Talwex",
+  "kind": "rwa",
+  "about": "Firms borrow USDC against their company bonds here, or issue bonds of their own.",
+  "website": "https://www.talwex.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#43", "source": "https://communityfund.stellar.org/project/talwex-axe" }
+  ]
+}
