@@ -1,0 +1,10 @@
+{
+  "name": "Freelii",
+  "kind": "wallet",
+  "about": "Was a wallet to send money to family through chat apps.",
+  "source_code": "https://github.com/freelii/freelii-core",
+  "gone": true,
+  "funding": [
+    { "program": "scf-build", "round": "#32", "source": "https://communityfund.stellar.org/project/freelii-bl8" }
+  ]
+}
