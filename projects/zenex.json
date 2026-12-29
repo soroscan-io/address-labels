@@ -76,5 +76,8 @@
       "tags": ["old"],
       "source": "https://docs.zenex.trade/deployments"
     }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#32", "source": "https://communityfund.stellar.org/project/hermes-isy" }
   ]
 }
