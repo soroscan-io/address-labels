@@ -1,0 +1,10 @@
+{
+  "name": "Lumenswap",
+  "kind": "defi",
+  "about": "People swap one Stellar token for another here.",
+  "website": "https://lumenswap.io/",
+  "source_code": "https://github.com/lumenswap",
+  "funding": [
+    { "program": "scf-legacy", "round": "#6", "source": "https://communityfund.stellar.org/project/lumenswap-qk7" }
+  ]
+}
