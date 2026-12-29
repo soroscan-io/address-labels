@@ -1,0 +1,9 @@
+{
+  "name": "Minah",
+  "kind": "rwa",
+  "about": "Investors put money in loans to businesses in Africa.",
+  "website": "https://minah.io/",
+  "funding": [
+    { "program": "scf-build", "round": "#38", "source": "https://communityfund.stellar.org/project/minah-hww" }
+  ]
+}
