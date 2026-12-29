@@ -1,0 +1,24 @@
+{
+  "name": "Litemint",
+  "kind": "game",
+  "about": "A studio that makes card and arcade games, with a market for their items.",
+  "website": "https://litemint.com/",
+  "source_code": "https://github.com/litemint",
+  "addresses": [
+    {
+      "address": "CBBLCDTAN6YWGEUSIYOQFY5SZM4SNV24CR2GEFESXB522DFT5VP4P6RY",
+      "name": "Litemint tournaments",
+      "source": "https://raw.githubusercontent.com/litemint/reflx/92365b26a80220f48141774ef345a3c1e6f76ddd/README.md"
+    },
+    {
+      "address": "CB7AQEM2SSQINL24LEUWPKRJXRIKUN3JYAQS2T5U3S2OCRU2UXQLP4CG",
+      "name": "Litemint tournaments resolver",
+      "source": "https://raw.githubusercontent.com/litemint/reflx/92365b26a80220f48141774ef345a3c1e6f76ddd/README.md"
+    }
+  ],
+  "funding": [
+    { "program": "scf-legacy", "round": "#19", "source": "https://communityfund.stellar.org/project/litemint-omg" },
+    { "program": "scf-legacy", "round": "#7", "source": "https://communityfund.stellar.org/project/litemint-omg" },
+    { "program": "scf-legacy", "round": "#3", "source": "https://communityfund.stellar.org/project/litemint-omg" }
+  ]
+}
