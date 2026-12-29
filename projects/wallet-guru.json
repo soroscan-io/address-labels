@@ -1,0 +1,10 @@
+{
+  "name": "Wallet Guru",
+  "kind": "payments",
+  "about": "People pay for videos, articles or internet by the minute or megabyte, without a subscription.",
+  "website": "https://www.walletguru.com/",
+  "source_code": "https://github.com/WalletGuruLLC/wg-docs",
+  "funding": [
+    { "program": "scf-legacy", "round": "#11", "source": "https://communityfund.stellar.org/project/paystreme-lpy" }
+  ]
+}
