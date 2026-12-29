@@ -1,0 +1,10 @@
+{
+  "name": "EnerDAO",
+  "kind": "rwa",
+  "about": "Connects investors with clean energy projects that need money.",
+  "website": "https://www.enerdao.org/",
+  "source_code": "https://github.com/EnerDAO/MVP_SMART_CONTRACT",
+  "funding": [
+    { "program": "scf-legacy", "round": "#24", "source": "https://communityfund.stellar.org/project/enerdao-r84" }
+  ]
+}
