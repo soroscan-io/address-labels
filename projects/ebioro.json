@@ -1,0 +1,9 @@
+{
+  "name": "Ebioro",
+  "kind": "payments",
+  "about": "An app to send money to family, keep digital dollars and top up phones.",
+  "website": "https://ebioro.com/",
+  "funding": [
+    { "program": "scf-legacy", "round": "#8", "source": "https://communityfund.stellar.org/project/ebioro-x3c" }
+  ]
+}
