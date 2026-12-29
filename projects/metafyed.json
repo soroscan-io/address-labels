@@ -1,0 +1,10 @@
+{
+  "name": "Metafyed",
+  "kind": "rwa",
+  "about": "Turns loans and other investments from Asia and beyond into tokens people can buy.",
+  "website": "https://www.metafyed.com/",
+  "docs": "https://docs.metafyed.com/",
+  "funding": [
+    { "program": "scf-legacy", "round": "#27", "source": "https://communityfund.stellar.org/project/metafyed-s6a" }
+  ]
+}
