@@ -1,0 +1,8 @@
+{
+  "name": "LumenShade",
+  "kind": "tool",
+  "about": "Was meant to hide who pays whom on Stellar, with a shared pool of tokens.",
+  "funding": [
+    { "program": "scf-build", "round": "#37", "source": "https://communityfund.stellar.org/project/lumenshade-privacy-pools-hnp" }
+  ]
+}
