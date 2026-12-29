@@ -1,0 +1,18 @@
+{
+  "name": "Lightecho",
+  "kind": "oracle",
+  "about": "Brings exchange rates to Stellar contracts and compares prices between exchanges.",
+  "website": "https://lightecho.io/",
+  "source_code": "https://github.com/bp-ventures/lightecho-stellar-oracle",
+  "addresses": [
+    {
+      "address": "CDOR3QD27WAAF4TK4MO33TGQXR6RPNANNVLOY277W2XVV6ZVJ6X6X42T",
+      "name": "Lightecho oracle",
+      "tags": ["oracle"],
+      "source": "https://lightecho.io/"
+    }
+  ],
+  "funding": [
+    { "program": "scf-legacy", "round": "#16", "source": "https://communityfund.stellar.org/project/lightecho-stellar-oracle-c4k" }
+  ]
+}
