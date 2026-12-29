@@ -1,0 +1,10 @@
+{
+  "name": "EasyA",
+  "kind": "app",
+  "about": "An app that teaches people to build with AI and crypto, and runs hackathons.",
+  "website": "https://www.easya.io/",
+  "funding": [
+    { "program": "scf-legacy", "round": "#23", "source": "https://communityfund.stellar.org/project/easya-4eg" },
+    { "program": "scf-legacy", "round": "#17", "source": "https://communityfund.stellar.org/project/easya-4eg" }
+  ]
+}
