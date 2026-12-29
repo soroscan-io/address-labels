@@ -1,0 +1,9 @@
+{
+  "name": "Ibis",
+  "kind": "wallet",
+  "about": "Freelancers from Venezuela get paid from abroad in digital dollars and keep, send or change them.",
+  "website": "https://www.usaibis.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#42", "source": "https://communityfund.stellar.org/project/ibis-stablecoin-neobank-ramp-api-infrastructure-g4c" }
+  ]
+}
