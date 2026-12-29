@@ -1,0 +1,19 @@
+{
+  "name": "Trustful",
+  "kind": "app",
+  "about": "Communities give badges to their members, which add up to a score of what they have done.",
+  "website": "https://trustful-stellar.vercel.app/",
+  "source_code": "https://github.com/blockful/trustful-stellar-v1",
+  "addresses": [
+    {
+      "address": "CBVQVSWZWDTIPJ46A6U7KIHTEP7PHRL5ZG5LNRKHO5OAV2CHNXVY5D2R",
+      "name": "Trustful scorer factory",
+      "tags": ["factory"],
+      "source": "https://raw.githubusercontent.com/blockful/trustful-indexer/8036c5751d12fce1583f5a8db37fdeb67bd7202e/project.yaml"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#30", "source": "https://communityfund.stellar.org/project/trustful-sce" },
+    { "program": "scf-legacy", "round": "#27", "source": "https://communityfund.stellar.org/project/trustful-sce" }
+  ]
+}
