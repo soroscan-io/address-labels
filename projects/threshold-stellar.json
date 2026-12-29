@@ -1,0 +1,9 @@
+{
+  "name": "Threshold Stellar",
+  "kind": "tool",
+  "about": "Lets a group share one Stellar key, so that some of its members together can sign.",
+  "source_code": "https://github.com/Fiono11/threshold_stellar",
+  "funding": [
+    { "program": "scf-legacy", "round": "#25", "source": "https://communityfund.stellar.org/project/frost-implementation-inu" }
+  ]
+}
