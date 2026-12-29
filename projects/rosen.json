@@ -1,0 +1,10 @@
+{
+  "name": "Rosen",
+  "kind": "app",
+  "about": "People chat across languages, offer or find small jobs and send each other money.",
+  "website": "https://gorosen.xyz/",
+  "source_code": "https://github.com/GoROSEN/rosen-stellar",
+  "funding": [
+    { "program": "scf-build", "round": "#37", "source": "https://communityfund.stellar.org/project/rosen-ge8" }
+  ]
+}
