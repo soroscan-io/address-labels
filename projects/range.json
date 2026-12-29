@@ -1,0 +1,11 @@
+{
+  "name": "Range",
+  "kind": "service",
+  "about": "Banks and payment companies check transfers and partners for risk and prepare reports with it.",
+  "website": "https://range.org/",
+  "docs": "https://docs.range.org/introduction/about-range",
+  "source_code": "https://github.com/rangesecurity",
+  "funding": [
+    { "program": "scf-build", "round": "#34", "source": "https://communityfund.stellar.org/project/range-cross-chain-intelligence-platform-706" }
+  ]
+}
