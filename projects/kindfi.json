@@ -1,0 +1,45 @@
+{
+  "name": "KindFi",
+  "kind": "app",
+  "about": "People give to local projects in Latin America and see each step the money pays for.",
+  "website": "https://www.kindfi.org/",
+  "docs": "https://kindfi.gitbook.io/kindfi",
+  "source_code": "https://github.com/kindfi-org/kindfi",
+  "addresses": [
+    {
+      "address": "CBFC3YBTDCWPWR7Y4O73Q77TUBSXAYTGIV77CRJE2FL6GFV5FM6JG7TQ",
+      "name": "KindFi governance",
+      "tags": ["governance"],
+      "source": "https://raw.githubusercontent.com/kindfi-org/kindfi/72129de6a5f6d4f1a4ca4526ccd524859705f134/apps/contract/mainnet-env-template.txt"
+    },
+    {
+      "address": "CDI7BKSAMLH74OMOMGQYG6Z2DQOAHK7YTV6LZ4NV3OUWQ3V6AZFXEZLK",
+      "name": "KindFi reputation",
+      "source": "https://raw.githubusercontent.com/kindfi-org/kindfi/72129de6a5f6d4f1a4ca4526ccd524859705f134/apps/contract/mainnet-env-template.txt"
+    },
+    {
+      "address": "CDKFKTXPXY6KOHFBXDRPC5XCKTYBTGYPJF7EQNDATMA2QM4B7DAGEDRL",
+      "name": "KindFi quests",
+      "source": "https://raw.githubusercontent.com/kindfi-org/kindfi/72129de6a5f6d4f1a4ca4526ccd524859705f134/apps/contract/mainnet-env-template.txt"
+    },
+    {
+      "address": "CBWWJCZNPEHESHIZ3IRVL5NN4NYIRSK7D6E3DEVZZU5AMIO5KM3EU4CM",
+      "name": "KindFi streaks",
+      "source": "https://raw.githubusercontent.com/kindfi-org/kindfi/72129de6a5f6d4f1a4ca4526ccd524859705f134/apps/contract/mainnet-env-template.txt"
+    },
+    {
+      "address": "CDFBKWPCVDGNELK5GDSWDASQNWRGJIL5W5JV3EIILP2UYUZR5KI4XM2B",
+      "name": "KindFi NFTs",
+      "tags": ["token"],
+      "source": "https://raw.githubusercontent.com/kindfi-org/kindfi/72129de6a5f6d4f1a4ca4526ccd524859705f134/apps/contract/mainnet-env-template.txt"
+    },
+    {
+      "address": "CDIORH7M2D3765E2DFKYHN7OVIU45M37A6AUV72EEMTIOQFABWEZSXEC",
+      "name": "KindFi referrals",
+      "source": "https://raw.githubusercontent.com/kindfi-org/kindfi/72129de6a5f6d4f1a4ca4526ccd524859705f134/apps/contract/mainnet-env-template.txt"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#35", "source": "https://communityfund.stellar.org/project/kindfi-gke" }
+  ]
+}
