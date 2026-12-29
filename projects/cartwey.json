@@ -1,0 +1,9 @@
+{
+  "name": "Cartwey",
+  "kind": "app",
+  "about": "People in Ibadan, Nigeria, order groceries from shops nearby.",
+  "website": "https://www.cartwey.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#38", "source": "https://communityfund.stellar.org/project/cartwey-aku" }
+  ]
+}
