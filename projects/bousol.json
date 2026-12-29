@@ -1,0 +1,18 @@
+{
+  "name": "BOUSOL",
+  "kind": "wallet",
+  "about": "People send digital dollars home, save together in circles and take out cash.",
+  "website": "https://bousolapp.com/",
+  "source_code": "https://github.com/bousol/bousol-contracts",
+  "addresses": [
+    {
+      "address": "CCE7TPDTAZOFGU6ZCKDEBKBWWXKO27D4I5AHKYRXC2FUNATCPRFY72CI",
+      "name": "BOUSOL savings circles",
+      "tags": ["old"],
+      "source": "https://github.com/bousol/bousol-contracts"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#30", "source": "https://communityfund.stellar.org/project/bousol-wallet-enterprise-yup" }
+  ]
+}
