@@ -1,0 +1,9 @@
+{
+  "name": "Stellar MCP",
+  "kind": "tool",
+  "about": "Turns any Stellar contract into a set of tools that an AI assistant can use.",
+  "source_code": "https://github.com/JoseCToscano/stellar-mcp",
+  "funding": [
+    { "program": "scf-build", "round": "#37", "source": "https://communityfund.stellar.org/project/stellar-ai-agent-kit-mr6" }
+  ]
+}
