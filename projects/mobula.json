@@ -1,0 +1,11 @@
+{
+  "name": "Mobula",
+  "kind": "tool",
+  "about": "Developers get prices, trades and wallet data of many networks here.",
+  "website": "https://mobula.io/",
+  "docs": "https://docs.mobula.io/",
+  "source_code": "https://github.com/MobulaFi",
+  "funding": [
+    { "program": "scf-build", "round": "#34", "source": "https://communityfund.stellar.org/project/mobula-labs-ji9" }
+  ]
+}
