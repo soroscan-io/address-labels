@@ -1,0 +1,37 @@
+{
+  "name": "Etesia",
+  "kind": "defi",
+  "about": "Investors put USDC into vaults that trade by fixed rules.",
+  "website": "https://www.etesiar.com/",
+  "docs": "https://docs.etesiar.com/",
+  "source_code": "https://github.com/Etesia-Research",
+  "addresses": [
+    {
+      "address": "CB2GDECXYRZGSMTVUEKDLWMP2PTPJK6HCM6EDR5Y5TNMD37KJQBE4ZG5",
+      "name": "Etesia vault",
+      "tags": ["vault", "token"],
+      "source": "https://raw.githubusercontent.com/etesia-research/stellar_vault/cd8bff269bd23bd014d4613baa3004921d073a41/README.md"
+    },
+    {
+      "address": "CAH4SJIEOTW4CSEECZ5OTPFAMQH2PT4JNGKZI6Z7RO3YSXIW6RACASHV",
+      "name": "Etesia DeFindex vault",
+      "tags": ["vault"],
+      "source": "https://raw.githubusercontent.com/etesia-research/stellar_vault/cd8bff269bd23bd014d4613baa3004921d073a41/README.md"
+    },
+    {
+      "address": "CBOB6WJI6TTMWBMTPIGSK5LW2AX3MWBEZB2AIWJ3ZALQSEESMJDHWNP7",
+      "name": "Etesia DeFindex adapter",
+      "tags": ["strategy"],
+      "source": "https://raw.githubusercontent.com/etesia-research/stellar_vault/cd8bff269bd23bd014d4613baa3004921d073a41/README.md"
+    },
+    {
+      "address": "CBVO4MAQ5S6K2OVQ3X66SZ2TIMUSGDWLNQENVR626HZDXKERMER5JDZ4",
+      "name": "Etesia prices",
+      "tags": ["oracle"],
+      "source": "https://raw.githubusercontent.com/etesia-research/stellar_vault/cd8bff269bd23bd014d4613baa3004921d073a41/README.md"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/etesia-rgj" }
+  ]
+}
