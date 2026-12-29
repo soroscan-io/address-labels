@@ -4,6 +4,13 @@
   "about": "Adds a token that needs approval to a Stellar account in one step.",
   "website": "https://authline.io/",
   "source_code": "https://github.com/theahaco/authline",
+  "addresses": [
+    {
+      "address": "CDWMFWGE6KPJDNZZ5ETGAX5YTVQPRAEGLHL2QIN37DP22UU6AIKBNAP6",
+      "name": "Authline router",
+      "source": "https://raw.githubusercontent.com/theahaco/authline/c1cf46e74629713cbcda306c9b47fd690c67ba13/packages/authline-sdk/src/registry.ts"
+    }
+  ],
   "funding": [
     { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/authline-stellar-asset-onboarding-yh4" }
   ]
