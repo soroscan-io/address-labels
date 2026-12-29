@@ -1,0 +1,8 @@
+{
+  "name": "West African Ambassadors",
+  "kind": "app",
+  "about": "A program with meetings and classes for people in West Africa who build on Stellar.",
+  "funding": [
+    { "program": "scf-legacy", "round": "#29", "source": "https://communityfund.stellar.org/project/west-african-ambassadors-waa-syb" }
+  ]
+}
