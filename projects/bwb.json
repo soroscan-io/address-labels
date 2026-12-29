@@ -1,0 +1,9 @@
+{
+  "name": "BWB Digital Assets",
+  "kind": "rwa",
+  "about": "People in Brazil put money into building projects and loans for property, held as tokens.",
+  "website": "https://www.bwbi.com.br/",
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/bwb-brazilian-real-estate-yields-on-stellar-zab" }
+  ]
+}
