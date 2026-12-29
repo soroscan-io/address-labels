@@ -1,0 +1,11 @@
+{
+  "name": "Yieldback Cash",
+  "kind": "defi",
+  "about": "People lock in a fixed interest rate or bet on a changing one; still a test version.",
+  "website": "https://www.yieldback.cash/",
+  "docs": "https://docs.yieldback.cash/",
+  "source_code": "https://github.com/YieldBack-Cash/ybc-contracts",
+  "funding": [
+    { "program": "scf-build", "round": "#38", "source": "https://communityfund.stellar.org/project/yieldbackcash-enj" }
+  ]
+}
