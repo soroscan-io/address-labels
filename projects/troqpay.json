@@ -1,0 +1,9 @@
+{
+  "name": "TroqPay",
+  "kind": "payments",
+  "about": "Shops in Brazil take Pix payments from customers and can receive digital dollars.",
+  "website": "https://troqpay.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/troqpay-sell-with-pix-receive-in-usd-qwj" }
+  ]
+}
