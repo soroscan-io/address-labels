@@ -1,0 +1,16 @@
+{
+  "name": "NebulaVRF",
+  "kind": "tool",
+  "about": "Gives contracts random numbers that anybody can check; still a test version.",
+  "source_code": "https://github.com/NebulaVRF/vrf-contract",
+  "addresses": [
+    {
+      "address": "CDLBUXLWQDRVVDYECDUVUOS3UG2YHZ4ZPDM3PKY5XSSX6DLMSNJOBPTY",
+      "name": "NebulaVRF",
+      "source": "https://raw.githubusercontent.com/nebulavrf/landing/60f8f4073a779b973f53e37ade74f0006af2d8d5/lib/networks.ts"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#34", "source": "https://communityfund.stellar.org/project/nebulavrf-uve" }
+  ]
+}
