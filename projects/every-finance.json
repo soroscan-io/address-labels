@@ -1,0 +1,10 @@
+{
+  "name": "Every.finance",
+  "kind": "defi",
+  "about": "Offered baskets of crypto that adjusted themselves to the market.",
+  "source_code": "https://github.com/Frihat-dev/every_finance",
+  "gone": true,
+  "funding": [
+    { "program": "scf-build", "round": "#30", "source": "https://communityfund.stellar.org/project/everyfinance-ejt" }
+  ]
+}
