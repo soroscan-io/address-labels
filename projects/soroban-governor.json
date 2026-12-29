@@ -1,0 +1,11 @@
+{
+  "name": "Soroban Governor",
+  "kind": "tool",
+  "about": "Groups vote on proposals with their tokens, and contracts carry out the result.",
+  "website": "https://governance.script3.io/",
+  "source_code": "https://github.com/script3/soroban-governor",
+  "funding": [
+    { "program": "scf-legacy", "round": "#24", "source": "https://communityfund.stellar.org/project/soroban-governor-61a" },
+    { "program": "scf-legacy", "round": "#22", "source": "https://communityfund.stellar.org/project/soroban-governor-61a" }
+  ]
+}
