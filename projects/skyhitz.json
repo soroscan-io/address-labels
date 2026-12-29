@@ -1,0 +1,33 @@
+{
+  "name": "Skyhitz",
+  "kind": "defi",
+  "about": "People swap XLM, USDC and the HITZ token here, in pools that belong to the project itself.",
+  "website": "https://skyhitz.io/",
+  "docs": "https://docs.skyhitz.io/",
+  "source_code": "https://github.com/skyhitz/hitz-gravity",
+  "addresses": [
+    {
+      "address": "CBAPZAZNNB4X3VPXV2LYA5RMV7XHXIVREES2GG7R5GUXDZ4R4CKOY4EU",
+      "name": "Skyhitz HITZ",
+      "tags": ["token"],
+      "source": "https://docs.skyhitz.io/vault/integration/"
+    },
+    {
+      "address": "CDEISYZM526FZJ4PDWNVKD7UHXFO4ATT46K47YTUQAOLWZQV64ANNBWU",
+      "name": "Skyhitz vault",
+      "tags": ["vault"],
+      "source": "https://docs.skyhitz.io/vault/integration/"
+    },
+    {
+      "address": "GCAETBNBFKVGLYFXKCLMKT6ZVHFXHRSDFSEW7ODIUJYC6R7H2QJ6OKGU",
+      "name": "Skyhitz treasury",
+      "tags": ["treasury"],
+      "source": "https://skyhitz.io/.well-known/stellar.toml"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#30", "source": "https://communityfund.stellar.org/project/skyhitz-a9r" },
+    { "program": "scf-legacy", "round": "#10", "source": "https://communityfund.stellar.org/project/skyhitz-a9r" },
+    { "program": "scf-legacy", "round": "#9", "source": "https://communityfund.stellar.org/project/skyhitz-a9r" }
+  ]
+}
