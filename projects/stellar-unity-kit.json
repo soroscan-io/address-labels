@@ -1,0 +1,9 @@
+{
+  "name": "Stellar Unity Developer Kit",
+  "kind": "tool",
+  "about": "Game makers connect their Unity games to Stellar contracts and wallets with this code.",
+  "source_code": "https://github.com/towa-hi/StellarUnityDevToolkit",
+  "funding": [
+    { "program": "scf-build", "round": "#40", "source": "https://communityfund.stellar.org/project/stellar-unity-developer-kit-ipv" }
+  ]
+}
