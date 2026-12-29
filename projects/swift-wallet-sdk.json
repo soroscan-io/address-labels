@@ -1,0 +1,10 @@
+{
+  "name": "Stellar Swift Wallet SDK",
+  "kind": "tool",
+  "about": "Building blocks for Stellar wallets and apps on iPhones.",
+  "source_code": "https://github.com/Soneso/stellar-swift-wallet-sdk",
+  "funding": [
+    { "program": "scf-build", "round": "#36", "source": "https://communityfund.stellar.org/project/swift-wallet-sdk-pjg" },
+    { "program": "scf-build", "round": "#31", "source": "https://communityfund.stellar.org/project/swift-wallet-sdk-pjg" }
+  ]
+}
