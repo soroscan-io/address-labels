@@ -1,0 +1,11 @@
+{
+  "name": "Perun",
+  "kind": "tool",
+  "about": "Developers use it to let two parties pay each other many times and settle on a network once.",
+  "website": "https://perun.network/",
+  "source_code": "https://github.com/perun-network/perun-soroban-contract",
+  "funding": [
+    { "program": "scf-legacy", "round": "#24", "source": "https://communityfund.stellar.org/project/perun-state-channels-2g3" },
+    { "program": "scf-legacy", "round": "#17", "source": "https://communityfund.stellar.org/project/perun-state-channels-2g3" }
+  ]
+}
