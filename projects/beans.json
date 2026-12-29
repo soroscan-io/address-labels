@@ -1,0 +1,13 @@
+{
+  "name": "Beans",
+  "kind": "payments",
+  "about": "People send money abroad with a phone app, get cash at MoneyGram and earn interest.",
+  "website": "https://www.beansapp.com/",
+  "source_code": "https://github.com/Beans-BV",
+  "funding": [
+    { "program": "scf-legacy", "round": "#29", "source": "https://communityfund.stellar.org/project/beans-app-noa" },
+    { "program": "scf-legacy", "round": "#21", "source": "https://communityfund.stellar.org/project/beans-app-noa" },
+    { "program": "scf-legacy", "round": "#15", "source": "https://communityfund.stellar.org/project/beans-app-noa" },
+    { "program": "scf-legacy", "round": "#10", "source": "https://communityfund.stellar.org/project/beans-app-noa" }
+  ]
+}
