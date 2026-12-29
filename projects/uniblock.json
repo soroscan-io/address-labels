@@ -1,0 +1,10 @@
+{
+  "name": "Uniblock",
+  "kind": "tool",
+  "about": "Gives developers one key to the data services of many networks and providers.",
+  "website": "https://uniblock.dev/",
+  "docs": "https://docs.uniblock.dev/",
+  "funding": [
+    { "program": "scf-build", "round": "#36", "source": "https://communityfund.stellar.org/project/uniblock-pew" }
+  ]
+}
