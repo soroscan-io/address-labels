@@ -1,0 +1,10 @@
+{
+  "name": "Geo",
+  "kind": "app",
+  "about": "People mark places on shared maps, for example to report what they see in nature.",
+  "website": "https://geo.ai/",
+  "funding": [
+    { "program": "scf-build", "round": "#39", "source": "https://communityfund.stellar.org/project/synced-geo-bounties-zr7" },
+    { "program": "scf-legacy", "round": "#10", "source": "https://communityfund.stellar.org/project/synced-geo-bounties-zr7" }
+  ]
+}
