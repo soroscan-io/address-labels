@@ -1,0 +1,11 @@
+{
+  "name": "Webacy",
+  "kind": "tool",
+  "about": "Rates how risky stablecoins, vaults, tokens and wallets are.",
+  "website": "https://www.webacy.com/",
+  "docs": "https://docs.webacy.com/",
+  "source_code": "https://github.com/Webacy-Prod",
+  "funding": [
+    { "program": "scf-build", "round": "#38", "source": "https://communityfund.stellar.org/project/webacy-inc-ncy" }
+  ]
+}
