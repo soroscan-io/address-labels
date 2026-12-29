@@ -1,0 +1,11 @@
+{
+  "name": "Kryptos",
+  "kind": "app",
+  "about": "Tracks what people own in crypto and works out their tax reports.",
+  "website": "https://kryptos.io/",
+  "docs": "https://docs.kryptos.io/",
+  "source_code": "https://github.com/Kryptoskatt",
+  "funding": [
+    { "program": "scf-build", "round": "#30", "source": "https://communityfund.stellar.org/project/kryptos-mac" }
+  ]
+}
