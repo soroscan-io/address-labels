@@ -1,0 +1,10 @@
+{
+  "name": "Stellar Transaction Visualizer",
+  "kind": "tool",
+  "about": "Draws a Stellar transaction as a picture that shows each step and where the money went.",
+  "website": "https://stellarvisualizer.vercel.app/",
+  "source_code": "https://github.com/NibrasD/stellar-transaction-visualizer",
+  "funding": [
+    { "program": "scf-build", "round": "#37", "source": "https://communityfund.stellar.org/project/stellar-transaction-visualizer-mpq" }
+  ]
+}
