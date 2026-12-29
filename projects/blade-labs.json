@@ -1,0 +1,10 @@
+{
+  "name": "Blade Labs",
+  "kind": "app",
+  "about": "Makes a private AI assistant for people; it used to make tools to turn assets into tokens.",
+  "website": "https://bladelabs.io/",
+  "source_code": "https://github.com/Blade-Labs",
+  "funding": [
+    { "program": "scf-legacy", "round": "#25", "source": "https://communityfund.stellar.org/project/blade-tradfi-to-defi-bridge-zgq" }
+  ]
+}
