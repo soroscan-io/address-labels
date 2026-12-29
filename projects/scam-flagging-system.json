@@ -1,0 +1,8 @@
+{
+  "name": "Scam Flagging System",
+  "kind": "app",
+  "about": "A public list of websites that issue doubtful tokens on Stellar.",
+  "funding": [
+    { "program": "scf-legacy", "round": "#11", "source": "https://communityfund.stellar.org/project/scam-flagging-system-z9d" }
+  ]
+}
