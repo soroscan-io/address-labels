@@ -1,0 +1,10 @@
+{
+  "name": "DevTrak",
+  "kind": "app",
+  "about": "A learning site where developers in Africa did tasks about Stellar for rewards.",
+  "source_code": "https://github.com/mowblox",
+  "gone": true,
+  "funding": [
+    { "program": "scf-legacy", "round": "#25", "source": "https://communityfund.stellar.org/project/devtrak-developer-onboarding-513" }
+  ]
+}
