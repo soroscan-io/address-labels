@@ -1,0 +1,11 @@
+{
+  "name": "Dobprotocol",
+  "kind": "rwa",
+  "about": "Owners of power plants and other assets sell shares in the income as tokens.",
+  "website": "https://www.dobprotocol.com/",
+  "docs": "https://docs.dobprotocol.com/",
+  "source_code": "https://github.com/Dobprotocol/stellar-distribution-contracts",
+  "funding": [
+    { "program": "scf-build", "round": "#37", "source": "https://communityfund.stellar.org/project/dobprotocol-6wq" }
+  ]
+}
