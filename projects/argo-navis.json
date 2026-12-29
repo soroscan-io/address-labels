@@ -1,0 +1,10 @@
+{
+  "name": "Argo Navis",
+  "kind": "tool",
+  "about": "Libraries that add passkeys to phone apps and link Stellar with banks and cash.",
+  "website": "https://argo-navis.dev/",
+  "source_code": "https://github.com/Argo-Navis-Dev/capacitor-passkey-plugin",
+  "funding": [
+    { "program": "scf-build", "round": "#40", "source": "https://communityfund.stellar.org/project/js-capacitor-passkey-kit-nmc" }
+  ]
+}
