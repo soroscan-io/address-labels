@@ -1,0 +1,10 @@
+{
+  "name": "IRL",
+  "kind": "app",
+  "about": "People check in at concerts, galleries and other venues and earn points for perks.",
+  "website": "https://www.irl.energy/",
+  "source_code": "https://github.com/hurley87/refraction",
+  "funding": [
+    { "program": "scf-build", "round": "#38", "source": "https://communityfund.stellar.org/project/irl-umx" }
+  ]
+}
