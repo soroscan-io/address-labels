@@ -1,0 +1,9 @@
+{
+  "name": "tip me",
+  "kind": "payments",
+  "about": "Shoppers add a tip that goes to the workers who made what they buy.",
+  "website": "https://tip-me.org/",
+  "funding": [
+    { "program": "scf-legacy", "round": "#9", "source": "https://communityfund.stellar.org/project/tip-me-ixa" }
+  ]
+}
