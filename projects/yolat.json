@@ -1,0 +1,9 @@
+{
+  "name": "Yolat",
+  "kind": "payments",
+  "about": "People and businesses send money between Africa, Europe and Canada.",
+  "website": "https://www.yolat.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/yolat-bl5" }
+  ]
+}
