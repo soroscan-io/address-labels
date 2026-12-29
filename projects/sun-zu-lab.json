@@ -1,0 +1,9 @@
+{
+  "name": "Sun Zu Lab",
+  "kind": "service",
+  "about": "Gives banks and funds data and analysis about the trading of tokens.",
+  "website": "https://sunzulab.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#43", "source": "https://communityfund.stellar.org/project/stellar-oracle-shield-by-sun-zu-lab-vh0" }
+  ]
+}
