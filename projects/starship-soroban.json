@@ -1,0 +1,8 @@
+{
+  "name": "The Starship Soroban",
+  "kind": "app",
+  "about": "Was planned as a game in Turkish and English that teaches how to write Stellar contracts.",
+  "funding": [
+    { "program": "scf-legacy", "round": "#29", "source": "https://communityfund.stellar.org/project/the-starship-soroban-eri" }
+  ]
+}
