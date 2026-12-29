@@ -1,0 +1,10 @@
+{
+  "name": "Humanity Link",
+  "kind": "payments",
+  "about": "Aid groups and public services message the people they help and send them money.",
+  "website": "https://www.humanity.link/",
+  "source_code": "https://github.com/HumanityLink",
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/enable-duq" }
+  ]
+}
