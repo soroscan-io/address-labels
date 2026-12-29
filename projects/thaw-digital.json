@@ -1,0 +1,9 @@
+{
+  "name": "Thaw Digital",
+  "kind": "service",
+  "about": "Builds vaults for investment firms and lenders that want to work with stablecoins.",
+  "website": "https://www.thawdigital.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#37", "source": "https://communityfund.stellar.org/project/indentura-dln" }
+  ]
+}
