@@ -1,0 +1,18 @@
+{
+  "name": "MUWPAY",
+  "kind": "defi",
+  "about": "Swapped several tokens on different networks into one, or one into several.",
+  "source_code": "https://github.com/Muwpay-uniswapper",
+  "gone": true,
+  "addresses": [
+    {
+      "address": "CC76NWELMDVXHFU7T62KJQ2UI6EPHPVG25C65EIIP7R6CPEFITTDZXPA",
+      "name": "MuwPay",
+      "source": "https://raw.githubusercontent.com/muwpay-uniswapper/MUWP/1e032cbbb10c3cddb2727ae8bace0437ca692f6a/apps/docs/sdk/milestone-3/deliverable-5-mainnet.md"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#35", "source": "https://communityfund.stellar.org/project/muwpay-qwa" },
+    { "program": "scf-legacy", "round": "#26", "source": "https://communityfund.stellar.org/project/muwpay-qwa" }
+  ]
+}
