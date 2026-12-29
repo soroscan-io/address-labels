@@ -1,0 +1,9 @@
+{
+  "name": "Stellar RPC SDK",
+  "kind": "tool",
+  "about": "A library with which .NET and other programs talk to Stellar.",
+  "source_code": "https://github.com/FrankSzendzielarz/SorobanRPCSDK",
+  "funding": [
+    { "program": "scf-build", "round": "#32", "source": "https://communityfund.stellar.org/project/soroban-rpc-sdk-dep" }
+  ]
+}
