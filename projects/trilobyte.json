@@ -1,0 +1,10 @@
+{
+  "name": "Trilobyte",
+  "kind": "defi",
+  "about": "Businesses will borrow stablecoins from investors here; it has not opened yet.",
+  "website": "https://trilobyte.finance/",
+  "docs": "https://docs.trilobyte.finance/",
+  "funding": [
+    { "program": "scf-legacy", "round": "#15", "source": "https://communityfund.stellar.org/project/trilobyte-llb" }
+  ]
+}
