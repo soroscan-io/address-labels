@@ -1,0 +1,11 @@
+{
+  "name": "Token Terminal",
+  "kind": "tool",
+  "about": "Shows fees, income and user counts of networks and apps, like the reports of a company.",
+  "website": "https://tokenterminal.com/",
+  "docs": "https://tokenterminal.com/docs",
+  "source_code": "https://github.com/token-terminal",
+  "funding": [
+    { "program": "scf-build", "round": "#38", "source": "https://communityfund.stellar.org/project/token-terminal-pdw" }
+  ]
+}
