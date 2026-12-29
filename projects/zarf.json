@@ -1,0 +1,10 @@
+{
+  "name": "Zarf",
+  "kind": "payments",
+  "about": "Sends USDC to an email address, and the person claims it from the email; still a test version.",
+  "website": "https://zarf.to/",
+  "docs": "https://docs.zarf.to/",
+  "funding": [
+    { "program": "scf-build", "round": "#42", "source": "https://communityfund.stellar.org/project/zarf-protocol-zarfto-b5n" }
+  ]
+}
