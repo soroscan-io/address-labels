@@ -1,0 +1,19 @@
+{
+  "name": "Flashback",
+  "kind": "service",
+  "about": "Advises companies on the use of AI and makes a gateway to cloud storage and AI services.",
+  "website": "https://www.flashback.tech/",
+  "docs": "https://docs.flashback.tech/",
+  "source_code": "https://github.com/flashbacknetwork/FlashOnStellar",
+  "addresses": [
+    {
+      "address": "CBU6CIN7FXFXPHE33DHSEROODJUVXXZI7OR6DESE5ZFX2NACFHNGDA5C",
+      "name": "Flashback storage market",
+      "tags": ["market"],
+      "source": "https://github.com/flashbacknetwork/FlashOnStellar/blob/main/scripts/upgrade_mainnet.sh"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#34", "source": "https://communityfund.stellar.org/project/flashback-j7z" }
+  ]
+}
