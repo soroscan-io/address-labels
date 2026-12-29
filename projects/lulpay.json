@@ -1,0 +1,11 @@
+{
+  "name": "LulPay",
+  "kind": "payments",
+  "about": "People abroad send money to family in Uganda, paid out to a phone or as cash.",
+  "website": "https://www.lulpay.com/",
+  "source_code": "https://github.com/Zerie5/lulpay-android",
+  "funding": [
+    { "program": "scf-build", "round": "#38", "source": "https://communityfund.stellar.org/project/lul-serving-the-unbanked-ckz" },
+    { "program": "scf-legacy", "round": "#29", "source": "https://communityfund.stellar.org/project/lul-serving-the-unbanked-ckz" }
+  ]
+}
