@@ -1,0 +1,11 @@
+{
+  "name": "Paychant",
+  "kind": "payments",
+  "about": "People in Africa buy and sell crypto with local ways to pay, from inside their wallet app.",
+  "website": "https://paychant.com/",
+  "source_code": "https://github.com/paychant/stellar",
+  "funding": [
+    { "program": "scf-legacy", "round": "#21", "source": "https://communityfund.stellar.org/project/paychant-bpq" },
+    { "program": "scf-legacy", "round": "#16", "source": "https://communityfund.stellar.org/project/paychant-bpq" }
+  ]
+}
