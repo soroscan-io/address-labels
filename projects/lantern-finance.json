@@ -1,0 +1,9 @@
+{
+  "name": "Lantern Finance",
+  "kind": "app",
+  "about": "People borrow dollars and pledge their crypto for the loan.",
+  "website": "https://www.lantern.finance/",
+  "funding": [
+    { "program": "scf-legacy", "round": "#29", "source": "https://communityfund.stellar.org/project/lantern-finance-ekd" }
+  ]
+}
