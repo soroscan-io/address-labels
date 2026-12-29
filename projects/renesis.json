@@ -1,0 +1,9 @@
+{
+  "name": "Renesis",
+  "kind": "app",
+  "about": "Accounting for funds that hold crypto, with wallets, exchanges and custodians in one ledger.",
+  "website": "https://renesis.fi/",
+  "funding": [
+    { "program": "scf-build", "round": "#34", "source": "https://communityfund.stellar.org/project/autowhale-ys0" }
+  ]
+}
