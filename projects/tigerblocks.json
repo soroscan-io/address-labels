@@ -1,0 +1,10 @@
+{
+  "name": "TigerBlocks",
+  "kind": "rwa",
+  "about": "Investors will buy shares of commercial real estate here; it has not opened yet.",
+  "website": "https://tigerblocks.com/",
+  "source_code": "https://github.com/tigerblocks/BBF",
+  "funding": [
+    { "program": "scf-legacy", "round": "#22", "source": "https://communityfund.stellar.org/project/kyc-token-ui-for-rwa-pbl" }
+  ]
+}
