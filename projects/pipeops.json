@@ -1,0 +1,11 @@
+{
+  "name": "PipeOps",
+  "kind": "tool",
+  "about": "Developers run their apps on cloud servers with it; the company also sells protection against attacks.",
+  "website": "https://pipeops.io/",
+  "docs": "https://docs.pipeops.io/",
+  "source_code": "https://github.com/PipeOpsHQ",
+  "funding": [
+    { "program": "scf-legacy", "round": "#25", "source": "https://communityfund.stellar.org/project/pipeops-wk5" }
+  ]
+}
