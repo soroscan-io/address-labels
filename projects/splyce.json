@@ -1,0 +1,11 @@
+{
+  "name": "Splyce",
+  "kind": "rwa",
+  "about": "Pays interest from loans that are backed by real-world assets; it has not opened yet.",
+  "website": "https://splyce.finance/",
+  "docs": "https://docs.splyce.finance/",
+  "source_code": "https://github.com/Splyce-Finance",
+  "funding": [
+    { "program": "scf-build", "round": "#36", "source": "https://communityfund.stellar.org/project/splyce-finance-lsf" }
+  ]
+}
