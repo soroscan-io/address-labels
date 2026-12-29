@@ -1,0 +1,12 @@
+{
+  "name": "SorobanHooks",
+  "kind": "tool",
+  "about": "Sends a message when something happens in a Stellar contract, wallet or token price.",
+  "website": "https://www.sorobanhooks.xyz/",
+  "docs": "https://sorobans-organization.gitbook.io/sorobans-organization-docs",
+  "source_code": "https://github.com/sorobanhooks",
+  "funding": [
+    { "program": "scf-build", "round": "#37", "source": "https://communityfund.stellar.org/project/sorobanhooks-slr" },
+    { "program": "scf-build", "round": "#33", "source": "https://communityfund.stellar.org/project/sorobanhooks-slr" }
+  ]
+}
