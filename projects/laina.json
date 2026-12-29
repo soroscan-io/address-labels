@@ -1,0 +1,10 @@
+{
+  "name": "Laina",
+  "kind": "defi",
+  "about": "People lend and borrow here, with one pool for each token.",
+  "website": "https://laina-de.fi/",
+  "source_code": "https://github.com/laina-defi/laina",
+  "funding": [
+    { "program": "scf-build", "round": "#34", "source": "https://communityfund.stellar.org/project/laina-3ch" }
+  ]
+}
