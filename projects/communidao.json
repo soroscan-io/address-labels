@@ -1,0 +1,11 @@
+{
+  "name": "CommuniDAO",
+  "kind": "app",
+  "about": "Groups on Discord managed their members and voted on decisions with it.",
+  "gone": true,
+  "funding": [
+    { "program": "scf-legacy", "round": "#20", "source": "https://communityfund.stellar.org/project/communidao-9pm" },
+    { "program": "scf-legacy", "round": "#16", "source": "https://communityfund.stellar.org/project/communidao-9pm" },
+    { "program": "scf-legacy", "round": "#14", "source": "https://communityfund.stellar.org/project/communidao-9pm" }
+  ]
+}
