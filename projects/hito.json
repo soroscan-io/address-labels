@@ -1,0 +1,10 @@
+{
+  "name": "Hito",
+  "kind": "wallet",
+  "about": "A thin card-like device with a touch screen that keeps the keys to crypto offline.",
+  "website": "https://hito.xyz/",
+  "source_code": "https://github.com/mishabunte/hito-firmware-rust",
+  "funding": [
+    { "program": "scf-build", "round": "#38", "source": "https://communityfund.stellar.org/project/hito-wallet-lyy" }
+  ]
+}
