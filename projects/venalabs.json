@@ -1,0 +1,9 @@
+{
+  "name": "VenaLabs",
+  "kind": "app",
+  "about": "Teaches people to use crypto by trying it, and helps companies learn to work with AI.",
+  "website": "https://www.venalabs.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#36", "source": "https://communityfund.stellar.org/project/venalabs-cto" }
+  ]
+}
