@@ -1,0 +1,12 @@
+{
+  "name": "Soroban Learn",
+  "kind": "app",
+  "about": "Lessons for developers who write their first Stellar contract.",
+  "source_code": "https://github.com/Soroban-Learn/soroban-learn",
+  "gone": true,
+  "funding": [
+    { "program": "scf-legacy", "round": "#21", "source": "https://communityfund.stellar.org/project/soroban-learn-k3z" },
+    { "program": "scf-legacy", "round": "#16", "source": "https://communityfund.stellar.org/project/soroban-learn-k3z" },
+    { "program": "scf-legacy", "round": "#14", "source": "https://communityfund.stellar.org/project/soroban-learn-k3z" }
+  ]
+}
