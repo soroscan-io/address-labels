@@ -1,0 +1,10 @@
+{
+  "name": "Paywit",
+  "kind": "payments",
+  "about": "Shops take digital dollars from any Stellar wallet, and the money goes straight to their own.",
+  "website": "https://paywit.xyz/",
+  "docs": "https://docs.paywit.xyz/",
+  "funding": [
+    { "program": "scf-build", "round": "#41", "source": "https://communityfund.stellar.org/project/paywit-wallet-agnostic-stablecoin-payments-on-stellar-eod" }
+  ]
+}
