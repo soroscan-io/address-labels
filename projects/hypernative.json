@@ -1,0 +1,9 @@
+{
+  "name": "Hypernative",
+  "kind": "service",
+  "about": "Watches contracts and wallets for companies and raises the alarm before an attack.",
+  "website": "https://www.hypernative.io/",
+  "funding": [
+    { "program": "scf-legacy", "round": "#26", "source": "https://communityfund.stellar.org/project/hypernative-ik0" }
+  ]
+}
