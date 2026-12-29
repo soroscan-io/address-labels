@@ -1,0 +1,121 @@
+{
+  "name": "Normal",
+  "kind": "wallet",
+  "about": "A wallet to buy, send and swap crypto and to earn interest on digital dollars.",
+  "website": "https://www.normalfinance.io/",
+  "docs": "https://normalfi.gitbook.io/normal",
+  "source_code": "https://github.com/normalfinance",
+  "addresses": [
+    {
+      "address": "GAOATRJGNRPONPBRHUMW6OWBJ6DJNR3B7FBJAI3Y3LQIRIE4S7VCBWMB",
+      "name": "Normal issuer",
+      "tags": ["issuer", "old"],
+      "source": "https://normalfinance.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "GBPH7PWUDCTRDTC2GIEKSLINSNE754FGO26RIX5B7F6DDRNLG6MKOTDW",
+      "name": "Normal admin",
+      "source": "https://normalfinance.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "GAYPA6P3GUDNTZZEJQN6TMP64Y63M63KFTJ5MGLSMH7G6FMJ3CQSNPJD",
+      "name": "Normal hot wallet",
+      "source": "https://normalfinance.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "CCUE2TFP3NDNECT4WY73QWEUNPHNGI6P77B6BVCL6EEZD26YMHY4WEGW",
+      "name": "Normal nBTC token",
+      "tags": ["token", "old"],
+      "source": "https://normalfinance.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "CDLFUJWTKFCJVYGYFYHUAIKTUGXLWTIJMSBST4OLCHBWX2YHPGYSRKPF",
+      "name": "Normal nBTC collateral",
+      "tags": ["old"],
+      "source": "https://normalfinance.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "CD6ZOS55KX73WIDZ2UKKZLOFOJGWAW3G6HHEOZ4MXBHJXLBILNDACFUM",
+      "name": "Normal snBTC token",
+      "tags": ["token", "old"],
+      "source": "https://normalfinance.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "CDDY3K5QNZUKO254MADCUMUPEVIK64I2VW4VLZNHND6W467UMBUP2YII",
+      "name": "Normal nETH token",
+      "tags": ["token", "old"],
+      "source": "https://normalfinance.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "CAKZ6DNXKOU7FJISF7CPYKIPOS6CQFDLAPURLB6EVSKUY63GLA5IUTJP",
+      "name": "Normal nETH collateral",
+      "tags": ["old"],
+      "source": "https://normalfinance.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "CCTP4C7K6GGUE5CNGZYDE6SS54CAM5GHWSSYJLRQ4EN3YGUQW6A3JOK7",
+      "name": "Normal snETH token",
+      "tags": ["token", "old"],
+      "source": "https://normalfinance.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "CC3HDXOCIMP2NMLNHPYYFMEKLJRYSSSX57BLCBQ4XTIDXAO6GZWP36XB",
+      "name": "Normal nSOL token",
+      "tags": ["token", "old"],
+      "source": "https://normalfinance.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "CC3G4RXMJOYSXNGYDCYLZYBEDKVOENZ6JVJNV5VGWT7SBPTVBR64XIS5",
+      "name": "Normal nSOL collateral",
+      "tags": ["old"],
+      "source": "https://normalfinance.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "CDKPMZTSVDQ54TPET7IVL34KQTIGFPVUOPBNUWC3JPZE7RMWXIA6PAWW",
+      "name": "Normal snSOL token",
+      "tags": ["token", "old"],
+      "source": "https://normalfinance.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "CDGL6SBM2Y6N4LIQ2V6Y2MLLG6ENNG6FSU5I3PBP6OVFWU6YR4WOQ3QE",
+      "name": "Normal nXRP token",
+      "tags": ["token", "old"],
+      "source": "https://normalfinance.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "CDFCQKZJ2BTGTPZN3TQC3XBRATKISO4VCJRRLHE62Y3SEOM6SBQLIY6M",
+      "name": "Normal nXRP collateral",
+      "tags": ["old"],
+      "source": "https://normalfinance.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "CDH57RDZFVJJYROQQG3MN5CTQ3KZMSIMUWTVVLDAGJ353PYNSA3FYGGX",
+      "name": "Normal snXRP token",
+      "tags": ["token", "old"],
+      "source": "https://normalfinance.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "CAP22BQR4DFVVJSMMBF22H26YPRLKZ6CTRK5BKPUVKI3MFZQG6AMM52Z",
+      "name": "Normal nADA token",
+      "tags": ["token", "old"],
+      "source": "https://normalfinance.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "CALB4WRAZBO6LSJHWH3GLBJYH45HQ65VWRFLAHTAKUJG25E7Y2MU7PTI",
+      "name": "Normal nADA collateral",
+      "tags": ["old"],
+      "source": "https://normalfinance.io/.well-known/stellar.toml"
+    },
+    {
+      "address": "CBV6CWIGIV7R3C2Z5RFILWQBLDS57IOW4HSQ4QCJ2EXXFLQ2UGRJKBYJ",
+      "name": "Normal snADA token",
+      "tags": ["token", "old"],
+      "source": "https://normalfinance.io/.well-known/stellar.toml"
+    }
+  ],
+  "funding": [
+    { "program": "scf-build", "round": "#35", "source": "https://communityfund.stellar.org/project/normal-tu3" },
+    { "program": "scf-build", "round": "#31", "source": "https://communityfund.stellar.org/project/normal-tu3" },
+    { "program": "scf-liquidity", "round": "Q4 2025", "source": "https://communityfund.stellar.org/project/normal-tu3" }
+  ]
+}
