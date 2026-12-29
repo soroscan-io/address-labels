@@ -1,0 +1,9 @@
+{
+  "name": "Catlog",
+  "kind": "app",
+  "about": "Small shops in Africa open an online store, take payments and keep their books.",
+  "website": "https://www.catlog.shop/",
+  "funding": [
+    { "program": "scf-build", "round": "#45", "source": "https://communityfund.stellar.org/project/catlog-ygy" }
+  ]
+}
