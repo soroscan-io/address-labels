@@ -1,0 +1,9 @@
+{
+  "name": "Sentit",
+  "kind": "rwa",
+  "about": "Turns Nigerian government bonds and other local investments into tokens; it has a waiting list for now.",
+  "website": "https://sentit.io/",
+  "funding": [
+    { "program": "scf-legacy", "round": "#10", "source": "https://communityfund.stellar.org/project/sentit-vsp" }
+  ]
+}
