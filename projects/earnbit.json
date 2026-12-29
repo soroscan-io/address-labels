@@ -1,0 +1,9 @@
+{
+  "name": "EarnBIT",
+  "kind": "exchange",
+  "about": "People buy and sell crypto here and watch live videos of other traders.",
+  "website": "https://earnbit.com/",
+  "funding": [
+    { "program": "scf-legacy", "round": "#26", "source": "https://communityfund.stellar.org/project/earnbit-s8i" }
+  ]
+}
