@@ -1,0 +1,9 @@
+{
+  "name": "Azza",
+  "kind": "payments",
+  "about": "People in Africa send, receive and change money in a WhatsApp chat.",
+  "website": "https://www.useazza.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/azza-ziq" }
+  ]
+}
