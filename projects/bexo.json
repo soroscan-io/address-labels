@@ -1,0 +1,9 @@
+{
+  "name": "Bexo",
+  "kind": "wallet",
+  "about": "A wallet for Latin America to buy and swap crypto and pay with any QR code.",
+  "website": "https://www.bexo.app/",
+  "funding": [
+    { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/bexo-wallet-usdc-payments-cross-border-transfers-qr-merchant-payments-for-latin-america-uyu" }
+  ]
+}
