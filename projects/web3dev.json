@@ -1,0 +1,9 @@
+{
+  "name": "WEB3DEV",
+  "kind": "app",
+  "about": "A community in which developers learn together to write contracts.",
+  "website": "https://w3d.community/",
+  "funding": [
+    { "program": "scf-legacy", "round": "#27", "source": "https://communityfund.stellar.org/project/study-stellar-sdk-soroban-b3d" }
+  ]
+}
