@@ -1,0 +1,12 @@
+{
+  "name": "Hana Wallet",
+  "kind": "wallet",
+  "about": "A wallet for Stellar and other networks; only its user holds the keys.",
+  "website": "https://www.hanawallet.io/",
+  "docs": "https://docs.hanawallet.io/",
+  "source_code": "https://github.com/Hana-Technology",
+  "funding": [
+    { "program": "scf-legacy", "round": "#25", "source": "https://communityfund.stellar.org/project/hana-wallet-x9e" },
+    { "program": "scf-legacy", "round": "#22", "source": "https://communityfund.stellar.org/project/hana-wallet-x9e" }
+  ]
+}
