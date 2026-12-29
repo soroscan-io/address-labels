@@ -1,0 +1,11 @@
+{
+  "name": "ContentDC",
+  "kind": "app",
+  "about": "Brands pay creators to make posts about their products.",
+  "website": "https://contentdao.app/",
+  "source_code": "https://github.com/ContentDAO",
+  "funding": [
+    { "program": "scf-build", "round": "#31", "source": "https://communityfund.stellar.org/project/content-dao-r5w" },
+    { "program": "scf-legacy", "round": "#27", "source": "https://communityfund.stellar.org/project/content-dao-r5w" }
+  ]
+}
