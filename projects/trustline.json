@@ -5,6 +5,34 @@
   "website": "https://trustline.id/",
   "docs": "https://dev.trustline.id/",
   "source_code": "https://github.com/TrustLine-id/evmsdk",
+  "addresses": [
+    {
+      "address": "CCZBIQVKXPKM6RJMF27L374UGTQQ7VZQD2C5723ZUZQQCFXZAU5ASPSN",
+      "name": "Trustline registry",
+      "source": "https://raw.githubusercontent.com/trustline-id/stellar-demo-app/ff8c7b43b94d62791d8c1d96ca428b491fa46fb9/src/config/networks.json"
+    },
+    {
+      "address": "CCKF6CWIOKWSGOYUS4O7EJWVZ6HLYUG7MYTKW74PESQNGKBQWYE5VEKI",
+      "name": "Trustline validation engine",
+      "source": "https://raw.githubusercontent.com/trustline-id/stellar-demo-app/ff8c7b43b94d62791d8c1d96ca428b491fa46fb9/src/config/networks.json"
+    },
+    {
+      "address": "CBS37U3SYNGFVF7M5G3BLKI3HLYEOHIPXKHQIKDBGAEHXSYXFZIT5G6U",
+      "name": "Trustline firewall",
+      "source": "https://raw.githubusercontent.com/trustline-id/stellar-demo-app/ff8c7b43b94d62791d8c1d96ca428b491fa46fb9/src/config/networks.json"
+    },
+    {
+      "address": "CDWRNBMSSQP5HGKZFM77XKBLSU6KRDZY6BUZTQRDZEI56WJQJG7TTGH2",
+      "name": "Trustline payment forwarder",
+      "source": "https://raw.githubusercontent.com/trustline-id/stellar-demo-app/ff8c7b43b94d62791d8c1d96ca428b491fa46fb9/src/config/networks.json"
+    },
+    {
+      "address": "CA4BQRXTWIIGF6I4UKE4GSJA5DJFO2XV5SSKDWMZDPCH4TEAK5OPKSZJ",
+      "name": "Trustline timelock",
+      "tags": ["governance"],
+      "source": "https://raw.githubusercontent.com/trustline-id/stellar-validation-engine/5e03264a6604f6dcc6ad070ac43771bed088023f/deployments.json"
+    }
+  ],
   "funding": [
     { "program": "scf-build", "round": "#44", "source": "https://communityfund.stellar.org/project/trustline-23z" }
   ]
