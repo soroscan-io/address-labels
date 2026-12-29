@@ -1,0 +1,12 @@
+{
+  "name": "zkCross Network",
+  "kind": "defi",
+  "about": "Puts deposits to work in lending pools and other places by itself, to earn interest.",
+  "website": "https://zkcross.network/",
+  "docs": "https://docs.zkcross.network/",
+  "source_code": "https://github.com/zkCross-Network",
+  "funding": [
+    { "program": "scf-build", "round": "#30", "source": "https://communityfund.stellar.org/project/zkcrossdex-ipb" },
+    { "program": "scf-legacy", "round": "#25", "source": "https://communityfund.stellar.org/project/zkcrossdex-ipb" }
+  ]
+}
