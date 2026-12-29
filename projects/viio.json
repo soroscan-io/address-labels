@@ -1,0 +1,9 @@
+{
+  "name": "VIIO",
+  "kind": "payments",
+  "about": "People in Colombia hold digital dollars, send them abroad and pay with a card.",
+  "website": "https://viio.me/",
+  "funding": [
+    { "program": "scf-build", "round": "#42", "source": "https://communityfund.stellar.org/project/providencia-onchain-viio-x-climate-future-jhi" }
+  ]
+}
