@@ -1,0 +1,9 @@
+{
+  "name": "Logistech",
+  "kind": "app",
+  "about": "Hotels, cruises and restaurants run bookings, sales and payments with its software.",
+  "website": "https://logistechglobal.com/",
+  "funding": [
+    { "program": "scf-build", "round": "#34", "source": "https://communityfund.stellar.org/project/logistech-qgd" }
+  ]
+}
