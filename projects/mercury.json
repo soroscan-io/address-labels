@@ -1,0 +1,12 @@
+{
+  "name": "Mercury",
+  "kind": "tool",
+  "about": "Developers look up events and transactions of Stellar contracts here.",
+  "website": "https://mercurydata.app/",
+  "docs": "https://docs.mercurydata.app/",
+  "source_code": "https://github.com/xycloo",
+  "funding": [
+    { "program": "scf-legacy", "round": "#25", "source": "https://communityfund.stellar.org/project/mercury-2xt" },
+    { "program": "scf-legacy", "round": "#19", "source": "https://communityfund.stellar.org/project/mercury-2xt" }
+  ]
+}
