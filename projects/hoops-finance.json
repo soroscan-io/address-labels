@@ -1,0 +1,11 @@
+{
+  "name": "Hoops Finance",
+  "kind": "defi",
+  "about": "Compares liquidity pools on Stellar and is building an app to swap and save.",
+  "website": "https://hoops.fi/",
+  "source_code": "https://github.com/Hoops-Finance",
+  "funding": [
+    { "program": "scf-build", "round": "#30", "source": "https://communityfund.stellar.org/project/hoops-finance-5bw" },
+    { "program": "scf-legacy", "round": "#29", "source": "https://communityfund.stellar.org/project/hoops-finance-5bw" }
+  ]
+}
