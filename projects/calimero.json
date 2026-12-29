@@ -1,0 +1,11 @@
+{
+  "name": "Calimero",
+  "kind": "tool",
+  "about": "Companies run apps on servers whose owners cannot read the data.",
+  "website": "https://calimero.network/",
+  "docs": "https://docs.calimero.network/",
+  "source_code": "https://github.com/calimero-network/core",
+  "funding": [
+    { "program": "scf-legacy", "round": "#29", "source": "https://communityfund.stellar.org/project/calimero-network-joq" }
+  ]
+}
