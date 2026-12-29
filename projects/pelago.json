@@ -1,0 +1,10 @@
+{
+  "name": "Pelago",
+  "kind": "payments",
+  "about": "Companies add stablecoin payments and AI functions to their own products with it.",
+  "website": "https://pelagotech.com/",
+  "source_code": "https://github.com/Airswiftio/SCF",
+  "funding": [
+    { "program": "scf-legacy", "round": "#16", "source": "https://communityfund.stellar.org/project/pelago-airswift-nkm" }
+  ]
+}
