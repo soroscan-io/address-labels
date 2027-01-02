@@ -1,0 +1,13 @@
+{
+  "name": "Change",
+  "kind": "exchange",
+  "about": "An app where people buy, sell and hold crypto and trade other investments.",
+  "website": "https://www.changeinvest.com/",
+  "addresses": [
+    {
+      "address": "GA665X3K2OXF4CWEOMD7FECCRRV2NL4XMK2YJ4RJYIW2S7TZQXJBCQZE",
+      "name": "Change cold wallet",
+      "source": "https://www.changeinvest.com/blog/change-proof-of-reserves-2025-update"
+    }
+  ]
+}
