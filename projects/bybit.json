@@ -1,0 +1,15 @@
+{
+  "name": "Bybit",
+  "kind": "exchange",
+  "about": "A company where people buy, sell and trade crypto.",
+  "website": "https://www.bybit.com/",
+  "docs": "https://bybit-exchange.github.io/docs/",
+  "addresses": [
+    {
+      "address": "GDT7ARDYZRBXXYOCSQ3MUMISTITSSRWZI6KR2A5L5Q3KB4QIZHGYMTIH",
+      "name": "Bybit deposits",
+      "tags": ["memo-required"],
+      "source": "https://tech.bybit.com/posts/cross-chain-arbitrage-scam.html"
+    }
+  ]
+}

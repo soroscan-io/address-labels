@@ -488,6 +488,11 @@ class TheProof(unittest.TestCase):
     [(level, problem)] = self.found(pages={PAGE: "<p>Moved</p>"})
     self.assertEqual((level, problem), ("error", f"USDC token: {PAGE} does not show the address"))
 
+  def test_a_page_can_show_the_address_in_small_letters(self):
+    self.assertEqual(self.found(pages={PAGE: f"<p>{CONTRACT.lower()}</p>"}), [])
+    [(level, _)] = self.found(pages={PAGE: f"<p>{CONTRACT.lower()[:-1]}</p>"})
+    self.assertEqual(level, "error")
+
   def test_a_page_shows_a_transaction_in_which_the_address_pays(self):
     hash = "ab" * 32
     operations = f"{check.HORIZON}/transactions/{hash}/operations?limit=200"
