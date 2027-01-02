@@ -1,0 +1,15 @@
+{
+  "name": "WhiteBIT",
+  "kind": "exchange",
+  "about": "A company where people buy, sell and trade crypto.",
+  "website": "https://whitebit.com/",
+  "docs": "https://docs.whitebit.com/",
+  "addresses": [
+    {
+      "address": "GDTSOI56XNVAKJNJBLJGRNZIVOCIZJRBIDKTWSCYEYNFAZEMBLN75RMN",
+      "name": "WhiteBIT deposits",
+      "tags": ["memo-required"],
+      "source": "https://docs.whitebit.com/api-reference/account-wallet/get-cryptocurrency-deposit-address"
+    }
+  ]
+}
