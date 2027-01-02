@@ -394,7 +394,8 @@ def why_unproven(entry, website=None, get=fetch):
   address, source = entry["address"], entry["source"]
   if "transaction" in entry:
     return why_not_paid(address, entry["transaction"], source, get)
-  if address.encode() not in get(source):
+  # an address has no small letters, so a page that writes it in them still shows this one
+  if address.encode() not in get(source).upper():
     return f"{source} does not show the address"
   if not source.endswith("/.well-known/stellar.toml"):
     return None
